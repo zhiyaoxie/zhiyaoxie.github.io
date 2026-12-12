@@ -124,6 +124,8 @@ include:
   - _pages
   - files
 exclude:
+  - AGENTS.md
+  - fastpush.sh
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

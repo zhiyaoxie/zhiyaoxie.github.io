@@ -1,11 +1,11 @@
 ---
-layout: archive
+layout: violet-page
 title: "Experience"
 permalink: /experience/
-author_profile: true
 redirect_from:
   - /resume
 ---
+
 
 {% include base_path %}
 

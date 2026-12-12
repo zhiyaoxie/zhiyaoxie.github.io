@@ -1,9 +1,9 @@
 ---
-layout: archive
+layout: violet-page
 title: "Invited Oral Presentations"
 permalink: /talks/
-author_profile: true
 ---
+
 
 * **Foundation AI model and its applications in EDA**   
     * Tutorial, ACM/IEEE Design Automation Conference (DAC), 2025.     

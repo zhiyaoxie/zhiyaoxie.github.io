@@ -1,0 +1,212 @@
+[
+  {
+    "id": "agentic-rtl",
+    "name": "Agentic RTL Generation/Optimization/Verification",
+    "summary": "Tool-grounded agents for generating, optimizing, and verifying RTL designs.",
+    "description": "We explore feedback-driven hardware development, connecting language models with design tools and verification to improve RTL quality. Current work spans code generation, self-correction, autonomous optimization, and specification-based assertions.",
+    "papers": [
+      {
+        "match": "ICCAD'26](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement</span>     ",
+        "title": "Dr. RTL: Autonomous Agentic RTL Optimization through Tool-Grounded Self-Improvement",
+        "source_index": 15,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'26](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition</span>     ",
+        "title": "CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition",
+        "source_index": 14,
+        "classification_note": ""
+      },
+      {
+        "match": "TCAD'25](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43){: .btn} <span style=\"color:DarkBlue\">RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique</span>    ",
+        "title": "RTLCoder: Fully Open-Source and Efficient LLM-Assisted RTL Code Generation Technique",
+        "source_index": 53,
+        "classification_note": ""
+      },
+      {
+        "match": "ASPDAC'25](https://www.aspdac.com/){: .btn} <span style=\"color:DarkBlue\"> AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs </span>   ",
+        "title": "AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs",
+        "source_index": 50,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'25](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">HLSDebugger: Identification and Correction of Logic Bugs in HLS Code with LLM Solutions</span>     ",
+        "title": "HLSDebugger: Identification and Correction of Logic Bugs in HLS Code with LLM Solutions",
+        "source_index": 37,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "Dr. RTL、CorrectRTL、RTLCoder、AssertLLM 与 HLSDebugger，覆盖优化、生成、验证及 HLS 调试。"
+  },
+  {
+    "id": "eda-benchmarks",
+    "name": "AI for EDA Benchmarks",
+    "summary": "Open datasets and reproducible evaluation for AI-assisted circuit design.",
+    "description": "Our benchmarks support systematic comparison of AI methods across RTL generation, assertion generation, physical-design workflows, and architecture-level power modeling. We study benchmark quality and maintenance alongside datasets.",
+    "papers": [
+      {
+        "match": "ASPDAC'24](https://www.aspdac.com/){: .btn} <span style=\"color:DarkBlue\">RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model</span>   ",
+        "title": "RTLLM: An Open-Source Benchmark for Design RTL Generation with Large Language Model",
+        "source_index": 63,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'26](https://dac.com/2026){: .btn} <span style=\"color:DarkBlue\">RTL-BenchMT: Dynamic Maintenance of RTL Generation Benchmark Through Agent-Assisted Analysis and Revision</span>    ",
+        "title": "RTL-BenchMT: Dynamic Maintenance of RTL Generation Benchmark Through Agent-Assisted Analysis and Revision",
+        "source_index": 23,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'26](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications</span>     ",
+        "title": "AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications",
+        "source_index": 13,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'24](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">OpenLLM-RTL: Open Dataset and Benchmark for LLM-Aided Design RTL Generation <span style=\"font-size:90%\">(Invited)</span></span>     ",
+        "title": "OpenLLM-RTL: Open Dataset and Benchmark for LLM-Aided Design RTL Generation (Invited)",
+        "source_index": 56,
+        "classification_note": ""
+      },
+      {
+        "match": "NeurIPS'25](https://neurips.cc/){: .btn} <span style=\"color:DarkBlue\">ArchPower: Dataset for Architecture-Level Power Modeling of Modern CPU Design</span>     ",
+        "title": "ArchPower: Dataset for Architecture-Level Power Modeling of Modern CPU Design",
+        "source_index": 32,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "RTLLM、RTL-BenchMT、AssertLLM2、OpenLLM-RTL 与 ArchPower。"
+  },
+  {
+    "id": "circuit-representation",
+    "name": "Circuit Representation Learning",
+    "summary": "Learning transferable circuit embeddings from graphs, RTL, and physical design.",
+    "description": "We study representations that connect circuit structure, functionality, and implementation context. Graph learning and multimodal alignment aim to support transferable reasoning and prediction across design stages.",
+    "papers": [
+      {
+        "match": "ICLR'25](https://iclr.cc/){: .btn} <span style=\"color:DarkBlue\">CircuitFusion: Multimodal Circuit Representation Learning for Agile Chip Design</span>     ",
+        "title": "CircuitFusion: Multimodal Circuit Representation Learning for Agile Chip Design",
+        "source_index": 44,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'25](https://www.dac.com/){: .btn} <span style=\"color:DarkBlue\">NetTAG: A Multimodal RTL-and-Layout-Aligned Netlist Foundation Model via Text-Attributed Graph</span>   ",
+        "title": "NetTAG: A Multimodal RTL-and-Layout-Aligned Netlist Foundation Model via Text-Attributed Graph",
+        "source_index": 38,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'25](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">GenEDA: Towards Generative Netlist Functional Reasoning via Cross-Modal Circuit Encoder-Decoder Alignment</span>     ",
+        "title": "GenEDA: Towards Generative Netlist Functional Reasoning via Cross-Modal Circuit Encoder-Decoder Alignment",
+        "source_index": 34,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'23](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">MasterRTL: A Pre-Synthesis PPA Estimation Framework for Any RTL Design</span>  ",
+        "title": "MasterRTL: A Pre-Synthesis PPA Estimation Framework for Any RTL Design",
+        "source_index": 70,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "CircuitFusion、NetTAG、GenEDA 与 ICCAD 2023 MasterRTL；按作者要求移除 Net² 的精选展示。"
+  },
+  {
+    "id": "power-timing",
+    "name": "Early Power & Timing Evaluation",
+    "summary": "Predicting power and timing early to guide efficient design decisions.",
+    "description": "We develop models across architectural and RTL stages to make power and timing feedback available earlier. Representative work includes runtime power introspection, architecture-level power evaluation, and fine-grained RTL timing prediction.",
+    "papers": [
+      {
+        "match": "MICRO'21](https://www.microarch.org/){: .btn} <span style=\"color:DarkBlue\">APOLLO: An Automated Power Modeling Framework for Runtime Power Introspection in High-Volume Commercial Microprocessors</span>  ",
+        "title": "APOLLO: An Automated Power Modeling Framework for Runtime Power Introspection in High-Volume Commercial Microprocessors",
+        "source_index": 84,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'24](https://www.dac.com/){: .btn} <span style=\"color:DarkBlue\">Annotating Slack Directly on Your Verilog: Fine-Grained RTL Timing Evaluation for Early Optimization</span>   ",
+        "title": "Annotating Slack Directly on Your Verilog: Fine-Grained RTL Timing Evaluation for Early Optimization",
+        "source_index": 61,
+        "classification_note": ""
+      },
+      {
+        "match": "ICCAD'23](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">PANDA: Architecture-Level Power Evaluation by Unifying Analytical and Machine Learning Solutions</span>   ",
+        "title": "PANDA: Architecture-Level Power Evaluation by Unifying Analytical and Machine Learning Solutions",
+        "source_index": 69,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'26](https://dac.com/2026){: .btn} <span style=\"color:DarkBlue\">RTL-Sequencer: Towards Scalable RTL Timing Prediction with the Sequence-based Paradigm</span>    ",
+        "title": "RTL-Sequencer: Towards Scalable RTL Timing Prediction with the Sequence-based Paradigm",
+        "source_index": 19,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "APOLLO、RTL-Timer、PANDA 与 RTL-Sequencer，覆盖架构级功耗和 RTL timing。"
+  },
+  {
+    "id": "architecture",
+    "name": "CPU Architecture Design",
+    "summary": "Designing CPU architectures and memory systems with data-driven methods.",
+    "description": "We investigate CPU architecture and hardware prefetching, combining architectural insight with learned and profile-guided methods. Representative work explores temporal prefetching, instruction correlation, and phase-level prefetcher selection.",
+    "papers": [
+      {
+        "match": "ISCA'25](https://iscaconf.org/isca2025/){: .btn} <span style=\"color:DarkBlue\">Profile-Guided Temporal Prefetching</span>   ",
+        "title": "Profile-Guided Temporal Prefetching",
+        "source_index": 41,
+        "classification_note": ""
+      },
+      {
+        "match": "ISCA'26](https://iscaconf.org/isca2026/){: .btn} <span style=\"color:DarkBlue\">ICP: Exploiting Instruction Correlation for Prefetching Irregular Memory Accesses</span>   ",
+        "title": "ICP: Exploiting Instruction Correlation for Prefetching Irregular Memory Accesses",
+        "source_index": 27,
+        "classification_note": ""
+      },
+      {
+        "match": "HPCA'27](https://hpca-conf.org/2027/){: .btn} <span style=\"color:DarkBlue\">GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method</span>   ",
+        "title": "GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method",
+        "source_index": 4,
+        "classification_note": ""
+      },
+      {
+        "match": "ASPLOS'26](https://www.asplos-conference.org/asplos2026/){: .btn} <span style=\"color:DarkBlue\">PF-LLM: Large Language Model Hinted Hardware Prefetching</span>  ",
+        "title": "PF-LLM: Large Language Model Hinted Hardware Prefetching",
+        "source_index": 30,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "PF-LLM、Profile-Guided Temporal Prefetching、ICP 和 HPCA 2027 GPS，聚焦 CPU 预取设计。"
+  },
+  {
+    "id": "partitioning",
+    "name": "Circuit Partitioning",
+    "summary": "Partitioning circuit graphs and hypergraphs for scalable hardware design.",
+    "description": "We investigate partitioning methods for multi-FPGA and large-scale circuit workflows. Current work explores community structure, memetic search, and resource-aware GPU scheduling within scalable partitioning frameworks.",
+    "papers": [
+      {
+        "match": "TCAD-Early](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=43){: .btn} <span style=\"color:DarkBlue\">MFSPart: A Generalized Partitioning Framework for Multi-FPGA Systems and Its Ensemble-Based Extension</span>    ",
+        "title": "MFSPart: A Generalized Partitioning Framework for Multi-FPGA Systems and Its Ensemble-Based Extension",
+        "source_index": 3,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'26](https://dac.com/2026){: .btn} <span style=\"color:DarkBlue\">ComPart: Community-Guided Post-Coarsening for High-Quality Hypergraph Partitioning</span>    ",
+        "title": "ComPart: Community-Guided Post-Coarsening for High-Quality Hypergraph Partitioning",
+        "source_index": 21,
+        "classification_note": ""
+      },
+      {
+        "match": "DAC'26](https://dac.com/2026){: .btn} <span style=\"color:DarkBlue\">IMPart: Integration of Memetic Operations into Multi-Level Framework for Large-k-Way Hypergraph Partitioning</span>     ",
+        "title": "IMPart: Integration of Memetic Operations into Multi-Level Framework for Large-k-Way Hypergraph Partitioning",
+        "source_index": 22,
+        "classification_note": ""
+      },
+      {
+        "match": "ASPDAC'27](https://www.aspdac.com/){: .btn} <span style=\"color:DarkBlue\">RAP: Resource‑Aware Scheduling for GPU Accelerated Hypergraph Partitioning</span>   ",
+        "title": "RAP: Resource‑Aware Scheduling for GPU Accelerated Hypergraph Partitioning",
+        "source_index": 6,
+        "classification_note": ""
+      }
+    ],
+    "review_rationale": "覆盖 TCAD Early Access、DAC 两种划分方法和原始记录中的 ASP-DAC 2027 工作。"
+  }
+]

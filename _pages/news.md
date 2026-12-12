@@ -1,10 +1,19 @@
 ---
-layout: archive
-title: "News"
+layout: violet-page
+title: "News and Media Coverage"
 permalink: /news/
-author_profile: true
 ---
 
+
+* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ACM SIGDA Outstanding New Faculty Award in Long Beach, USA.</span>  
+* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 4 ICCAD'26 papers (Dr. RTL, E-Layout, CorrectRTL, AssertLLM2) to be presented in San Jose, US, all first-authored by my students: *Wenji*\*2, *Jing*, and *Yuchao*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 MICRO'26 paper (HALO) to be presented in Athens, Greece, first-authored by my student: *Qijun*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ACM TODAES'26 paper (OSCAR) accepted, first-authored by my student: *Jay*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Crimson">(Grant)</span> A Research Grants Council (RGC) General Research Fund (GRF) led by me is granted, securing HKD 1,104,563. It scored 5.0/5.0. Thanks RGC!</span>  
+* <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ACM TODAES'26 paper (Survey of Circuit Foundation Model) accepted, first-authored by my student: *Wenji*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/05]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 ISCA'26 papers (ICP, DySHARP) to be presented in Raleigh, US, both first-authored by my students: *Mengming* and *Qijun*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 9 DAC'26 papers (COOL, ComPart, IMPart, LEAP, RTL-Sequencer, G-Power, RTL-BenchMT, FSGen, ShortCircuit) to be presented in Long Beach, US, all 9 first-authored by my students: *Qijun*, *Yao*, *Jing*, *Wenkai*, *Yugao*, *Jay*, *Ziyan*, and *Dimi*. Acceptance rate=22%.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the TPC Member of ICCAD'26.</span>  
 
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ASPLOS'26 Best Paper Award in Pittsburgh.</span>  
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ASPLOS'26 paper (PF-LLM) presented in Pittsburgh. Acceptance rate=14.5%.</span>   
@@ -105,7 +114,8 @@ author_profile: true
 * <span style="color:DimGray; font-size:85%">[2022/08]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Recognized by ACM TODAES Distinguished Reviewer Board.</span>  
 * <span style="color:DimGray; font-size:85%">[2022/08]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 Book Chapters published in Springer Book: "Machine Learning Applications in Electronic Design Automation", 1 first-authored by myself.</span>   
 * <span style="color:DimGray; font-size:85%">[2022/06]</span> <span style="font-size:95%"> Joined HKUST ECE as a tenure-track Assistant Professor.</span>   
-* <span style="color:DimGray; font-size:85%">[2022/05]</span> <span style="font-size:95%"> Received Ph.D. Degree from Duke University.</span>   
+* <span style="color:DimGray; font-size:85%">[2022/05]</span> <span style="font-size:95%"> Received Ph.D. Degree from Duke University.</span>
 
 
-
+{% capture media_coverage %}{% include media-coverage.md %}{% endcapture %}
+{{ media_coverage | markdownify }}

@@ -1,2 +1,13 @@
+# Local build output, dependencies, and temporary previews
 _site/
-
+.jekyll-cache/
+.jekyll-metadata
+.sass-cache/
+.bundle/
+vendor/
+node_modules/
+/outputs/
+/work/
+/dist/
+# macOS Finder metadata
+.DS_Store

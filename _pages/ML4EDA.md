@@ -1,9 +1,9 @@
 ---
-layout: archive
+layout: violet-page
 title: "Introduction to ML for EDA (Chinese)"
 permalink: /ml4eda/
-author_profile: true
 ---
+
 
 ## 0. 前言
 

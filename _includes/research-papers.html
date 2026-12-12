@@ -1,0 +1,14 @@
+{% capture publication_source %}{% include publications-records.md %}{% endcapture %}
+{% assign record_separator = '
+* [' %}{% assign paragraph_separator = '
+
+' %}
+{% assign source_records = publication_source | split: record_separator %}
+<div class="paper-groups{% if include.detail %} research-details{% endif %}">
+{% for direction in site.data.research_directions %}
+<section class="paper-group" id="papers-{{ direction.id }}"><span id="paper-area-{{ forloop.index }}" class="legacy-anchor"></span><h3>{{ direction.name | escape }}</h3>
+{% if include.detail %}<p class="direction-description">{{ direction.description }}</p>{% endif %}
+{% for paper in direction.papers %}{% for source_record in source_records %}{% assign record_start = source_record | split: paragraph_separator | first %}{% if record_start contains paper.match %}
+<article class="feature-paper"><div class="record">{% capture record_markdown %}* [{{ record_start }}{% endcapture %}{{ record_markdown | markdownify }}</div>{% if paper.classification_note != '' %}<p class="classification-note">{{ paper.classification_note }}</p>{% endif %}</article>
+{% endif %}{% endfor %}{% endfor %}</section>
+{% endfor %}</div>

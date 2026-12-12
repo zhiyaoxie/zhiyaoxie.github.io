@@ -1,77 +1,60 @@
 ---
-layout: archive
+layout: violet-page
 title: "Ph.D. Students"
 permalink: /students/
-author_profile: true
 ---
 
-* **Qijun Zhang**  <span style="color:DimGray; font-size:85%">(23'Fall)</span>
-    * Bachelor in Tongji University
-    * HKUST RedBird PhD Award     
-    * HKUST RedBird Academic Excellence Award *2     
-    * Website: [Qijun Zhang](https://zqj2333.github.io/){: .btn--orange}    
-
-* **Yao Lu**  <span style="color:DimGray; font-size:85%">(23'Fall)</span>
-    * Bachelor in Southeast University, Master in Fudan University
-    * Website: [Yao Lu](https://norayaolu.github.io/){: .btn--orange}    
-
-* **Shang Liu**  <span style="color:DimGray; font-size:85%">(23'Fall)</span>
-    * Bachelor in Beihang University
-    * Website: [Shang Liu](https://devinshang.github.io/){: .btn--orange}    
-
-* **Jing Wang** <span style="color:DimGray; font-size:85%">(24'Spring)</span>
-    * Bachelor in Peking University, Master in HKU 
-    * Website: [Jing Wang](https://jing-wang-1999.github.io/){: .btn--orange}    
-
-* **Yugao Zhu** <span style="color:DimGray; font-size:85%">(24'Spring)</span>      
-    * Bachelor in Tsinghua University
-    * Website: [Yugao Zhu](https://zyg18.github.io/){: .btn--orange} 
-
-* **Wenji Fang**  <span style="color:DimGray; font-size:85%">(24'Fall)</span>
-    * Bachelor in NUAA, Master in HKUST (GZ)     
-    * HKUST RedBird Academic Excellence Award    
-    * ACM SIGDA Student Research Competition (SRC) 2nd Place Award, 2025
-    * Inaugural LLM-Aided Design (LAD) Fellowship, 2026 (7 awardees worldwide)   
-    * Website: [Wenji Fang](https://fangwenji.github.io/){: .btn--orange}    
-
-* **ZheAn (Jay) Mok**  <span style="color:DimGray; font-size:85%">(24'Fall)</span>
-    * Bachelor in Columbia University, Master in UBC   
-    * Hong Kong PhD Fellowship Scheme (HKPFS)    
-
-* **Mengming Li**  <span style="color:DimGray; font-size:85%">(24'Fall)</span>
-    * Master in Zhejiang University 
-    * HKUST RedBird Academic Excellence Award    
-    * Website: [Mengming Li](https://limengming.github.io/){: .btn--orange}    
-
-* **Wenkai Li**  <span style="color:DimGray; font-size:85%">(24'Fall)</span>
-    * Bachelor in HIT (Shenzhen)   
-    * HKUST RedBird Academic Excellence Award    
-    * Website: [Wenkai Li](https://kevin333kevin.github.io/wenkaili.github.io/){: .btn--orange}    
-
-* **Yuchao Wu**  <span style="color:DimGray; font-size:85%">(25'Fall)</span>
-    * Bachelor in HUST, Master in HKUST (GZ)    
-
-* **Buqing Xu**  <span style="color:DimGray; font-size:85%">(25'Fall)</span>
-    * Bachelor in Southeast University, Master in Tsinghua University        
-
-* **Ziyan Guo**  <span style="color:DimGray; font-size:85%">(25'Fall)</span>
-    * Bachelor in HIT (Shenzhen)  
-
-* **Zhicheng Guo**  <span style="color:DimGray; font-size:85%">(25'Fall)</span>
-    * Master in Xidian University    
-
-* **Jingxiang Wang**  <span style="color:DimGray; font-size:85%">(26'Fall)</span>
-    * Bachelor in Nanjing University   
-
-* **Hang Zhou**  <span style="color:DimGray; font-size:85%">(26'Fall)</span>
-    * Bachelor and Master in SusTech   
-
-* **Jinghua Wang**  <span style="color:DimGray; font-size:85%">(26'Fall)</span>
-    * Bachelor in University of Chinese Academy of Sciences   
-
-* **Dimitrios Tsaras**  <span style="color:DimGray; font-size:85%">(Part-Time Student)</span>
-    * Master in HKUST     
-
+<div class="student-grid"><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Qijun Zhang"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Qijun Zhang</h3><div class="cohort">(23&#x27;Fall)</div><ul>
+<li>Bachelor in Tongji University</li>
+<li>HKUST RedBird PhD Award</li>
+<li>HKUST RedBird Academic Excellence Award *2</li>
+<li>Website: <a class="btn--orange" href="https://zqj2333.github.io/">Qijun Zhang</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Yao Lu"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Yao Lu</h3><div class="cohort">(23&#x27;Fall)</div><ul>
+<li>Bachelor in Southeast University, Master in Fudan University</li>
+<li>Website: <a class="btn--orange" href="https://norayaolu.github.io/">Yao Lu</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Shang Liu"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Shang Liu</h3><div class="cohort">(23&#x27;Fall)</div><ul>
+<li>Bachelor in Beihang University</li>
+<li>Website: <a class="btn--orange" href="https://devinshang.github.io/">Shang Liu</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Jing Wang"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Jing Wang</h3><div class="cohort">(24&#x27;Spring)</div><ul>
+<li>Bachelor in Peking University, Master in HKU</li>
+<li>Website: <a class="btn--orange" href="https://jing-wang-1999.github.io/">Jing Wang</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Yugao Zhu"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Yugao Zhu</h3><div class="cohort">(24&#x27;Spring)</div><ul>
+<li>Bachelor in Tsinghua University</li>
+<li>Website: <a class="btn--orange" href="https://zyg18.github.io/">Yugao Zhu</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Wenji Fang"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Wenji Fang</h3><div class="cohort">(24&#x27;Fall)</div><ul>
+<li>Bachelor in NUAA, Master in HKUST (GZ)</li>
+<li>HKUST RedBird Academic Excellence Award</li>
+<li>ACM SIGDA Student Research Competition (SRC) 2nd Place Award, 2025</li>
+<li>Inaugural LLM-Aided Design (LAD) Fellowship, 2026 (7 awardees worldwide)</li>
+<li>Website: <a class="btn--orange" href="https://fangwenji.github.io/">Wenji Fang</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for ZheAn (Jay) Mok"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>ZheAn (Jay) Mok</h3><div class="cohort">(24&#x27;Fall)</div><ul>
+<li>Bachelor in Columbia University, Master in UBC</li>
+<li>Hong Kong PhD Fellowship Scheme (HKPFS)</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Mengming Li"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Mengming Li</h3><div class="cohort">(24&#x27;Fall)</div><ul>
+<li>Master in Zhejiang University</li>
+<li>HKUST RedBird Academic Excellence Award</li>
+<li>Website: <a class="btn--orange" href="https://limengming.github.io/">Mengming Li</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Wenkai Li"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Wenkai Li</h3><div class="cohort">(24&#x27;Fall)</div><ul>
+<li>Bachelor in HIT (Shenzhen)</li>
+<li>HKUST RedBird Academic Excellence Award</li>
+<li>Website: <a class="btn--orange" href="https://kevin333kevin.github.io/wenkaili.github.io/">Wenkai Li</a></li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Yuchao Wu"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Yuchao Wu</h3><div class="cohort">(25&#x27;Fall)</div><ul>
+<li>Bachelor in HUST, Master in HKUST (GZ)</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Buqing Xu"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Buqing Xu</h3><div class="cohort">(25&#x27;Fall)</div><ul>
+<li>Bachelor in Southeast University, Master in Tsinghua University</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Ziyan Guo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Ziyan Guo</h3><div class="cohort">(25&#x27;Fall)</div><ul>
+<li>Bachelor in HIT (Shenzhen)</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Zhicheng Guo"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Zhicheng Guo</h3><div class="cohort">(25&#x27;Fall)</div><ul>
+<li>Master in Xidian University</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Jingxiang Wang"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Jingxiang Wang</h3><div class="cohort">(26&#x27;Fall)</div><ul>
+<li>Bachelor in Nanjing University</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Hang Zhou"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Hang Zhou</h3><div class="cohort">(26&#x27;Fall)</div><ul>
+<li>Bachelor and Master in SusTech</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Jinghua Wang"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Jinghua Wang</h3><div class="cohort">(26&#x27;Fall)</div><ul>
+<li>Bachelor in University of Chinese Academy of Sciences</li>
+</ul></article><article class="student-card"><div class="student-portrait" role="img" aria-label="Portrait placeholder for Dimitrios Tsaras"><svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="22" r="12"/><path d="M10 56v-5a22 22 0 0 1 44 0v5"/></svg></div><h3>Dimitrios Tsaras</h3><div class="cohort">(Part-Time Student)</div><ul>
+<li>Master in HKUST</li>
+</ul></article></div>
 
 ----
 

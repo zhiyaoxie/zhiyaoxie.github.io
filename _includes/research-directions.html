@@ -1,0 +1,4 @@
+<div class="direction-grid v34-directions">
+{% for direction in site.data.research_directions %}
+<article class="card"><img class="research-illustration" src="{{ '/assets/images/research/' | append: direction.id | append: '.svg' | relative_url }}" alt="{{ direction.name | escape }} conceptual diagram" width="360" height="150"><h3>{{ direction.name | escape }}</h3><p>{{ direction.summary }}</p><a href="#papers-{{ direction.id }}">Selected publications</a></article>
+{% endfor %}</div>

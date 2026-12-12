@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+set -euo pipefail
+site_root="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+cd "$site_root"
+export BUNDLE_GEMFILE="$site_root/_tools/Gemfile"
+export BUNDLE_APP_CONFIG="$site_root/.bundle"
+export BUNDLE_PATH="$site_root/vendor/bundle"
+case "${1:-help}" in
+  setup)
+    bundle install
+    ;;
+  check)
+    python3 _tools/validate-research.py
+    if command -v node >/dev/null 2>&1; then
+      node --check assets/js/violet-publications.js
+    else
+      echo "Node is not installed; JavaScript syntax check skipped."
+    fi
+    ;;
+  build)
+    "$0" check
+    bundle exec jekyll build --safe
+    ;;
+  preview)
+    bundle exec jekyll serve --safe --config _config.yml,_config.dev.yml --host 127.0.0.1 --port "${2:-4000}"
+    ;;
+  status)
+    git status --short --branch
+    git log -3 --oneline
+    ;;
+  update)
+    if [ -n "$(git status --porcelain)" ]; then
+      echo "Working tree has local changes. Commit/review them before updating; nothing was changed." >&2
+      exit 1
+    fi
+    if ! git rev-parse --abbrev-ref --symbolic-full-name "@{upstream}" >/dev/null 2>&1; then
+      echo "This branch has no remote tracking branch yet. No update was attempted; configure it after an authorized first push/fetch." >&2
+      exit 1
+    fi
+    git pull --ff-only
+    ;;
+  *)
+    echo "Usage: _tools/site {setup|check|build|preview [port]|status|update}"
+    echo "No command commits, pushes, or deploys. setup/update require network access."
+    ;;
+esac
