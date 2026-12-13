@@ -1,15 +1,47 @@
-# Website maintenance
+# Website maintenance guide
 
-- This repository is Zhiyao Xie's Jekyll academic website. Preserve the approved V3.4 Unified Violet design unless explicitly asked to change it.
-- Work on a named working branch. Do not push, merge into the publishing branch, deploy, change DNS, rewrite history, or delete resources unless the user explicitly authorizes that action.
-- Before editing, run `git status --short --branch`. Preserve unrelated user changes. Do not automatically stash or discard them.
-- Do not execute the legacy `fastpush.sh`; it commits and pushes without a review step.
-- Publications have one canonical source: `_includes/publications-records.md`. Research selections and descriptions live in `_data/research_directions.json`; shared rendering is in `_includes/research-*.html`.
-- Preserve full titles, author order, student underlines, corresponding-author marks, venues, years, awards and existing links. Never invent missing information. If a selected paper's first line changes, update its `match` and run the reference validator.
-- `_includes/media-coverage.md` is included at the end of News. Blog articles were intentionally removed.
-- Home statistics are maintained in `_includes/home-statistics.html`. EDA subgroup counts are computed from the canonical publication records. Other statistics and citation badges are author-provided; do not silently change them.
-- Preserve original photos, seven-photo gallery order, 20-second interval, student portrait placeholders, old URLs, CNAME, and existing PDF/PPT/video resources.
-- Use `_tools/site check` after content edits and `_tools/site build` after layout/template/JavaScript edits. Keep checks proportional. Do not add dependencies or frameworks without a concrete need.
-- Keep generated ZIPs, screenshots, standalone HTML, caches, and gems outside version control. Do not blanket-ignore `files/` or other published resource directories.
-- Multi-computer handoff requires an explicit Git commit and an authorized push of the working branch; uncommitted local edits do not sync. Do not assume a branch push is safe for production until Pages/Actions settings have been inspected.
-- Summarize changed files and validation. Distinguish local success from an unverified production build.
+This is Zhiyao Xie's academic website: https://zhiyaoxie.com/.
+Repository: https://github.com/zhiyaoxie/zhiyaoxie.github.io.
+Keep this file as durable guidance for future agents, not a chat transcript or task log. Read `README.md` for everyday commands and the content-file map. The user's current instructions determine the requested scope.
+
+## Start each task
+
+- Inspect `git status --short --branch`, the current remote, and relevant files before editing. Preserve unrelated edits; never automatically stash, discard, or overwrite them.
+- Use the current checkout as the source of truth. Do not assume another computer's files, dependencies, credentials, or chat history are available.
+- Keep changes focused on the request. Routine edits can stay on the user's current branch; use a separate working branch for larger changes when useful. Do not switch branches with unrelated edits without checking their implications.
+- Complete authorized local work without repeatedly asking about established design choices. Ask only for information or authorization that is actually missing.
+
+## Design and content
+
+- Maintain the existing Jekyll + Markdown + CSS + JavaScript architecture and Unified Violet design unless the user requests a redesign. Avoid unnecessary frameworks and dependencies.
+- Preserve the personal/research homepage, information density, navigation, responsive layouts, real photos, gallery order and behavior, and student-photo placeholders unless the task changes them.
+- Keep existing page URLs, resource paths, attribution, and `LICENSE`. Do not remove academic resources merely because a text search finds no reference: external sites may link to them.
+- Preserve exact publication titles, author order, student and corresponding-author marks, venues, dates, acceptance rates, awards, and resource links. Never invent academic claims or links. Citation/star counts are author-provided unless explicitly verified; do not silently update them.
+
+## Shared data and editing rules
+
+- `_includes/publications-records.md` is the canonical publication source. Research selections and descriptions are in `_data/research_directions.json`, rendered by shared `_includes/research-*.html` templates.
+- When changing the first line of a selected publication, update its JSON `match` and run the reference validator. Removing a paper from a research selection must not remove its full publication record.
+- The six research directions organize homepage/Research showcases, not the full publication database. Preserve the full page's keyword, year, and venue filters and its peer-reviewed-only count.
+- `_includes/home-statistics.html` holds homepage statistics. EDA venue subtotals derive from publication records; other headline figures require intentional updates.
+- Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news.
+- Prefer existing shared sources over duplicate content. Check the actual files for current names, order, counts, and implementation details rather than keeping snapshots of those values here.
+
+## Validation
+
+- After content edits, run `bash _tools/site check`. After template, CSS, or JavaScript edits, also run `bash _tools/site build` and inspect the affected page when feasible.
+- For documentation-only edits, check the diff and referenced commands/paths; no full site build is needed.
+- Keep testing proportional. Report what passed and any unverified behavior; a local build or successful Push does not prove production deployment succeeded.
+- Use `README.md` for dependency setup and preview commands. Keep generated output, ZIPs, screenshots, caches, and installed gems out of Git; do not blanket-ignore published resource folders.
+
+## Multi-computer sync and publishing
+
+- Each computer uses its own clone outside Dropbox, normally `~/Documents/Codex/zhiyaoxie-website`. GitHub synchronizes committed and pushed files, not local chat history or uncommitted changes.
+- `bash sync-down.sh` updates a clean `master` checkout using fast-forward only. On other branches, inspect the upstream and use the appropriate Git workflow.
+- `bash sync-up.sh "message"` stages all non-ignored changes, commits, and pushes `master`. Review the full diff first; do not use it if unrelated edits would be included.
+- GitHub Pages is configured to deploy from `master`. Pushing that branch publishes the site. Do not Push, merge into the publishing branch, deploy, change DNS, force-push, or rewrite history without explicit authorization in the current task. A previous task's release approval is not standing permission to publish future edits.
+- If local and remote work diverge, preserve both and resolve deliberately; do not force-sync or discard changes. Git author name/email is not proof of the authenticated GitHub account.
+
+## Keeping this guide useful
+
+Update this file when enduring maintenance rules or architecture change, and update `README.md` when everyday commands change. Keep temporary plans, exact publication counts, machine-specific paths, and chat handoffs out of this guide. Summarize completed work and remaining issues concisely in chat.
