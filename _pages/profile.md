@@ -21,7 +21,7 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 ## Award & Honors
 
 * **ACM SIGDA Outstanding New Faculty Award, 2026** <small class="honor-note">1 awardee worldwide per year</small>
-* HKUST SENG GRF Support Fund, 2026 <small class="honor-note">For <strong>3 consecutive GRF grants</strong></small>
+* HKUST SENG GRF Support Fund, 2026 <small class="honor-note">For 3 consecutive GRF grants</small>
 * Stanford University's list of the World's Top 2% Scientists, 2026     
 * ASP-DAC 2026 Best Paper Nomination, 2026      
 * **ACM ASPLOS 2026 Best Paper Award, 2026** <small class="honor-note">5 out of 1029</small>
@@ -50,6 +50,6 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 * <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> Most Popular Poster Award, ICCD, 2026  
 * <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> IEEE LLM-Aided Design (LAD) Fellowship, 2026 <small class="honor-note">Only non-US awardee</small> <small class="honor-note">US$ 10,000 cash prize</small>
 * <span style="color:DimGray; font-size:90%">[Ziyan Guo, Yuchao Wu]</span> 3rd Place Award, EDAthon Programming Contest, 2026
-* <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> 2nd Place Award, ACM SIGDA Student Research Competition (SRC), 2025
+* <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> 2nd Place Award, ACM SIGDA Student Research Competition, 2025
 
 [Talks](/talks/) · [Experience](/experience/)
