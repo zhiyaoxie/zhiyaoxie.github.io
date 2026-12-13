@@ -49,4 +49,18 @@ bash _tools/site preview   # http://127.0.0.1:4000/，Ctrl+C 停止
 修改精选论文标题时，同步研究方向数据中的 `match`。首页新闻摘要与完整 News 需按需同步修改。
 AI 协作请先阅读 `AGENTS.md`。保留真实照片、论文资源及原始链接；不提交 `_site/`、`vendor/`、预览 ZIP 等生成文件。
 
+## 首页照片
+
+新增或替换首页照片时，维护助手会按 `AGENTS.md` 的要求同步生成或更新 WebP 副本。仅将文件放入目录不会触发转换。手动维护时可在项目根目录使用 libwebp 提供的 `cwebp`，例如：
+
+```bash
+mkdir -p images/webp
+cwebp -q 86 -m 6 -resize 0 800 images/CityU_award.png -o images/webp/CityU_award.webp
+```
+
+- 高清原图保存在 `images/`，同名副本放在 `images/webp/`。保留已有图片链接。相册页 `_pages/photos.html` 使用高清原图。
+- 保持原始比例，图库照片高度上限为 800 像素，头像为 680 像素。原图较小时省略 `-resize 0 800`，避免放大。
+- 首页 `_pages/about.md` 引用 `/images/webp/文件名.webp`。轮播图使用 `loading="lazy" decoding="async"`，首屏头像直接加载。
+- 本地预览时检查头像和轮播图能否正常显示。提交时一并包含新增或更新的原图、WebP 副本和页面引用。
+
 基于 academicpages / Minimal Mistakes 模板；保留原始 `LICENSE`。

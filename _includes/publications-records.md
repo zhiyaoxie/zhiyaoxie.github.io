@@ -78,7 +78,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 <span style="color:DimGray; font-size:95%">    In 2026:</span>   
 
 * [NeurIPS'26](https://iccad.com/){: .btn} <span style="color:DarkBlue">GEM: Interpretable Language Models via Geometric Embedding Alignment</span>     
-<span style="color:DimGray; font-size:85%"> <u>Dimitris Tsaras</u>, Yankun Hong, Lei Chen, <span style="color:black">**Zhiyao Xie**</span>, and Mingxuan Yuan</span>     
+<span style="color:DimGray; font-size:85%"> <u>Dimitrios Tsaras</u>, Yankun Hong, Lei Chen, <span style="color:black">**Zhiyao Xie**</span>, and Mingxuan Yuan</span>     
 <span style="font-size:95%">Advances in Neural Information Processing Systems (NeurIPS), 2026. <span style="font-size:85%">*(Acceptance rate=25.7%)*</span></span>     
 <span style="font-size:85%">Sydney, Australia, December 6–12, 2026.</span>  
 

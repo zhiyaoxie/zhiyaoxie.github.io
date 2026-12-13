@@ -5,21 +5,27 @@ permalink: /news/
 ---
 
 
+<div class="news-items" markdown="1">
+
+* <span style="color:DimGray; font-size:85%">[2026/12]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 NeurIPS'26 papers (GEM and DiversePlace) presented in Sydney, Australia. My student *Dimitrios* is the first author of GEM.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> My student *Shang* received the 2027 IEEE LLM-Aided Design (LAD) Fellowship. He is the only recipient outside the US.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 DATE'27 papers (BUTTRESS and ReCAP) to be presented in Dresden, Germany.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 HPCA'27 paper (GPS) to be presented in Salt Lake City, US, first-authored by my student *Buqing*.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 4 ICCAD'26 papers (Dr. RTL, E-Layout, CorrectRTL, AssertLLM2) presented in San Jose, US, all first-authored by my students: *Wenji*\*2, *Jing*, and *Yuchao*.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 MICRO'26 paper (HALO) presented in Athens, Greece, first-authored by my student: *Qijun*.</span>
+* <span style="color:DimGray; font-size:85%">[2026/09]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 6 ASP-DAC'27 papers to be presented in Tokyo, Japan, including 4 regular papers (UnifyPower, RAP, PP2Tree, and DeepResub) and 2 invited papers. All 6 are first-authored by my students *Qijun*, *Shang*, *Dimitrios*, and *Wenji*.</span>
 * <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ACM SIGDA Outstanding New Faculty Award in Long Beach, USA.</span>  
-* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 4 ICCAD'26 papers (Dr. RTL, E-Layout, CorrectRTL, AssertLLM2) to be presented in San Jose, US, all first-authored by my students: *Wenji*\*2, *Jing*, and *Yuchao*.</span>     
-* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 MICRO'26 paper (HALO) to be presented in Athens, Greece, first-authored by my student: *Qijun*.</span>     
 * <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ACM TODAES'26 paper (OSCAR) accepted, first-authored by my student: *Jay*.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 9 DAC'26 papers (COOL, ComPart, IMPart, LEAP, RTL-Sequencer, G-Power, RTL-BenchMT, FSGen, ShortCircuit) presented in Long Beach, US, all 9 first-authored by my students: *Qijun*, *Yao*, *Jing*, *Wenkai*, *Yugao*, *Jay*, *Ziyan*, and *Dimitrios*. Acceptance rate=22%.</span>
 * <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Crimson">(Grant)</span> A Research Grants Council (RGC) General Research Fund (GRF) led by me is granted, securing HKD 1,104,563. It scored 5.0/5.0. Thanks RGC!</span>  
 * <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ACM TODAES'26 paper (Survey of Circuit Foundation Model) accepted, first-authored by my student: *Wenji*.</span>     
-* <span style="color:DimGray; font-size:85%">[2026/05]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 ISCA'26 papers (ICP, DySHARP) to be presented in Raleigh, US, both first-authored by my students: *Mengming* and *Qijun*.</span>     
-* <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 9 DAC'26 papers (COOL, ComPart, IMPart, LEAP, RTL-Sequencer, G-Power, RTL-BenchMT, FSGen, ShortCircuit) to be presented in Long Beach, US, all 9 first-authored by my students: *Qijun*, *Yao*, *Jing*, *Wenkai*, *Yugao*, *Jay*, *Ziyan*, and *Dimi*. Acceptance rate=22%.</span>     
+* <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 ISCA'26 papers (ICP, DySHARP) presented in Raleigh, US, both first-authored by my students: *Mengming* and *Qijun*.</span>
+* <span style="color:DimGray; font-size:85%">[2026/04]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 DATE'26 paper (DAPO) presented in Verona, Italy.</span>
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the TPC Member of ICCAD'26.</span>  
-
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ASPLOS'26 Best Paper Award in Pittsburgh.</span>  
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ASPLOS'26 paper (PF-LLM) presented in Pittsburgh. Acceptance rate=14.5%.</span>   
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the CityU HK EE Young Alumni Award.</span>  
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the TPC Track Co-Chair of ISEDA'26.</span>  
-* <span style="color:DimGray; font-size:85%">[2026/02]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 9 DAC'26 papers (COOL, ComPart, IMPart, LEAP, RTL-Sequencer, G-Power, RTL-BenchMT, FSGen, ShortCircuit) to be presented in Long Beach, all 9 first-authored by my students: *Qijun*, *Yao*, *Jing*, *Wenkai*, *Yugao*, *Jay*, *Ziyan*, and *Dimi*. Acceptance rate=22%.</span>    
 * <span style="color:DimGray; font-size:85%">[2026/02]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 IEEE TCAD'26 paper (ATLAS-extension) accepted, first-authored by my student *Wenkai*.</span>   
 * <span style="color:DimGray; font-size:85%">[2026/01]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 IEEE TCAD'26 paper (MFSPart) accepted, first-authored by my student *Yugao*.</span>   
 * <span style="color:DimGray; font-size:85%">[2026/01]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ASP-DAC'26 paper (ReadyPower) presented in Hong Kong, first-authored by my student *Qijun*. Acceptance rate=29.9%. This paper scored the 2nd highest in the track.</span>   
@@ -41,7 +47,7 @@ permalink: /news/
 * <span style="color:DimGray; font-size:85%">[2025/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ISCA'25 paper (Prophet) presented in Tokyo, first-authored by my student *Mengming*. Acceptance rate=23%. </span>  
 * <span style="color:DimGray; font-size:85%">[2025/06]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> <span style="color:Navy">(Talk)</span> Organized a 3-hour tutorial about "Foundation AI model and its applications in EDA" at DAC'25. Speakers include Prof Ang Li, Dr Wei Wen, and myself.</span>  
 * <span style="color:DimGray; font-size:85%">[2025/06]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the PhD Forum Co-Chair and a Session Chair at DAC'25.</span>  
-* <span style="color:DimGray; font-size:85%">[2025/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 5 DAC'25 papers (NetTAG, AutoPower, ATLAS, SynCircuit, ELF) presented in San Francisco, all 5 first-authored by my students: *Qijun*, *Wenkai*, *Wenji*, *Yao*, *Shang*, and *Dimi*. Acceptance rate=23%.</span>   
+* <span style="color:DimGray; font-size:85%">[2025/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 5 DAC'25 papers (NetTAG, AutoPower, ATLAS, SynCircuit, ELF) presented in San Francisco, all 5 first-authored by my students: *Qijun*, *Wenkai*, *Wenji*, *Yao*, *Shang*, and *Dimitrios*. Acceptance rate=23%.</span>   
 * <span style="color:DimGray; font-size:85%">[2025/05]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Start to serve as the Chair of IEEE Council on Electronic Design Automation (CEDA) Hong Kong Chapter.</span>  
 * <span style="color:DimGray; font-size:85%">[2025/05]</span> <span style="font-size:95%"> <span style="color:Navy">(Talk)</span> Delivered an invited talk "AI-Assisted EDA: from Supervised Learning to Circuit Foundation Model" at Synopsys, ACCESS Symposium, and ISEDA'25 special session.</span>  
 * <span style="color:DimGray; font-size:85%">[2025/05]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Organized and chaired a panel about "foundation AI model for EDA" at ISEDA'25. Speakers include Prof Qiang Xu, Prof Cheng Zhuo, Prof Huawei Li, Prof Fan Yang, and Dr Mingxuan Yuan.</span>     
@@ -116,6 +122,8 @@ permalink: /news/
 * <span style="color:DimGray; font-size:85%">[2022/06]</span> <span style="font-size:95%"> Joined HKUST ECE as a tenure-track Assistant Professor.</span>   
 * <span style="color:DimGray; font-size:85%">[2022/05]</span> <span style="font-size:95%"> Received Ph.D. Degree from Duke University.</span>
 
+
+</div>
 
 {% capture media_coverage %}{% include media-coverage.md %}{% endcapture %}
 {{ media_coverage | markdownify }}

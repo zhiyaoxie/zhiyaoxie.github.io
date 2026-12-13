@@ -27,6 +27,11 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 - Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news.
 - Prefer existing shared sources over duplicate content. Check the actual files for current names, order, counts, and implementation details rather than keeping snapshots of those values here.
 
+## Homepage photos
+
+- Whenever adding or replacing a homepage photo, automatically generate or refresh its matching `images/webp/<basename>.webp` in the same edit. Follow the conversion settings in `README.md`. Preserve the original in `images/` and keep existing public URLs working.
+- Reference the WebP copy from the homepage. Use lazy loading and asynchronous decoding for gallery slides, and load the above-the-fold portrait eagerly. Keep full-resolution photos on the Photos page. Verify the rendered paths and include the WebP assets with the site changes.
+
 ## Validation
 
 - After content edits, run `bash _tools/site check`. After template, CSS, or JavaScript edits, also run `bash _tools/site build` and inspect the affected page when feasible.

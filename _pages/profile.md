@@ -20,24 +20,25 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 
 ## Award & Honors
 
-* **ACM SIGDA Outstanding New Faculty Award, 2026 (1 awardee worldwide per year)**   
+* **ACM SIGDA Outstanding New Faculty Award, 2026** <small class="honor-note">1 awardee worldwide per year</small>
+* HKUST SENG GRF Support Fund, 2026 <small class="honor-note">For <strong>3 consecutive GRF grants</strong></small>
 * Stanford University's list of the World's Top 2% Scientists, 2026     
 * ASP-DAC 2026 Best Paper Nomination, 2026      
-* **ACM ASPLOS 2026 Best Paper Award, 2026 (5 out of 1029)**   
-* **CityU HK EE Young Alumni Awards 2026 (1-2 awardees per year)**   
-* ASP-DAC 2025 Best Paper Nomination, 2025 (13 out of 537)   
+* **ACM ASPLOS 2026 Best Paper Award, 2026** <small class="honor-note">5 out of 1029</small>
+* **CityU HK EE Young Alumni Awards 2026** <small class="honor-note">1-2 awardees per year</small>
+* ASP-DAC 2025 Best Paper Nomination, 2025 <small class="honor-note">13 out of 537</small>
 * **Faculty Teaching Excellence Appreciation Award, ECE Department, 2023/24**   
-* ACM/IEEE ISLPED 2024 Best Paper Nomination, 2024 (8 out of 167)   
-* IEEE LAD 2024 Best Paper Nomination, 2024 (6 out of 80)    
-* **RGC HK Early Career Award, 2023 (7 out of 525 early-career faculty members)**     
-* **WAIC Yufan Award - Bright Star, 2023 (Top 10 AI researchers under age of 35)**   
-* **ACM Outstanding Dissertation Award in EDA, 2023 (1 awardee worldwide per year)**  
-* **EDAA Outstanding Dissertation Award, 2023 (4 awardees worldwide per year)**   
-* **ASP-DAC 2023 Best Paper Award, 2023 (2 out of 328)**   
-* ASP-DAC 2023 Best Paper Nomination, 2023 (11 out of 328)  
+* ACM/IEEE ISLPED 2024 Best Paper Nomination, 2024 <small class="honor-note">8 out of 167</small>
+* IEEE LAD 2024 Best Paper Nomination, 2024 <small class="honor-note">6 out of 80</small>
+* **RGC HK Early Career Award, 2023** <small class="honor-note">7 out of 525 early-career faculty members</small>
+* **WAIC Yufan Award - Bright Star, 2023** <small class="honor-note">Top 10 AI researchers under age of 35</small>
+* **ACM Outstanding Dissertation Award in EDA, 2023** <small class="honor-note">1 awardee worldwide per year</small>
+* **EDAA Outstanding Dissertation Award, 2023** <small class="honor-note">4 awardees worldwide per year</small>
+* **ASP-DAC 2023 Best Paper Award, 2023** <small class="honor-note">2 out of 328</small>
+* ASP-DAC 2023 Best Paper Nomination, 2023 <small class="honor-note">11 out of 328</small>
 * ACM TODAES Distinguished Reviewer, 2022   
 * **ACM SIGDA SRF Best Research Poster Award, 2022**   
-* **IEEE/ACM MICRO 2021 Best Paper Award, 2021 (1 out of 430)**
+* **IEEE/ACM MICRO 2021 Best Paper Award, 2021** <small class="honor-note">1 out of 430</small>
 * ECE Ph.D. Fellowship, Duke University, 2018   
 * Dean’s List for all 8 UG Semesters, CityU HK, 2013-2017  
 * Outstanding Student Prize, CityU HK, 2016  
@@ -45,9 +46,9 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 
 ## Other Award & Honors of My Students
 
-* <span style="color:DimGray; font-size:90%">[Shang Liu]</span> IEEE LLM-Aided Design (LAD) Fellowship, 2027 (the only non-US awardee)  
+* <span style="color:DimGray; font-size:90%">[Shang Liu]</span> IEEE LLM-Aided Design (LAD) Fellowship, 2027 <small class="honor-note">Only non-US awardee</small> <small class="honor-note">US$ 10,000 cash prize</small>
 * <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> Most Popular Poster Award, ICCD, 2026  
-* <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> IEEE LLM-Aided Design (LAD) Fellowship, 2026 (the only non-US awardee)   
+* <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> IEEE LLM-Aided Design (LAD) Fellowship, 2026 <small class="honor-note">Only non-US awardee</small> <small class="honor-note">US$ 10,000 cash prize</small>
 * <span style="color:DimGray; font-size:90%">[Ziyan Guo, Yuchao Wu]</span> 3rd Place Award, EDAthon Programming Contest, 2026
 * <span style="color:DimGray; font-size:90%">[Wenji Fang]</span> 2nd Place Award, ACM SIGDA Student Research Competition (SRC), 2025
 
