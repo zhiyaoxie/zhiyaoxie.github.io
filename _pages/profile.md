@@ -4,6 +4,8 @@ title: "About & honors"
 permalink: /profile/
 ---
 
+<div class="profile-bio" markdown="1">
+
 Assistant Professor    
 *Hong Kong University of Science and Technology (HKUST)*
 
@@ -15,6 +17,8 @@ He has served as the TPC Member/TPC Track Chair/Student Forum Chair of all major
 
 My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other/bio-Chinese.pdf){: .btn--paper}  
 
+
+</div>
 
 <span id="award-honors"></span>
 
