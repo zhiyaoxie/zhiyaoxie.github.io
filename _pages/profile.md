@@ -27,7 +27,7 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 * **ACM ASPLOS 2026 Best Paper Award, 2026** <small class="honor-note">5 out of 1029</small>
 * **CityU HK EE Young Alumni Awards 2026** <small class="honor-note">1-2 awardees per year</small>
 * ASP-DAC 2025 Best Paper Nomination, 2025 <small class="honor-note">13 out of 537</small>
-* **Faculty Teaching Excellence Appreciation Award, ECE Department, 2023/24**   
+* **Faculty Teaching Excellence Appreciation Award, ECE Department, 2024**   
 * ACM/IEEE ISLPED 2024 Best Paper Nomination, 2024 <small class="honor-note">8 out of 167</small>
 * IEEE LAD 2024 Best Paper Nomination, 2024 <small class="honor-note">6 out of 80</small>
 * **RGC HK Early Career Award, 2023** <small class="honor-note">7 out of 525 early-career faculty members</small>
