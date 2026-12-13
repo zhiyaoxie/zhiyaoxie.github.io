@@ -126,6 +126,8 @@ include:
 exclude:
   - AGENTS.md
   - fastpush.sh
+  - sync-down.sh
+  - sync-up.sh
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
