@@ -79,3 +79,12 @@ html{scroll-padding-top:115px}.home-jumps{position:sticky;top:0;z-index:15;backg
 .content .publist a[class^="btn"],.content .feature-paper .record a[class^="btn"]{font-size:13.5px}
 .pagehead .eyebrow,.hero .eyebrow,#people-opportunities .eyebrow{font-size:13px}
 #people-opportunities .people-summary h3{font-size:19.5px}
+
+/* Short and full biographies */
+.homebio .bio-org,.profile-bio .bio-org{color:#6142a2;font-weight:550}
+.homebio strong,.profile-bio strong{font-weight:650}
+.homebio p,.profile-bio p{line-height:1.7}
+.profile-bio{max-width:86ch}
+.profile-bio .bio-role{padding-left:16px;border-left:3px solid #bca3ee;color:var(--muted)}
+.profile-bio .bio-role strong{font-size:19px;color:var(--ink)}
+.profile-bio h2{font-size:19px;letter-spacing:normal;line-height:1.35;margin:24px 0 8px}
