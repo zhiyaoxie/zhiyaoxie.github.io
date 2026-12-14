@@ -76,7 +76,7 @@ cwebp -q 86 -m 6 -resize 0 800 images/CityU_award.png -o images/webp/CityU_award
 
 ## 查询访客统计
 
-在 GoatCounter 后台点击用户名 → API，创建仅含 Stats 权限的密钥。运行以下任一命令后在终端隐藏输入密钥，也可使用环境变量 `GOATCOUNTER_API_TOKEN`。不要把密钥放入代码、配置文件或命令行参数。
+在 GoatCounter 后台点击用户名 → API，创建仅含 Stats 权限的密钥。在 Mac 上运行 `bash visitor-stats.sh --save-token`，按终端提示粘贴密钥并回车，可保存或更新钥匙串中的凭据（服务 `zhiyaoxie.goatcounter.com`，账户 `visitor-stats`）。查询时优先读取环境变量 `GOATCOUNTER_API_TOKEN`，其次读取 Mac 钥匙串，最后提示手动输入。不要把密钥放入代码、配置文件或命令行参数。
 
 ```bash
 bash visitor-stats.sh             # 累计，自 2026-12-01（接入月份）起

@@ -6,6 +6,7 @@ import json
 import os
 import re
 import sys
+import subprocess
 from urllib import error, parse, request
 
 # The first tracking script was configured in December 2026.
@@ -60,16 +61,40 @@ def report(query, top):
     }
 
 
+def keychain(save=False):
+    action = "add" if save else "find"
+    cmd = ["/usr/bin/security", action + "-generic-password",
+           "-s", "zhiyaoxie.goatcounter.com", "-a", "visitor-stats"]
+    if save:
+        # A trailing -w prompts directly in Terminal, keeping the token out of argv.
+        return subprocess.run(cmd + ["-U", "-w"], check=True)
+    result = subprocess.run(cmd + ["-w"], stdout=subprocess.PIPE,
+                            stderr=subprocess.DEVNULL, text=True)
+    return result.stdout.strip() if result.returncode == 0 else ""
+
+
 def main():
     parser = argparse.ArgumentParser(description="查询 zhiyaoxie.goatcounter.com 的统计数据（只读）")
     parser.add_argument("period", nargs="?", default="all", choices=["all", "7", "30"],
                         help="累计或最近 7 / 30 个自然日，含今天，按香港时间")
     parser.add_argument("--top", type=int, default=10, help="显示前 N 项（1–100）")
     parser.add_argument("--json", action="store_true", help="输出 JSON 到标准输出")
+    parser.add_argument("--save-token", action="store_true", help="保存或更新本机 macOS 钥匙串中的 Token")
     args = parser.parse_args()
+    if args.save_token:
+        if sys.platform != "darwin" or not sys.stdin.isatty():
+            parser.error("请在 Mac 的交互式终端中保存 Token。")
+        try:
+            keychain(save=True)
+        except (OSError, subprocess.CalledProcessError):
+            sys.exit("未能保存 Token，请检查钥匙串是否已解锁。")
+        print("已保存到 macOS 钥匙串。")
+        return
     if not 1 <= args.top <= 100:
         parser.error("--top 范围为 1–100")
     token = os.environ.get("GOATCOUNTER_API_TOKEN", "").strip()
+    if not token and sys.platform == "darwin":
+        token = keychain()
     if not token:
         if not sys.stdin.isatty():
             parser.error("请在交互式终端运行，或设置 GOATCOUNTER_API_TOKEN。")
