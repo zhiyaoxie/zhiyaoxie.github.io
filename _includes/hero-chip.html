@@ -33,9 +33,13 @@
   <g class="chip" transform="translate(275 175)">
     <rect x="-89" y="-89" width="178" height="178" rx="14" fill="url(#chip-case)" stroke="#cfbcff" stroke-width="2"/>
     <use href="#chip-banks" fill="#9274d2"/>
-    {% for i in (0..3) %}
-      <g transform="rotate({{ i | times: 90 }})">
-        <rect class="chip-tiles" style="animation-delay:-{{ i }}s" x="-30" y="-76" width="16" height="16" rx="3" fill="#e4d6ff"/>
+    {% comment %}Opposite sides share a phase, giving two clockwise trails.{% endcomment %}
+    {% for side in (0..3) %}
+      <g transform="rotate({{ side | times: 90 }})" fill="#f4eeff">
+        {% for tile in (0..5) %}
+          {% assign phase = side | times: 6 | plus: tile | modulo: 12 | minus: 12 %}
+          <rect class="chip-tile" style="--phase:{{ phase }}" x="{{ tile | times: 23 | minus: 76 }}" y="-76" width="16" height="16" rx="3"/>
+        {% endfor %}
       </g>
     {% endfor %}
     <g class="chip-response" opacity="0" clip-path="url(#chip-boundary)">
