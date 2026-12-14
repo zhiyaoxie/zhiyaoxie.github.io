@@ -73,3 +73,26 @@ cwebp -q 86 -m 6 -resize 0 800 images/CityU_award.png -o images/webp/CityU_award
 - 本地预览时检查头像和轮播图能否正常显示。提交时一并包含新增或更新的原图、WebP 副本和页面引用。
 
 基于 academicpages / Minimal Mistakes 模板；保留原始 `LICENSE`。
+
+## 查询访客统计
+
+在 GoatCounter 后台点击用户名 → API，创建仅含 Stats 权限的密钥。运行以下任一命令后在终端隐藏输入密钥，也可使用环境变量 `GOATCOUNTER_API_TOKEN`。不要把密钥放入代码、配置文件或命令行参数。
+
+```bash
+bash visitor-stats.sh             # 累计，自 2026-12-01（接入月份）起
+bash visitor-stats.sh 7           # 最近 7 天，含今天
+bash visitor-stats.sh 30 --top 5  # 最近 30 天，各类别前 5 项
+bash visitor-stats.sh --json      # 输出汇总 JSON，不写入网站
+```
+
+查询按香港时间从首日零点开始。总计和事件使用 GoatCounter API 原值，跨日累计并非全时段去重人数。地区数据受平台的地理统计口径影响。脚本不修改网站，也不会开启公开地图。
+
+### 恢复访客地图
+
+地图和折叠面板的备份保存在 `_tools/visitor-panel.patch`，随 Git 同步。仅在需要恢复时，从项目根目录运行：
+
+```bash
+git apply --check _tools/visitor-panel.patch && git apply _tools/visitor-panel.patch
+```
+
+恢复后，本地预览使用模拟数据，正式站默认仍不展示地图。公开前需接入真实汇总数据并开启 `show_visitor_stats`。如果补丁检查失败，请对照当前模板手动合并。

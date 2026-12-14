@@ -1,6 +1,7 @@
 # Develop override settings
 
 url: http://localhost:4000
+goatcounter_code: ""
 
 analytics:
   provider: false

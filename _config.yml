@@ -72,6 +72,9 @@ social:
 
 
 # Analytics
+# Set the public site code to start counting.
+goatcounter_code: "zhiyaoxie"
+
 analytics:
   provider               :  "google-universal" # false (default), "google", "google-universal", "custom"
   google:
