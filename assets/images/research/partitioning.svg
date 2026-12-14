@@ -1,1 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title"><title id="title">Circuit Partitioning — conceptual placeholder</title><style>rect,circle{fill:#eee7f8;stroke:#9878c9;stroke-width:1.8}path{stroke:#6846b6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}text{fill:#57378c;font:12px Arial,sans-serif;stroke:none}</style><rect width="360" height="150" rx="9" style="fill:#faf7ff;stroke:none"/><rect x="12" y="15" width="145" height="120" rx="18" stroke-dasharray="5 5"/><rect x="203" y="15" width="145" height="120" rx="18" stroke-dasharray="5 5"/><path d="M40 45 L115 35 L90 108 L40 45 M115 35 L245 43 M90 108 L310 107 M245 43 L315 55 L310 107 L245 43" fill="none"/><circle cx="40" cy="45" r="6"/><circle cx="115" cy="35" r="6"/><circle cx="90" cy="108" r="6"/><circle cx="245" cy="43" r="6"/><circle cx="315" cy="55" r="6"/><circle cx="310" cy="107" r="6"/><text x="178" y="81" text-anchor="middle">Cut</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+<title id="title">Circuit partitioning — two partitions and their cut nets</title>
+<defs>
+  <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#7852c8"/></marker>
+  <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#faf8ff"/><stop offset="1" stop-color="#f2edfc"/></linearGradient>
+</defs>
+<rect width="360" height="150" rx="9" fill="url(#wash)"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="14" width="136" height="101" rx="14" fill="#f0e9ff" stroke="#a48ad8"/>
+<rect x="210" y="14" width="136" height="101" rx="14" fill="#e8f6f4" stroke="#7fbdb5"/>
+<path d="M39 54L72 32 110 48 78 75 39 54 56 94 78 75 120 92 110 48M72 32L78 75M56 94L120 92" fill="none" stroke="#a48ad8" stroke-width="1.6" />
+<path d="M225 42L275 34 312 60 296 94 253 82 225 42 237 99 253 82 275 34M237 99L296 94M253 82L312 60" fill="none" stroke="#71afa9" stroke-width="1.6" />
+<path d="M110 48L225 42M120 92L253 82" fill="none" stroke="#7852c8" stroke-width="2" />
+<path d="M180 16V114" fill="none" stroke="#57378c" stroke-width="1.4" stroke-dasharray="4 5"/>
+<circle cx="39" cy="54" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="72" cy="32" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="78" cy="75" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="110" cy="48" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="120" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="56" cy="94" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="225" cy="42" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle cx="253" cy="82" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle cx="275" cy="34" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle cx="312" cy="60" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle cx="296" cy="94" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle cx="237" cy="99" r="6" fill="#dff4f0" stroke="#388986"/>
+<text x="82" y="134" font-size="12" fill="#57378c">Partition A</text>
+<text x="180" y="134" font-size="12" fill="#57378c">Cut nets</text>
+<text x="278" y="134" font-size="12" fill="#57378c">Partition B</text>
+</g>
+</svg>

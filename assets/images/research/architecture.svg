@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title"><title id="title">CPU Architecture Design — conceptual placeholder</title><style>rect,circle{fill:#eee7f8;stroke:#9878c9;stroke-width:1.8}path{stroke:#6846b6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}text{fill:#57378c;font:12px Arial,sans-serif;stroke:none}</style><rect width="360" height="150" rx="9" style="fill:#faf7ff;stroke:none"/><rect x="16" y="16" width="328" height="117" rx="7"/><text x="180.0" y="78.5" text-anchor="middle"></text><rect x="32" y="30" width="82" height="34" rx="7"/><text x="73.0" y="51.0" text-anchor="middle">Frontend</text><rect x="137" y="30" width="82" height="34" rx="7"/><text x="178.0" y="51.0" text-anchor="middle">Core</text><rect x="242" y="30" width="82" height="34" rx="7"/><text x="283.0" y="51.0" text-anchor="middle">Memory</text><path d="M73 64 V83 H283 V64 M178 64 V99" fill="none"/><rect x="113" y="99" width="130" height="24" rx="7"/><text x="178.0" y="115.0" text-anchor="middle">Interconnect</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title desc">
+  <title id="title">CPU Architecture Design — Hardware Prefetching</title>
+  <desc id="desc">The prefetcher observes cache accesses and requests predicted data from main memory before the CPU core needs it. The data fills the cache.</desc>
+  <defs>
+    <marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="7" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0 7 4 0 8Z" fill="#9878c9"/>
+    </marker>
+  </defs>
+  <rect width="360" height="150" rx="9" fill="#faf7ff"/>
+  <g stroke="#9878c9" stroke-width="1.6">
+    <rect x="10" y="10" width="191" height="130" rx="10" fill="#f3eefb"/>
+    <rect x="24" y="38" width="57" height="39" rx="6" fill="#eee7f8"/>
+    <rect x="114" y="38" width="73" height="39" rx="6" fill="#fff"/>
+    <rect x="279" y="23" width="71" height="105" rx="8" fill="#eee7f8"/>
+  </g>
+  <rect x="91" y="99" width="96" height="29" rx="6" fill="#eee7f8" stroke="#9878c9" stroke-width="1.6"/>
+  <g fill="#57378c" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="24" y="28" text-anchor="start" font-weight="bold">CPU</text>
+    <text x="52.5" y="62">Core</text>
+    <text x="150.5" y="54">Cache</text>
+    <text x="139" y="118">Prefetcher</text>
+    <text x="314.5" y="41">Main</text>
+    <text x="314.5" y="55">memory</text>
+    <text x="240" y="49">Data</text>
+    <text x="240" y="104">Prefetch</text>
+  </g>
+  <g fill="#c8b4e9">
+    <rect x="125" y="61" width="11" height="8" rx="2"/>
+    <rect x="139" y="61" width="11" height="8" rx="2"/>
+    <rect x="153" y="61" width="11" height="8" rx="2"/>
+    <rect x="167" y="61" width="11" height="8" rx="2" fill="#78bfb8"/>
+    <rect x="291" y="65" width="47" height="9" rx="2"/>
+    <rect x="291" y="78" width="47" height="9" rx="2" fill="#78bfb8"/>
+    <rect x="291" y="91" width="47" height="9" rx="2"/>
+    <rect x="291" y="104" width="47" height="9" rx="2"/>
+  </g>
+  <g fill="none" stroke="#6846b6" stroke-width="1.8" marker-end="url(#arrow)">
+    <path d="M88 58H112"/><path d="M88 58H83"/>
+    <path d="M278 58H189"/>
+    <path d="M150 78V97" stroke-dasharray="4 3"/>
+    <path d="M187 114H277" stroke-dasharray="5 4"/>
+  </g>
+</svg>

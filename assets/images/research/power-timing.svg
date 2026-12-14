@@ -1,1 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title"><title id="title">Early Power &amp; Timing Evaluation — conceptual placeholder</title><style>rect,circle{fill:#eee7f8;stroke:#9878c9;stroke-width:1.8}path{stroke:#6846b6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}text{fill:#57378c;font:12px Arial,sans-serif;stroke:none}</style><rect width="360" height="150" rx="9" style="fill:#faf7ff;stroke:none"/><path d="M15 40 H35 V20 H55 V55 H75 V35 H95 V50 H115 M15 83 Q40 45 65 90 T115 75 M135 20 V120 M150 55 H175 M150 90 H175" fill="none"/><rect x="185" y="24" width="160" height="40" rx="7"/><text x="265.0" y="48.0" text-anchor="middle">Power modeling</text><rect x="185" y="85" width="160" height="40" rx="7"/><text x="265.0" y="109.0" text-anchor="middle">Timing prediction</text><text x="67" y="135" text-anchor="middle">Signal waveforms</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+<title id="title">Early power and timing estimation from RTL activity</title>
+<defs>
+  <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#7852c8"/></marker>
+  <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#faf8ff"/><stop offset="1" stop-color="#f2edfc"/></linearGradient>
+</defs>
+<rect width="360" height="150" rx="9" fill="url(#wash)"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<rect x="14" y="25" width="125" height="79" rx="6" fill="#fff" stroke="#a48ad8"/>
+<path d="M27 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
+<path d="M52 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
+<path d="M77 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
+<path d="M102 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
+<path d="M127 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
+<path d="M23 51h10V37h15V51h15V37h15V51h15V37h15V51h20M23 73h19V59h29V73h24V59h33M23 94h34V80h18V94h32V80h21" fill="none" stroke="#7852c8" stroke-width="2" />
+<text x="77" y="127" font-size="12" fill="#57378c">RTL activity</text>
+<path d="M144 65H163V38H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<path d="M163 65V95H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<rect x="188" y="13" width="158" height="50" rx="6" fill="#fff" stroke="#a48ad8"/>
+<path d="M198 51H270" fill="none" stroke="#a48ad8" stroke-width="1.6" />
+<path d="M198 47L207 42 215 45 223 24 231 39 240 34 249 45 259 26 269 38" fill="none" stroke="#388986" stroke-width="2.4" />
+<text x="307" y="42" font-size="12" fill="#57378c">Power</text>
+<rect x="188" y="70" width="158" height="50" rx="6" fill="#fff" stroke="#a48ad8"/>
+<path d="M199 103V89H230V103H268M199 109H268" fill="none" stroke="#a48ad8" stroke-width="1.6" />
+<path d="M216 103V89H247V103" fill="none" stroke="#7852c8" stroke-width="2" />
+<path d="M230 83H247M230 80V86M247 80V86" fill="none" stroke="#388986" stroke-width="2" />
+<text x="307" y="99" font-size="12" fill="#57378c">Timing</text>
+</g>
+</svg>

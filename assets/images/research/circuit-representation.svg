@@ -1,1 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title"><title id="title">Circuit Representation Learning — conceptual placeholder</title><style>rect,circle{fill:#eee7f8;stroke:#9878c9;stroke-width:1.8}path{stroke:#6846b6;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}text{fill:#57378c;font:12px Arial,sans-serif;stroke:none}</style><rect width="360" height="150" rx="9" style="fill:#faf7ff;stroke:none"/><path d="M30 40 L90 30 L125 75 L80 115 L30 40 M30 40 L125 75 M90 30 L80 115" fill="none"/><circle cx="30" cy="40" r="6"/><circle cx="90" cy="30" r="6"/><circle cx="125" cy="75" r="6"/><circle cx="80" cy="115" r="6"/><path d="M145 75 H205" fill="none"/><rect x="221" y="25" width="122" height="100" rx="7"/><text x="282.0" y="79.0" text-anchor="middle"></text><rect x="235" y="45" width="13" height="58"/><rect x="258" y="54" width="13" height="49"/><rect x="281" y="63" width="13" height="40"/><rect x="304" y="72" width="13" height="31"/><text x="75" y="140" text-anchor="middle">Circuit graph</text><text x="281" y="140" text-anchor="middle">Learned embedding</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+<title id="title">Circuit representation — from circuit graph to learned embeddings</title>
+<defs>
+  <marker id="tip" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0L6 3 0 6Z" fill="#7852c8"/></marker>
+  <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#faf8ff"/><stop offset="1" stop-color="#f2edfc"/></linearGradient>
+</defs>
+<rect width="360" height="150" rx="9" fill="url(#wash)"/>
+<g font-family="Arial,sans-serif" text-anchor="middle" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M22 34L59 48 22 92 59 83 22 61 59 48 98 66 59 83M59 48V83" fill="none" stroke="#7852c8" stroke-width="1.6" />
+<circle cx="22" cy="34" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="22" cy="61" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="22" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
+<circle cx="59" cy="48" r="6" fill="#c8b1f0" stroke="#7852c8"/>
+<circle cx="59" cy="83" r="6" fill="#c8b1f0" stroke="#7852c8"/>
+<circle cx="98" cy="66" r="6" fill="#dff4f0" stroke="#388986"/>
+<path d="M110 66H142" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<rect x="146" y="32" width="48" height="74" rx="6" fill="#eee8fc" stroke="#a48ad8"/>
+<rect x="155" y="26" width="48" height="74" rx="6" fill="#ded0f7" stroke="#a48ad8"/>
+<rect x="164" y="20" width="48" height="74" rx="6" fill="#fff" stroke="#a48ad8"/>
+<circle cx="175" cy="33" r="4" fill="#eee8fc" stroke="none"/>
+<circle cx="188" cy="33" r="4" fill="#ac8de3" stroke="none"/>
+<circle cx="201" cy="33" r="4" fill="#86c7bd" stroke="none"/>
+<circle cx="175" cy="49" r="4" fill="#86c7bd" stroke="none"/>
+<circle cx="188" cy="49" r="4" fill="#eee8fc" stroke="none"/>
+<circle cx="201" cy="49" r="4" fill="#ac8de3" stroke="none"/>
+<circle cx="175" cy="65" r="4" fill="#ac8de3" stroke="none"/>
+<circle cx="188" cy="65" r="4" fill="#86c7bd" stroke="none"/>
+<circle cx="201" cy="65" r="4" fill="#eee8fc" stroke="none"/>
+<circle cx="175" cy="81" r="4" fill="#eee8fc" stroke="none"/>
+<circle cx="188" cy="81" r="4" fill="#ac8de3" stroke="none"/>
+<circle cx="201" cy="81" r="4" fill="#86c7bd" stroke="none"/>
+<path d="M218 66H248" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<rect x="252" y="20" width="92" height="86" rx="6" fill="#fff" stroke="#a48ad8"/>
+<circle cx="278" cy="45" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="268.2069408489819" cy="49.0527790833069" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="273.69999186751556" cy="38.026847738149115" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="278.7793374880564" cy="51.34934291079322" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="262.1684335862646" cy="43.431058968993185" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="283.54817448415616" cy="39.63427081999565" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="269.36255701300746" cy="55.622235542042056" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="265.8594818951239" cy="34.34919559702195" r="3.2" fill="#7852c8" stroke="none"/>
+<circle cx="323" cy="49" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="313.2069408489819" cy="53.0527790833069" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="318.69999186751556" cy="42.026847738149115" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="323.7793374880564" cy="55.34934291079322" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="307.1684335862646" cy="47.431058968993185" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="328.54817448415616" cy="43.63427081999565" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="314.36255701300746" cy="59.622235542042056" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="310.8594818951239" cy="38.34919559702195" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle cx="293" cy="84" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="283.2069408489819" cy="88.0527790833069" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="288.69999186751556" cy="77.02684773814912" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="293.7793374880564" cy="90.34934291079323" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="277.1684335862646" cy="82.43105896899318" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="298.54817448415616" cy="78.63427081999565" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="284.36255701300746" cy="94.62223554204206" r="3.2" fill="#388986" stroke="none"/>
+<circle cx="280.8594818951239" cy="73.34919559702195" r="3.2" fill="#388986" stroke="none"/>
+<text x="60" y="129" font-size="12" fill="#57378c">Circuit graph</text>
+<text x="180" y="129" font-size="12" fill="#57378c">Encoder</text>
+<text x="298" y="129" font-size="12" fill="#57378c">Embeddings</text>
+</g>
+</svg>
