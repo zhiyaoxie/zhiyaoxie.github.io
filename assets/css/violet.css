@@ -105,3 +105,8 @@ html{scroll-padding-top:115px}.home-jumps{position:sticky;top:0;z-index:15;backg
 @keyframes chip-cycle{0%,100%{opacity:.15}50%{opacity:1}}
 @media(max-width:960px){.hero .visual{opacity:.23}}
 @media(max-width:480px){.hero .visual{top:0;transform:none}}
+@media(any-hover:hover) and (prefers-reduced-motion:no-preference){
+  .chip-response,.chip text{transition:opacity .35s,fill .35s,filter .35s}
+  .chip.is-near .chip-response{opacity:1}
+  .chip.is-near text{fill:white;filter:drop-shadow(0 0 5px #c6acff)}
+}

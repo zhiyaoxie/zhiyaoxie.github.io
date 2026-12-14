@@ -9,23 +9,39 @@
     </radialGradient>
     <g id="chip-bank">
       {% for i in (0..5) %}
-        <rect x="{{ i | times: 23 | minus: 76 }}" y="-76" width="16" height="16" rx="3" fill="#9274d2"/>
+        <rect x="{{ i | times: 23 | minus: 76 }}" y="-76" width="16" height="16" rx="3"/>
       {% endfor %}
     </g>
+    <g id="chip-banks">
+      {% for i in (0..3) %}
+        <use href="#chip-bank" transform="rotate({{ i | times: 90 }})"/>
+      {% endfor %}
+    </g>
+    <radialGradient id="chip-spot" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="66">
+      <stop stop-color="#fff"/>
+      <stop offset=".45" stop-color="#c9b3ff" stop-opacity=".75"/>
+      <stop offset="1" stop-color="#9674ff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="chip-mask"><use href="#chip-banks" fill="white"/></mask>
+    <clipPath id="chip-boundary"><rect x="-88" y="-88" width="176" height="176" rx="14"/></clipPath>
   </defs>
   <g class="signal" stroke="#a98bec" stroke-width="1" stroke-linecap="butt" opacity=".55">
     {% for i in (0..13) %}
       <path d="M0 {{ i | times: 24 }} H{{ i | times: 3 | plus: 75 }} L{{ i | times: 2 | plus: 150 }} {{ i | times: 18 | plus: 40 }} H480"/>
     {% endfor %}
   </g>
-  <g transform="translate(275 175)">
+  <g class="chip" transform="translate(275 175)">
     <rect x="-89" y="-89" width="178" height="178" rx="14" fill="url(#chip-case)" stroke="#cfbcff" stroke-width="2"/>
+    <use href="#chip-banks" fill="#9274d2"/>
     {% for i in (0..3) %}
       <g transform="rotate({{ i | times: 90 }})">
-        <use href="#chip-bank"/>
         <rect class="chip-tiles" style="animation-delay:-{{ i }}s" x="-30" y="-76" width="16" height="16" rx="3" fill="#e4d6ff"/>
       </g>
     {% endfor %}
+    <g class="chip-response" opacity="0" clip-path="url(#chip-boundary)">
+      <rect width="176" height="176" x="-88" y="-88" fill="url(#chip-spot)" opacity=".4"/>
+      <rect width="176" height="176" x="-88" y="-88" fill="url(#chip-spot)" mask="url(#chip-mask)"/>
+    </g>
     <circle class="chip-halo" r="68" fill="url(#chip-light)"/>
     <rect x="-48" y="-48" width="96" height="96" rx="14" stroke="#b8a2f7" opacity=".55"/>
     <rect class="chip-flow" x="-48" y="-48" width="96" height="96" rx="14" pathLength="360" stroke="#faf4ff" stroke-width="3"/>
@@ -34,3 +50,4 @@
   </g>
 </svg>
 </div>
+<script defer src="{{ '/assets/js/hero-chip.js' | relative_url }}"></script>
