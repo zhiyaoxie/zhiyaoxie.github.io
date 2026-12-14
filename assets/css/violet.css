@@ -99,14 +99,10 @@ html{scroll-padding-top:115px}.home-jumps{position:sticky;top:0;z-index:15;backg
 .chip-halo{opacity:.48}
 @media(prefers-reduced-motion:no-preference){
   .chip-flow{opacity:1;animation:chip-route 3.2s linear infinite}
-  .chip-tile{
-    --step:640ms;
-    animation:chip-trail calc(12 * var(--step)) linear infinite;
-    animation-delay:calc(var(--phase) * var(--step));
-  }
+  .chip-tile{transition:opacity 1s ease-in-out}
+  .chip-tile.is-lit{opacity:1}
   .chip-halo{animation:chip-cycle 4.8s ease-in-out infinite}
 }
-@keyframes chip-trail{0%,32%,100%{opacity:0}6%{opacity:1}15%{opacity:.55}}
 @keyframes chip-route{to{stroke-dashoffset:-90}}
 @keyframes chip-cycle{0%,100%{opacity:.15}50%{opacity:1}}
 @media(max-width:960px){.hero .visual{opacity:.23}}
