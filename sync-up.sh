@@ -1,8 +1,12 @@
 #!/usr/bin/env bash
 # Commit all non-ignored website changes and publish master.
 set -euo pipefail
-if [[ $# -ne 1 || -z "${1//[[:space:]]/}" ]]; then
-  echo '用法：bash sync-up.sh "简短说明这次修改"' >&2; exit 1
+if [[ $# -gt 1 ]]; then
+  echo '用法：bash sync-up.sh ["简短说明这次修改"]' >&2; exit 1
+fi
+message="${1:-}"
+if [[ -z "${message//[[:space:]]/}" ]]; then
+  message="Update website"
 fi
 cd "${WEBSITE_DIR:-$HOME/Documents/Codex/zhiyaoxie-website}"
 is_website_remote() {
@@ -42,7 +46,7 @@ echo '即将提交下面所有未忽略的修改，并推送 master，触发网�
 git status --short
 git add -A
 if ! git diff --cached --quiet; then
-  git commit -m "$1"
+  git commit -m "$message"
 fi
 git push origin HEAD:refs/heads/master
 echo '推送完成。上线结果请查看 GitHub Actions 中的 Pages 部署状态。'

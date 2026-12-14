@@ -26,7 +26,8 @@ bash sync-down.sh
 修改完成、准备上线时运行（会提交所有未忽略的修改并推送）：
 
 ```bash
-bash sync-up.sh "说明本次修改"
+bash sync-up.sh  # 省略或留空提交说明时默认使用 Update website
+# 也可以自定义说明：bash sync-up.sh "说明本次修改"
 ```
 
 命令均在项目根目录执行。遇到冲突先解决，不使用强制推送；未推送的修改不会同步到其他电脑。

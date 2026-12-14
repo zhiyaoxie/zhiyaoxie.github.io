@@ -9,11 +9,11 @@
   <rect width="360" height="150" rx="9" fill="#faf7ff"/>
   <g stroke="#9878c9" stroke-width="1.6">
     <rect x="10" y="10" width="191" height="130" rx="10" fill="#f3eefb"/>
-    <rect x="24" y="38" width="57" height="39" rx="6" fill="#eee7f8"/>
+    <rect data-motion="light 0 500" x="24" y="38" width="57" height="39" rx="6" fill="#eee7f8"/>
     <rect x="114" y="38" width="73" height="39" rx="6" fill="#fff"/>
     <rect x="279" y="23" width="71" height="105" rx="8" fill="#eee7f8"/>
   </g>
-  <rect x="91" y="99" width="96" height="29" rx="6" fill="#eee7f8" stroke="#9878c9" stroke-width="1.6"/>
+  <rect data-motion="light 450 630" x="91" y="99" width="96" height="29" rx="6" fill="#eee7f8" stroke="#9878c9" stroke-width="1.6"/>
   <g fill="#57378c" font-family="Arial,sans-serif" font-size="12" text-anchor="middle">
     <text x="24" y="28" text-anchor="start" font-weight="bold">CPU</text>
     <text x="52.5" y="62">Core</text>
@@ -28,9 +28,9 @@
     <rect x="125" y="61" width="11" height="8" rx="2"/>
     <rect x="139" y="61" width="11" height="8" rx="2"/>
     <rect x="153" y="61" width="11" height="8" rx="2"/>
-    <rect x="167" y="61" width="11" height="8" rx="2" fill="#78bfb8"/>
+    <rect data-motion="pulse 2120 650" x="167" y="61" width="11" height="8" rx="2" fill="#78bfb8"/>
     <rect x="291" y="65" width="47" height="9" rx="2"/>
-    <rect x="291" y="78" width="47" height="9" rx="2" fill="#78bfb8"/>
+    <rect data-motion="pulse 1240 560" x="291" y="78" width="47" height="9" rx="2" fill="#78bfb8"/>
     <rect x="291" y="91" width="47" height="9" rx="2"/>
     <rect x="291" y="104" width="47" height="9" rx="2"/>
   </g>
@@ -39,5 +39,10 @@
     <path d="M278 58H189"/>
     <path d="M150 78V97" stroke-dasharray="4 3"/>
     <path d="M187 114H277" stroke-dasharray="5 4"/>
+  </g>
+  <g fill="#358f89" stroke="#fff" stroke-width="1">
+    <circle cx="150" cy="78" r="3.5" opacity="0" data-motion="down 240 350"/>
+    <circle cx="190" cy="114" r="4" opacity="0" data-motion="request 770 580"/>
+    <rect x="264" y="54" width="12" height="8" rx="2" opacity="0" data-motion="return 1550 650"/>
   </g>
 </svg>

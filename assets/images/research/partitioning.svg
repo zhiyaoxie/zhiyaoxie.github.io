@@ -6,24 +6,24 @@
 </defs>
 <rect width="360" height="150" rx="9" fill="url(#wash)"/>
 <g font-family="Arial,sans-serif" text-anchor="middle" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-<rect x="14" y="14" width="136" height="101" rx="14" fill="#f0e9ff" stroke="#a48ad8"/>
-<rect x="210" y="14" width="136" height="101" rx="14" fill="#e8f6f4" stroke="#7fbdb5"/>
+<rect data-motion="light 250 900" x="14" y="14" width="136" height="101" rx="14" fill="#f0e9ff" stroke="#a48ad8"/>
+<rect data-motion="teal 820 900" x="210" y="14" width="136" height="101" rx="14" fill="#e8f6f4" stroke="#7fbdb5"/>
 <path d="M39 54L72 32 110 48 78 75 39 54 56 94 78 75 120 92 110 48M72 32L78 75M56 94L120 92" fill="none" stroke="#a48ad8" stroke-width="1.6" />
 <path d="M225 42L275 34 312 60 296 94 253 82 225 42 237 99 253 82 275 34M237 99L296 94M253 82L312 60" fill="none" stroke="#71afa9" stroke-width="1.6" />
-<path d="M110 48L225 42M120 92L253 82" fill="none" stroke="#7852c8" stroke-width="2" />
-<path d="M180 16V114" fill="none" stroke="#57378c" stroke-width="1.4" stroke-dasharray="4 5"/>
-<circle cx="39" cy="54" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="72" cy="32" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="78" cy="75" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="110" cy="48" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="120" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="56" cy="94" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="225" cy="42" r="6" fill="#dff4f0" stroke="#388986"/>
-<circle cx="253" cy="82" r="6" fill="#dff4f0" stroke="#388986"/>
-<circle cx="275" cy="34" r="6" fill="#dff4f0" stroke="#388986"/>
-<circle cx="312" cy="60" r="6" fill="#dff4f0" stroke="#388986"/>
-<circle cx="296" cy="94" r="6" fill="#dff4f0" stroke="#388986"/>
-<circle cx="237" cy="99" r="6" fill="#dff4f0" stroke="#388986"/>
+<path data-motion="bridge 1950 940" d="M110 48L225 42M120 92L253 82" fill="none" stroke="#7852c8" stroke-width="2" />
+<path data-motion="cut 1540 720" d="M180 16V114" fill="none" stroke="#57378c" stroke-width="1.4" stroke-dasharray="4 5"/>
+<circle data-motion="pulse 200 500" cx="39" cy="54" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 310 500" cx="72" cy="32" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 420 500" cx="78" cy="75" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 530 500" cx="110" cy="48" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 640 500" cx="120" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 750 500" cx="56" cy="94" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 860 500" cx="225" cy="42" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle data-motion="pulse 970 500" cx="253" cy="82" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle data-motion="pulse 1080 500" cx="275" cy="34" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle data-motion="pulse 1190 500" cx="312" cy="60" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle data-motion="pulse 1300 500" cx="296" cy="94" r="6" fill="#dff4f0" stroke="#388986"/>
+<circle data-motion="pulse 1410 500" cx="237" cy="99" r="6" fill="#dff4f0" stroke="#388986"/>
 <text x="82" y="134" font-size="12" fill="#57378c">Partition A</text>
 <text x="180" y="134" font-size="12" fill="#57378c">Cut nets</text>
 <text x="278" y="134" font-size="12" fill="#57378c">Partition B</text>

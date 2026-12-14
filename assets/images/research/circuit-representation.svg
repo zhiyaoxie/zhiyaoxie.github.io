@@ -7,54 +7,54 @@
 <rect width="360" height="150" rx="9" fill="url(#wash)"/>
 <g font-family="Arial,sans-serif" text-anchor="middle" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
 <path d="M22 34L59 48 22 92 59 83 22 61 59 48 98 66 59 83M59 48V83" fill="none" stroke="#7852c8" stroke-width="1.6" />
-<circle cx="22" cy="34" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="22" cy="61" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="22" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
-<circle cx="59" cy="48" r="6" fill="#c8b1f0" stroke="#7852c8"/>
-<circle cx="59" cy="83" r="6" fill="#c8b1f0" stroke="#7852c8"/>
-<circle cx="98" cy="66" r="6" fill="#dff4f0" stroke="#388986"/>
-<path d="M110 66H142" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<circle data-motion="pulse 0 500" cx="22" cy="34" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 115 500" cx="22" cy="61" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 230 500" cx="22" cy="92" r="6" fill="#fff" stroke="#7852c8"/>
+<circle data-motion="pulse 345 500" cx="59" cy="48" r="6" fill="#c8b1f0" stroke="#7852c8"/>
+<circle data-motion="pulse 460 500" cx="59" cy="83" r="6" fill="#c8b1f0" stroke="#7852c8"/>
+<circle data-motion="pulse 575 500" cx="98" cy="66" r="6" fill="#dff4f0" stroke="#388986"/>
+<path data-motion="draw 650 300" d="M110 66H142" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
 <rect x="146" y="32" width="48" height="74" rx="6" fill="#eee8fc" stroke="#a48ad8"/>
 <rect x="155" y="26" width="48" height="74" rx="6" fill="#ded0f7" stroke="#a48ad8"/>
 <rect x="164" y="20" width="48" height="74" rx="6" fill="#fff" stroke="#a48ad8"/>
-<circle cx="175" cy="33" r="4" fill="#eee8fc" stroke="none"/>
-<circle cx="188" cy="33" r="4" fill="#ac8de3" stroke="none"/>
-<circle cx="201" cy="33" r="4" fill="#86c7bd" stroke="none"/>
-<circle cx="175" cy="49" r="4" fill="#86c7bd" stroke="none"/>
-<circle cx="188" cy="49" r="4" fill="#eee8fc" stroke="none"/>
-<circle cx="201" cy="49" r="4" fill="#ac8de3" stroke="none"/>
-<circle cx="175" cy="65" r="4" fill="#ac8de3" stroke="none"/>
-<circle cx="188" cy="65" r="4" fill="#86c7bd" stroke="none"/>
-<circle cx="201" cy="65" r="4" fill="#eee8fc" stroke="none"/>
-<circle cx="175" cy="81" r="4" fill="#eee8fc" stroke="none"/>
-<circle cx="188" cy="81" r="4" fill="#ac8de3" stroke="none"/>
-<circle cx="201" cy="81" r="4" fill="#86c7bd" stroke="none"/>
-<path d="M218 66H248" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<circle data-motion="pulse 920 500" cx="175" cy="33" r="4" fill="#eee8fc" stroke="none"/>
+<circle data-motion="pulse 963 500" cx="188" cy="33" r="4" fill="#ac8de3" stroke="none"/>
+<circle data-motion="pulse 1006 500" cx="201" cy="33" r="4" fill="#86c7bd" stroke="none"/>
+<circle data-motion="pulse 1049 500" cx="175" cy="49" r="4" fill="#86c7bd" stroke="none"/>
+<circle data-motion="pulse 1092 500" cx="188" cy="49" r="4" fill="#eee8fc" stroke="none"/>
+<circle data-motion="pulse 1135 500" cx="201" cy="49" r="4" fill="#ac8de3" stroke="none"/>
+<circle data-motion="pulse 1178 500" cx="175" cy="65" r="4" fill="#ac8de3" stroke="none"/>
+<circle data-motion="pulse 1221 500" cx="188" cy="65" r="4" fill="#86c7bd" stroke="none"/>
+<circle data-motion="pulse 1264 500" cx="201" cy="65" r="4" fill="#eee8fc" stroke="none"/>
+<circle data-motion="pulse 1307 500" cx="175" cy="81" r="4" fill="#eee8fc" stroke="none"/>
+<circle data-motion="pulse 1350 500" cx="188" cy="81" r="4" fill="#ac8de3" stroke="none"/>
+<circle data-motion="pulse 1393 500" cx="201" cy="81" r="4" fill="#86c7bd" stroke="none"/>
+<path data-motion="draw 1450 300" d="M218 66H248" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
 <rect x="252" y="20" width="92" height="86" rx="6" fill="#fff" stroke="#a48ad8"/>
-<circle cx="278" cy="45" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="268.2069408489819" cy="49.0527790833069" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="273.69999186751556" cy="38.026847738149115" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="278.7793374880564" cy="51.34934291079322" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="262.1684335862646" cy="43.431058968993185" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="283.54817448415616" cy="39.63427081999565" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="269.36255701300746" cy="55.622235542042056" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="265.8594818951239" cy="34.34919559702195" r="3.2" fill="#7852c8" stroke="none"/>
-<circle cx="323" cy="49" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="313.2069408489819" cy="53.0527790833069" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="318.69999186751556" cy="42.026847738149115" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="323.7793374880564" cy="55.34934291079322" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="307.1684335862646" cy="47.431058968993185" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="328.54817448415616" cy="43.63427081999565" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="314.36255701300746" cy="59.622235542042056" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="310.8594818951239" cy="38.34919559702195" r="3.2" fill="#b99ce9" stroke="none"/>
-<circle cx="293" cy="84" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="283.2069408489819" cy="88.0527790833069" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="288.69999186751556" cy="77.02684773814912" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="293.7793374880564" cy="90.34934291079323" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="277.1684335862646" cy="82.43105896899318" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="298.54817448415616" cy="78.63427081999565" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="284.36255701300746" cy="94.62223554204206" r="3.2" fill="#388986" stroke="none"/>
-<circle cx="280.8594818951239" cy="73.34919559702195" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 1750 500" cx="278" cy="45" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1782 500" cx="268.2069408489819" cy="49.0527790833069" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1814 500" cx="273.69999186751556" cy="38.026847738149115" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1846 500" cx="278.7793374880564" cy="51.34934291079322" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1878 500" cx="262.1684335862646" cy="43.431058968993185" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1910 500" cx="283.54817448415616" cy="39.63427081999565" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1942 500" cx="269.36255701300746" cy="55.622235542042056" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 1974 500" cx="265.8594818951239" cy="34.34919559702195" r="3.2" fill="#7852c8" stroke="none"/>
+<circle data-motion="pulse 2006 500" cx="323" cy="49" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2038 500" cx="313.2069408489819" cy="53.0527790833069" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2070 500" cx="318.69999186751556" cy="42.026847738149115" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2102 500" cx="323.7793374880564" cy="55.34934291079322" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2134 500" cx="307.1684335862646" cy="47.431058968993185" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2166 500" cx="328.54817448415616" cy="43.63427081999565" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2198 500" cx="314.36255701300746" cy="59.622235542042056" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2230 500" cx="310.8594818951239" cy="38.34919559702195" r="3.2" fill="#b99ce9" stroke="none"/>
+<circle data-motion="pulse 2262 500" cx="293" cy="84" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2294 500" cx="283.2069408489819" cy="88.0527790833069" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2326 500" cx="288.69999186751556" cy="77.02684773814912" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2358 500" cx="293.7793374880564" cy="90.34934291079323" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2390 500" cx="277.1684335862646" cy="82.43105896899318" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2422 500" cx="298.54817448415616" cy="78.63427081999565" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2454 500" cx="284.36255701300746" cy="94.62223554204206" r="3.2" fill="#388986" stroke="none"/>
+<circle data-motion="pulse 2486 500" cx="280.8594818951239" cy="73.34919559702195" r="3.2" fill="#388986" stroke="none"/>
 <text x="60" y="129" font-size="12" fill="#57378c">Circuit graph</text>
 <text x="180" y="129" font-size="12" fill="#57378c">Encoder</text>
 <text x="298" y="129" font-size="12" fill="#57378c">Embeddings</text>

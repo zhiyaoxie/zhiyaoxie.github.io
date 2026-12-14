@@ -12,18 +12,18 @@
 <path d="M77 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
 <path d="M102 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
 <path d="M127 32V97" fill="none" stroke="#e7dff8" stroke-width="1" />
-<path d="M23 51h10V37h15V51h15V37h15V51h15V37h15V51h20M23 73h19V59h29V73h24V59h33M23 94h34V80h18V94h32V80h21" fill="none" stroke="#7852c8" stroke-width="2" />
+<path data-motion="draw 0 1400" d="M23 51h10V37h15V51h15V37h15V51h15V37h15V51h20M23 73h19V59h29V73h24V59h33M23 94h34V80h18V94h32V80h21" fill="none" stroke="#7852c8" stroke-width="2" />
 <text x="77" y="127" font-size="12" fill="#57378c">RTL activity</text>
-<path d="M144 65H163V38H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
-<path d="M163 65V95H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<path data-motion="draw 800 450" d="M144 65H163V38H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
+<path data-motion="draw 930 460" d="M163 65V95H183" fill="none" stroke="#7852c8" stroke-width="1.6" marker-end="url(#tip)"/>
 <rect x="188" y="13" width="158" height="50" rx="6" fill="#fff" stroke="#a48ad8"/>
 <path d="M198 51H270" fill="none" stroke="#a48ad8" stroke-width="1.6" />
-<path d="M198 47L207 42 215 45 223 24 231 39 240 34 249 45 259 26 269 38" fill="none" stroke="#388986" stroke-width="2.4" />
+<path data-motion="draw 1250 1350" d="M198 47L207 42 215 45 223 24 231 39 240 34 249 45 259 26 269 38" fill="none" stroke="#388986" stroke-width="2.4" />
 <text x="307" y="42" font-size="12" fill="#57378c">Power</text>
 <rect x="188" y="70" width="158" height="50" rx="6" fill="#fff" stroke="#a48ad8"/>
 <path d="M199 103V89H230V103H268M199 109H268" fill="none" stroke="#a48ad8" stroke-width="1.6" />
-<path d="M216 103V89H247V103" fill="none" stroke="#7852c8" stroke-width="2" />
-<path d="M230 83H247M230 80V86M247 80V86" fill="none" stroke="#388986" stroke-width="2" />
+<path data-motion="draw 1430 900" d="M216 103V89H247V103" fill="none" stroke="#7852c8" stroke-width="2" />
+<path data-motion="draw 2180 500" d="M230 83H247M230 80V86M247 80V86" fill="none" stroke="#388986" stroke-width="2" />
 <text x="307" y="99" font-size="12" fill="#57378c">Timing</text>
 </g>
 </svg>

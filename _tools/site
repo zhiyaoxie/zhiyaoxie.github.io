@@ -13,6 +13,7 @@ case "${1:-help}" in
     python3 _tools/validate-research.py
     if command -v node >/dev/null 2>&1; then
       node --check assets/js/violet-publications.js
+      node --check assets/js/research-motion.js
     else
       echo "Node is not installed; JavaScript syntax check skipped."
     fi

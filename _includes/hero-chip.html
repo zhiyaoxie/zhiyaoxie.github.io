@@ -1,0 +1,36 @@
+<div class="visual" aria-hidden="true">
+<svg viewBox="0 0 480 350" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="chip-case" x2="1" y2="1">
+      <stop stop-color="#563991"/><stop offset="1" stop-color="#21183e"/>
+    </linearGradient>
+    <radialGradient id="chip-light">
+      <stop stop-color="#c6acff"/><stop offset="1" stop-color="#9261ff" stop-opacity="0"/>
+    </radialGradient>
+    <g id="chip-bank">
+      {% for i in (0..5) %}
+        <rect x="{{ i | times: 23 | minus: 76 }}" y="-76" width="16" height="16" rx="3" fill="#9274d2"/>
+      {% endfor %}
+    </g>
+  </defs>
+  <g class="signal" stroke="#a98bec" stroke-width="1" stroke-linecap="butt" opacity=".55">
+    {% for i in (0..13) %}
+      <path d="M0 {{ i | times: 24 }} H{{ i | times: 3 | plus: 75 }} L{{ i | times: 2 | plus: 150 }} {{ i | times: 18 | plus: 40 }} H480"/>
+    {% endfor %}
+  </g>
+  <g transform="translate(275 175)">
+    <rect x="-89" y="-89" width="178" height="178" rx="14" fill="url(#chip-case)" stroke="#cfbcff" stroke-width="2"/>
+    {% for i in (0..3) %}
+      <g transform="rotate({{ i | times: 90 }})">
+        <use href="#chip-bank"/>
+        <rect class="chip-tiles" style="animation-delay:-{{ i }}s" x="-30" y="-76" width="16" height="16" rx="3" fill="#e4d6ff"/>
+      </g>
+    {% endfor %}
+    <circle class="chip-halo" r="68" fill="url(#chip-light)"/>
+    <rect x="-48" y="-48" width="96" height="96" rx="14" stroke="#b8a2f7" opacity=".55"/>
+    <rect class="chip-flow" x="-48" y="-48" width="96" height="96" rx="14" pathLength="360" stroke="#faf4ff" stroke-width="3"/>
+    <rect x="-34" y="-34" width="68" height="68" rx="9" stroke="#cabaff" stroke-width="2" fill="#211637"/>
+    <text y="11" text-anchor="middle" fill="#f4efff" font-size="31" font-weight="650">AI</text>
+  </g>
+</svg>
+</div>

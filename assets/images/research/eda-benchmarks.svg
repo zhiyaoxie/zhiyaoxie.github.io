@@ -10,7 +10,7 @@
 <g stroke="#a48ad8">
   <rect x="14" y="20" width="74" height="72" rx="6" fill="#e3d8fa"/>
   <rect x="20" y="26" width="74" height="72" rx="6" fill="#eee8fc"/>
-  <rect x="26" y="32" width="74" height="72" rx="6" fill="white"/>
+  <rect data-motion="light 0 600" x="26" y="32" width="74" height="72" rx="6" fill="white"/>
 </g>
 <g stroke="#7852c8" fill="none">
   <path d="M34 46H44M34 56H44M34 80H44M34 90H44M60 51H66V63H73M60 85H66V73H73M89 68H94"/>
@@ -18,7 +18,7 @@
   <path d="M73 60H81a8 8 0 0 1 0 16H73Z" fill="#dff4f0" stroke="#388986"/>
 </g>
 <text x="57" y="131" font-size="12" font-weight="bold" fill="#57378c">Circuit datasets</text>
-<path d="M104 65H124" stroke="#7852c8" stroke-width="1.8" marker-end="url(#tip)"/>
+<path data-motion="draw 350 330" d="M104 65H124" stroke="#7852c8" stroke-width="1.8" marker-end="url(#tip)"/>
 <!-- Evaluation pipeline -->
 <rect x="128" y="10" width="221" height="95" rx="10" fill="#efe9fc" stroke="#a48ad8"/>
 <text x="238" y="28" font-size="13" font-weight="bold" fill="#57378c">Evaluation flow</text>
@@ -28,16 +28,16 @@
   <rect x="288" y="36" width="49" height="43" rx="6"/>
 </g>
 <g fill="none" stroke="#7852c8" stroke-width="1.7" marker-end="url(#tip)">
-  <path d="M194 57H209"/>
-  <path d="M268 57H283"/>
+  <path data-motion="draw 1020 260" d="M194 57H209"/>
+  <path data-motion="draw 1680 300" d="M268 57H283"/>
 </g>
-<circle cx="164.5" cy="57.5" r="13" fill="#eee8fc" stroke="#9776d2"/>
+<circle data-motion="pulse 680 500" cx="164.5" cy="57.5" r="13" fill="#eee8fc" stroke="#9776d2"/>
 <path d="M161 51L171 57.5 161 64Z" fill="#7852c8"/>
-<path d="M224 51l3 3 6-7M224 64l3 3 6-7" stroke="#388986" stroke-width="2" fill="none"/>
+<path data-motion="draw 1280 460" d="M224 51l3 3 6-7M224 64l3 3 6-7" stroke="#388986" stroke-width="2" fill="none"/>
 <path d="M239 51h13M239 64h10" stroke="#a48ad8" stroke-width="2.5"/>
-<rect x="298" y="57" width="7" height="13" rx="1.5" fill="#bca5eb"/>
-<rect x="309" y="45" width="7" height="25" rx="1.5" fill="#78bfb8"/>
-<rect x="320" y="51" width="7" height="19" rx="1.5" fill="#9776d2"/>
+<rect data-motion="grow 1880 540" x="298" y="57" width="7" height="13" rx="1.5" fill="#bca5eb"/>
+<rect data-motion="grow 1990 540" x="309" y="45" width="7" height="25" rx="1.5" fill="#78bfb8"/>
+<rect data-motion="grow 2100 540" x="320" y="51" width="7" height="19" rx="1.5" fill="#9776d2"/>
 <g font-size="12" fill="#57378c">
   <text x="164" y="95">Run</text>
   <text x="238" y="95">Check</text>
