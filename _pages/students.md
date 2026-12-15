@@ -35,6 +35,7 @@ permalink: /students/
 <li>Bachelor’s: Columbia University</li>
 <li>Master’s: University of British Columbia</li>
 <li>Hong Kong PhD Fellowship Scheme (HKPFS)</li>
+<li>Website: <a class="btn--orange" href="https://liu2333hui.github.io/">ZheAn (Jay) Mok</a></li>
 </ul></article><article class="student-card"><div class="student-portrait"><img src="/images/webp/students/mengming-li.webp" alt="Mengming Li" loading="lazy" decoding="async"></div><h3>Mengming Li</h3><div class="cohort">Enrollment: 2024 Fall</div><ul>
 <li>Master’s: Zhejiang University</li>
 <li>HKUST RedBird Academic Excellence Award</li>
