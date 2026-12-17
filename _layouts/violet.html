@@ -9,4 +9,5 @@ if (location.hostname === 'zhiyaoxie.com' || location.hostname === 'www.zhiyaoxi
 }
 </script>
 {% endif %}
+{% if site.posthog_token and site.posthog_token != '' %}{% include posthog.html %}{% endif %}
 </body></html>

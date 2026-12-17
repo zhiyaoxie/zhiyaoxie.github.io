@@ -96,3 +96,9 @@ git apply --check _tools/visitor-panel.patch && git apply _tools/visitor-panel.p
 ```
 
 恢复后，本地预览使用模拟数据，正式站默认仍不展示地图。公开前需接入真实汇总数据并开启 `show_visitor_stats`。如果补丁检查失败，请对照当前模板手动合并。
+
+### PostHog 城市统计（可选）
+
+在 `_config.yml` 中设置公开的 `posthog_token` 和项目所在的 `posthog_region`（us 或 eu）。令牌留空时关闭。仅正式域名发送页面浏览事件，不发送查询参数，不启用录屏。PostHog 根据请求 IP 推断大致城市。正式启用前检查隐私说明及同意设置。
+
+运行 `python3 _tools/posthog-stats.py --days 30`，默认读取配置中的项目编号和区域，按提示输入有查询权限的个人密钥。个人密钥不要写进仓库。仅输出最多 10000 行城市汇总，不发布地图。tab_visits 按标签页临时标识去重，间隔 30 分钟重新计数，禁用存储时只计算浏览量。它不代表独立人数，也不要与 GoatCounter 相加。

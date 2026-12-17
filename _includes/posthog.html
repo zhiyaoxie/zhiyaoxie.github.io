@@ -1,0 +1,32 @@
+<script>
+(() => {
+  const token = {{ site.posthog_token | jsonify }};
+  const region = {{ site.posthog_region | jsonify }};
+  if (!['zhiyaoxie.com', 'www.zhiyaoxie.com'].includes(location.hostname) ||
+      !['us', 'eu'].includes(region) || !/^phc_[a-zA-Z0-9]+$/.test(token) ||
+      navigator.globalPrivacyControl || navigator.doNotTrack === '1' ||
+      !window.crypto?.randomUUID) return;
+
+  const now = Date.now();
+  let id = crypto.randomUUID();
+  try {
+    const previous = JSON.parse(sessionStorage.getItem('ph_visit'));
+    if (previous?.id && now - previous.time < 30 * 60 * 1000) id = previous.id;
+    sessionStorage.setItem('ph_visit', JSON.stringify({id, time: now}));
+  } catch {
+    // Without tab storage, count only the pageview.
+    id = null;
+  }
+  fetch('https://' + region + '.i.posthog.com/i/v0/e/', {
+    method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true,
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+      api_key: token, event: '$pageview', distinct_id: id || crypto.randomUUID(),
+      properties: {
+        $process_person_profile: false, $geoip_disable: false,
+        $pathname: location.pathname, $host: location.hostname, tab_visit: !!id
+      }
+    })
+  }).catch(() => {});
+})();
+</script>

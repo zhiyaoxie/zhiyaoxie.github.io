@@ -63,6 +63,11 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 :  # Open Graph/Twitter default site image
+# PostHog public project token only. Leave blank to disable.
+posthog_project_id: 824262
+posthog_token: "phc_sLmF8ruiby9yDDef6p7gymAjQychSDKWUe5ZGfcKdFjb"
+posthog_region: "us"
+
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

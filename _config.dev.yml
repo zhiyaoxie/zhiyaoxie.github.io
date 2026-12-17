@@ -2,6 +2,7 @@
 
 url: http://localhost:4000
 goatcounter_code: ""
+posthog_token: ""
 
 analytics:
   provider: false
