@@ -8,23 +8,35 @@
       !window.crypto?.randomUUID) return;
 
   const now = Date.now();
+  // UUIDv7 embeds session start time in the first 48 bits.
+  const stamp = now.toString(16).padStart(12, '0');
+  const random = crypto.randomUUID();
+  let session = stamp.slice(0, 8) + '-' + stamp.slice(8) + '-7' + random.slice(15);
   let id = crypto.randomUUID();
+  let stored = false;
   try {
     const previous = JSON.parse(sessionStorage.getItem('ph_visit'));
-    if (previous?.id && now - previous.time < 30 * 60 * 1000) id = previous.id;
-    sessionStorage.setItem('ph_visit', JSON.stringify({id, time: now}));
+    if (previous?.id && previous.time <= now && now - previous.time < 30 * 60 * 1000 &&
+        (!previous.session || now - previous.start < 24 * 60 * 60 * 1000)) {
+      id = previous.id;
+      if (previous.session) session = previous.session;
+    }
+    const start = session === previous?.session ? previous.start : now;
+    sessionStorage.setItem('ph_visit', JSON.stringify({id, session, start, time: now}));
+    stored = true;
   } catch {
-    // Without tab storage, count only the pageview.
-    id = null;
+    // A page without tab storage gets its own session.
   }
   fetch('https://' + region + '.i.posthog.com/i/v0/e/', {
     method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', keepalive: true,
     headers: {'Content-Type': 'application/json'},
     body: JSON.stringify({
-      api_key: token, event: '$pageview', distinct_id: id || crypto.randomUUID(),
+      api_key: token, event: '$pageview', distinct_id: id,
+      timestamp: new Date(now).toISOString(),
       properties: {
         $process_person_profile: false, $geoip_disable: false,
-        $pathname: location.pathname, $host: location.hostname, tab_visit: !!id
+        $session_id: session, $current_url: location.origin + location.pathname,
+        $pathname: location.pathname, $host: location.hostname, tab_visit: stored
       }
     })
   }).catch(() => {});

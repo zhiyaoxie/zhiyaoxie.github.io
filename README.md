@@ -102,3 +102,19 @@ git apply --check _tools/visitor-panel.patch && git apply _tools/visitor-panel.p
 在 `_config.yml` 中设置公开的 `posthog_token` 和项目所在的 `posthog_region`（us 或 eu）。令牌留空时关闭。仅正式域名发送页面浏览事件，不发送查询参数，不启用录屏。PostHog 根据请求 IP 推断大致城市。正式启用前检查隐私说明及同意设置。
 
 运行 `python3 _tools/posthog-stats.py --days 30`，默认读取配置中的项目编号和区域，按提示输入有查询权限的个人密钥。个人密钥不要写进仓库。仅输出最多 10000 行城市汇总，不发布地图。tab_visits 按标签页临时标识去重，间隔 30 分钟重新计数，禁用存储时只计算浏览量。它不代表独立人数，也不要与 GoatCounter 相加。
+
+在 [PostHog Events](https://us.posthog.com/project/824262/activity/events) 展开 Pageview，在 Properties 查看 City name、Country name、Host 和 Path name。网站自动上报，无需本地脚本常驻。
+
+在 Settings → Personal API keys 创建仅限该项目的 Query Read 密钥，在项目根目录运行以下命令。只有主动执行安装命令才会启用定时归档。
+
+```bash
+bash visitor-stats.sh cities --save-token   # 按提示保存到本机钥匙串
+bash visitor-stats.sh cities                # 近 30 天含今天，按浏览量显示前 10
+bash visitor-stats.sh cities --days 7 --top 20
+bash visitor-stats.sh cities --json
+bash visitor-stats.sh cities --archive      # 立即回查过去 7 个完整香港日期
+bash visitor-stats.sh cities --install      # 安装或更新 LaunchAgent
+bash visitor-stats.sh cities --uninstall    # 停止自动归档
+```
+
+安装会复制脚本到本机，加载时及每天本机时间 09:15 运行，需要登录 Mac 且钥匙串可用。数据和日志在 `~/Library/Application Support/ZhiyaoVisitors/824262/`，不进入网站。按香港日期覆盖有数据的 YYYY-MM-DD.json，空结果不覆盖旧文件。超过一周未运行可用 `--archive --days 30` 补查。跨日或跨城市访问数不能直接相加当作独立人数。脚本更新后重新运行安装命令。
