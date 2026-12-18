@@ -118,9 +118,15 @@
         "title": "MasterRTL: A Pre-Synthesis PPA Estimation Framework for Any RTL Design",
         "source_index": 70,
         "classification_note": ""
+      },
+      {
+        "match": "DAC'25](https://www.dac.com/){: .btn} <span style=\"color:DarkBlue\">ATLAS: A Self-Supervised and Cross-Stage Netlist Power Model for Fine-Grained Time-Based Layout Power Analysis</span>   ",
+        "title": "ATLAS: A Self-Supervised and Cross-Stage Netlist Power Model for Fine-Grained Time-Based Layout Power Analysis",
+        "source_index": 42,
+        "classification_note": ""
       }
     ],
-    "review_rationale": "CircuitFusion、NetTAG、GenEDA 与 ICCAD 2023 MasterRTL；按作者要求移除 Net² 的精选展示。"
+    "review_rationale": "CircuitFusion、NetTAG、GenEDA、ICCAD 2023 MasterRTL 与 DAC 2025 ATLAS；按作者要求移除 Net² 的精选展示。"
   },
   {
     "id": "power-timing",
@@ -151,9 +157,15 @@
         "title": "RTL-Sequencer: Towards Scalable RTL Timing Prediction with the Sequence-based Paradigm",
         "source_index": 19,
         "classification_note": ""
+      },
+      {
+        "match": "DAC'25](https://www.dac.com/){: .btn} <span style=\"color:DarkBlue\">AutoPower: Automated Few-Shot Architecture-Level Power Modeling by Power Group Decoupling</span>   ",
+        "title": "AutoPower: Automated Few-Shot Architecture-Level Power Modeling by Power Group Decoupling",
+        "source_index": 41,
+        "classification_note": ""
       }
     ],
-    "review_rationale": "APOLLO、RTL-Timer、PANDA 与 RTL-Sequencer，覆盖架构级功耗和 RTL timing。"
+    "review_rationale": "APOLLO、RTL-Timer、PANDA、RTL-Sequencer 与 AutoPower，覆盖架构级功耗和 RTL timing。"
   },
   {
     "id": "architecture",
