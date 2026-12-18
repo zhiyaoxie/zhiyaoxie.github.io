@@ -77,8 +77,9 @@ social:
 
 
 # Analytics
-# Set the public site code to start counting.
+# Set the public site code to start counting. Publishing requires a separate opt-in.
 goatcounter_code: "zhiyaoxie"
+show_visitor_stats: true
 
 analytics:
   provider               :  "google-universal" # false (default), "google", "google-universal", "custom"

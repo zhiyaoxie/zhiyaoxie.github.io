@@ -1,0 +1,47 @@
+<section id="visitors" class="visitors" aria-labelledby="visitor-title"{% unless visitor_demo or site.url contains "localhost" or site.url contains "127.0.0.1" %} data-remote-url="https://raw.githubusercontent.com/zhiyaoxie/zhiyaoxie.github.io/visitor-data/visitor-stats.json"{% endunless %} hidden>
+  <div class="wrap">
+    <details{% if site.url contains "localhost" or site.url contains "127.0.0.1" %} open{% endif %}>
+      <summary>
+        <span id="visitor-title">Global visitors</span>
+        {% if visitor_demo %}<small>Demo data</small>{% endif %}
+        <span class="visit-summary"></span>
+        <span class="visit-toggle"></span>
+      </summary>
+      <div class="visit-layout">
+        <div class="visit-map" role="group" aria-label="Visitors by location">
+          <div class="visit-tip" aria-hidden="true" hidden></div>
+        </div>
+        <div class="visit-side">
+          <div class="visit-controls">
+            <div class="visit-mode" role="group" aria-label="Geographic granularity">
+              <button type="button" data-mode="places" aria-pressed="true">Cities + regions</button>
+              <button type="button" data-mode="countries" aria-pressed="false">Countries</button>
+            </div>
+            <div class="visit-period" role="group" aria-label="Reporting period">
+              <button type="button" aria-pressed="true">3 days</button>
+              <button type="button" aria-pressed="false">7 days</button>
+              <button type="button" aria-pressed="false">All time</button>
+            </div>
+          </div>
+          <dl aria-live="polite">
+            <div><dt>Page views</dt><dd></dd></div>
+            <div><dt>Regions / cities</dt><dd></dd></div>
+          </dl>
+          <div class="visit-legend">
+            <span class="legend-items"><span class="legend-dot"><i></i>City</span><span class="legend-ring"><i></i>City unrecorded</span></span>
+          </div>
+          <div class="visit-detail">
+            <select aria-label="Location"></select>
+            <span aria-live="polite"></span>
+          </div>
+        </div>
+      </div>
+    </details>
+  </div>
+</section>
+{% if visitor_demo %}
+<script src="/assets/js/visitor-demo.js"></script>
+{% else %}
+<script type="application/json" id="visitor-data">{{ site.data.visitor_stats | jsonify | replace: '<', '\u003c' }}</script>
+{% endif %}
+<script defer src="/assets/js/visitors.js"></script>

@@ -15,6 +15,8 @@ case "${1:-help}" in
       node --check assets/js/violet-publications.js
       node --check assets/js/research-motion.js
       node --check assets/js/hero-chip.js
+      node --check assets/js/visitors.js
+      node --check assets/js/visitor-demo.js
     else
       echo "Node is not installed; JavaScript syntax check skipped."
     fi

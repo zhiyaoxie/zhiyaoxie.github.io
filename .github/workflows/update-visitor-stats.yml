@@ -1,0 +1,48 @@
+name: Update visitor stats
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout master
+        uses: actions/checkout@v4
+
+      - name: Export PostHog visitor stats
+        env:
+          POSTHOG_PERSONAL_API_KEY: ${{ secrets.POSTHOG_PERSONAL_API_KEY }}
+        run: |
+          if [ -z "$POSTHOG_PERSONAL_API_KEY" ]; then
+            echo "POSTHOG_PERSONAL_API_KEY secret is not configured." >&2
+            exit 1
+          fi
+          mkdir -p /tmp/visitor-branch
+          python3 _tools/export-visitor-stats.py --out /tmp/visitor-branch/visitor-stats.json
+
+      - name: Publish to visitor-data branch
+        run: |
+          cd /tmp/visitor-branch
+          git init -b visitor-data
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add origin "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git"
+          if git ls-remote --exit-code --heads origin visitor-data >/dev/null 2>&1; then
+            git fetch --depth=1 origin visitor-data
+            cp visitor-stats.json /tmp/next-stats.json
+            git checkout -B visitor-data FETCH_HEAD
+            if [ -f visitor-stats.json ] && cmp -s /tmp/next-stats.json visitor-stats.json; then
+              echo "No change in visitor-stats.json."
+              exit 0
+            fi
+            mv /tmp/next-stats.json visitor-stats.json
+          fi
+          git add visitor-stats.json
+          git commit -m "Update visitor stats"
+          git push origin visitor-data
