@@ -57,6 +57,12 @@
         "classification_note": ""
       },
       {
+        "match": "ICLR'27](https://iclr.cc/){: .btn} <span style=\"color:DarkBlue\">RTL-BenchLS: A Large-Scale Benchmark for Agentic RTL Reasoning and Implementation</span>  ",
+        "title": "RTL-BenchLS: A Large-Scale Benchmark for Agentic RTL Reasoning and Implementation",
+        "source_index": 5,
+        "classification_note": ""
+      },
+      {
         "match": "ICCAD'26](https://iccad.com/){: .btn} <span style=\"color:DarkBlue\">AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications</span>     ",
         "title": "AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications",
         "source_index": 13,
@@ -75,7 +81,7 @@
         "classification_note": ""
       }
     ],
-    "review_rationale": "RTLLM、RTL-BenchMT、AssertLLM2、OpenLLM-RTL 与 ArchPower。"
+    "review_rationale": "RTLLM、RTL-BenchMT、RTL-BenchLS、AssertLLM2、OpenLLM-RTL 与 ArchPower。"
   },
   {
     "id": "circuit-representation",
@@ -162,6 +168,12 @@
         "classification_note": ""
       },
       {
+        "match": "HPCA'25](https://hpca-conf.org/2025/){: .btn} <span style=\"color:DarkBlue\">Integrating Prefetcher Selection with Dynamic Request Allocation Improves Prefetching Efficiency</span>   ",
+        "title": "Integrating Prefetcher Selection with Dynamic Request Allocation Improves Prefetching Efficiency",
+        "source_index": 46,
+        "classification_note": ""
+      },
+      {
         "match": "HPCA'27](https://hpca-conf.org/2027/){: .btn} <span style=\"color:DarkBlue\">GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method</span>   ",
         "title": "GPS: Guiding Phase-Level Prefetcher Selection with Data-Driven Method",
         "source_index": 4,
@@ -174,7 +186,7 @@
         "classification_note": ""
       }
     ],
-    "review_rationale": "PF-LLM、Profile-Guided Temporal Prefetching、ICP 和 HPCA 2027 GPS，聚焦 CPU 预取设计。"
+    "review_rationale": "PF-LLM、Profile-Guided Temporal Prefetching、ICP、HPCA 2025 和 HPCA 2027 GPS，聚焦 CPU 预取设计。"
   },
   {
     "id": "partitioning",
@@ -205,8 +217,14 @@
         "title": "RAP: Resource‑Aware Scheduling for GPU Accelerated Hypergraph Partitioning",
         "source_index": 6,
         "classification_note": ""
+      },
+      {
+        "match": "ICLR'27](https://iclr.cc/){: .btn} <span style=\"color:DarkBlue\">EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder</span>  ",
+        "title": "EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder",
+        "source_index": 6,
+        "classification_note": ""
       }
     ],
-    "review_rationale": "覆盖 TCAD Early Access、DAC 两种划分方法和原始记录中的 ASP-DAC 2027 工作。"
+    "review_rationale": "覆盖 TCAD Early Access、DAC 两种划分方法、ASP-DAC 2027 与 ICLR 2027 工作。"
   }
 ]

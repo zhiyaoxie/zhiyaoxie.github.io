@@ -30,12 +30,12 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 
 * [ICLR'27](https://iclr.cc/){: .btn} <span style="color:DarkBlue">RTL-BenchLS: A Large-Scale Benchmark for Agentic RTL Reasoning and Implementation</span>  
 <span style="color:DimGray; font-size:85%"><u>Jing Wang</u>, <u>Shang Liu</u>, <u>Wenji Fang</u>, <u>Yuchao Wu</u>, <u>Yugao Zhu</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>  
-<span style="font-size:95%">International Conference on Learning Representations (ICLR), 2027.</span>  
+<span style="font-size:95%">International Conference on Learning Representations (ICLR), 2027. <span style="font-size:85%">*(Acceptance rate=24%)*</span></span>  
 <span style="font-size:85%">San Francisco, United States, April 26–30, 2027.</span>  
 
 * [ICLR'27](https://iclr.cc/){: .btn} <span style="color:DarkBlue">EvoPart: An Open, Lightweight, and Strong Hypergraph Partitioner Evolved with LLM Coder</span>  
 <span style="color:DimGray; font-size:85%"><u>Yugao Zhu</u>, <u>Zhicheng Guo</u>, Shaobo Wang, <u>Wenkai Li</u>, <u>Jing Wang</u>, <u>Yao Lu</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>  
-<span style="font-size:95%">International Conference on Learning Representations (ICLR), 2027.</span>  
+<span style="font-size:95%">International Conference on Learning Representations (ICLR), 2027. <span style="font-size:85%">*(Acceptance rate=24%)*</span></span>  
 <span style="font-size:85%">San Francisco, United States, April 26–30, 2027.</span>  
 
 * [DATE'27](https://www.date-conference.com/){: .btn} <span style="color:DarkBlue">BUTTRESS: Converging Hard Datapath Equivalence Proofs from the Miter Alone</span>  
