@@ -8,7 +8,7 @@ message="${1:-}"
 if [[ -z "${message//[[:space:]]/}" ]]; then
   message="Update website"
 fi
-cd "${WEBSITE_DIR:-$HOME/Documents/Codex/zhiyaoxie-website}"
+cd "${WEBSITE_DIR:-$(dirname "$0")}"
 is_website_remote() {
   local remote_url="${1%/}"
   remote_url="${remote_url%.git}"

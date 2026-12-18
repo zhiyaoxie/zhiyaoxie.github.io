@@ -41,7 +41,7 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 
 ## Multi-computer sync and publishing
 
-- Each computer uses its own clone outside Dropbox, normally `~/Documents/Codex/zhiyaoxie-website`. GitHub synchronizes committed and pushed files, not local chat history or uncommitted changes.
+- Each computer uses its own clone outside Dropbox, normally `~/Sites/zhiyaoxie-website`. GitHub synchronizes committed and pushed files, not local chat history or uncommitted changes.
 - `bash sync-down.sh` updates a clean `master` checkout using fast-forward only. On other branches, inspect the upstream and use the appropriate Git workflow.
 - `bash sync-up.sh ["message"]` stages all non-ignored changes, commits, and pushes `master`. An omitted or blank message defaults to `Update website`. Review the full diff first; do not use it if unrelated edits would be included.
 - GitHub Pages is configured to deploy from `master`. Pushing that branch publishes the site. Do not Push, merge into the publishing branch, deploy, change DNS, force-push, or rewrite history without explicit authorization in the current task. A previous task's release approval is not standing permission to publish future edits.

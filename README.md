@@ -4,7 +4,7 @@
 
 - 网站：https://zhiyaoxie.com/
 - 仓库：https://github.com/zhiyaoxie/zhiyaoxie.github.io
-- 本地目录：`~/Documents/Codex/zhiyaoxie-website`
+- 本地目录：`~/Sites/zhiyaoxie-website`
 - GitHub Pages 从 `master` 发布；Push 到该分支会触发上线。
 
 ## 多电脑同步
