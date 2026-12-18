@@ -1,6 +1,6 @@
 <section id="visitors" class="visitors" aria-labelledby="visitor-title"{% unless visitor_demo or site.url contains "localhost" or site.url contains "127.0.0.1" %} data-remote-url="https://raw.githubusercontent.com/zhiyaoxie/zhiyaoxie.github.io/visitor-data/visitor-stats.json"{% endunless %} hidden>
   <div class="wrap">
-    <details{% if site.url contains "localhost" or site.url contains "127.0.0.1" %} open{% endif %}>
+    <details open>
       <summary>
         <span id="visitor-title">Global visitors</span>
         {% if visitor_demo %}<small>Demo data</small>{% endif %}
