@@ -24,6 +24,12 @@
         "classification_note": ""
       },
       {
+        "match": "EMNLP'25](https://2025.emnlp.org/){: .btn} <span style=\"color:DarkBlue\">SynC-LLM: Generation of Large-Scale Synthetic Circuit Code with Hierarchical Language Models</span>     ",
+        "title": "SynC-LLM: Generation of Large-Scale Synthetic Circuit Code with Hierarchical Language Models",
+        "source_index": 38,
+        "classification_note": ""
+      },
+      {
         "match": "ASPDAC'25](https://www.aspdac.com/){: .btn} <span style=\"color:DarkBlue\"> AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs </span>   ",
         "title": "AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs",
         "source_index": 50,
@@ -36,7 +42,7 @@
         "classification_note": ""
       }
     ],
-    "review_rationale": "Dr. RTL、CorrectRTL、RTLCoder、AssertLLM 与 HLSDebugger，覆盖优化、生成、验证及 HLS 调试。"
+    "review_rationale": "Dr. RTL、CorrectRTL、RTLCoder、SynC-LLM、AssertLLM 与 HLSDebugger，覆盖优化、生成、验证及 HLS 调试。"
   },
   {
     "id": "eda-benchmarks",
