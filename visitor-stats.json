@@ -1,8 +1,8 @@
 {
   "views": [
-    319,
-    396,
-    396
+    326,
+    403,
+    403
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        139,
-        159,
-        159
+        140,
+        160,
+        160
       ],
       "unknown_views": [
-        116,
-        130,
-        130
+        117,
+        131,
+        131
       ],
       "city_state": true,
       "cities": []
@@ -27,14 +27,14 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        56,
-        88,
-        88
+        58,
+        90,
+        90
       ],
       "unknown_views": [
-        14,
-        16,
-        16
+        15,
+        17,
+        17
       ],
       "city_state": false,
       "cities": [
@@ -135,6 +135,14 @@
           ]
         },
         {
+          "name": "Santa Clara",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Winston-Salem",
           "views": [
             1,
@@ -149,9 +157,9 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        58,
-        64,
-        64
+        59,
+        65,
+        65
       ],
       "unknown_views": [
         8,
@@ -292,9 +300,9 @@
       "lon": 2.21,
       "lat": 46.23,
       "views": [
-        5,
-        5,
-        5
+        6,
+        6,
+        6
       ],
       "unknown_views": [
         0,
@@ -306,9 +314,9 @@
         {
           "name": "Puteaux",
           "views": [
-            5,
-            5,
-            5
+            6,
+            6,
+            6
           ]
         }
       ]
@@ -318,14 +326,14 @@
       "lon": -63.62,
       "lat": -38.42,
       "views": [
-        4,
-        4,
-        4
+        5,
+        5,
+        5
       ],
       "unknown_views": [
-        2,
-        2,
-        2
+        3,
+        3,
+        3
       ],
       "city_state": false,
       "cities": [
@@ -484,6 +492,40 @@
       ]
     },
     {
+      "name": "Ecuador",
+      "lon": -78.18,
+      "lat": -1.83,
+      "views": [
+        3,
+        3,
+        3
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Quito",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "General Villamil",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Colombia",
       "lon": -74.3,
       "lat": 4.57,
@@ -509,40 +551,6 @@
         },
         {
           "name": "Jamundí",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Ecuador",
-      "lon": -78.18,
-      "lat": -1.83,
-      "views": [
-        2,
-        2,
-        2
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "General Villamil",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Quito",
           "views": [
             1,
             1,
@@ -828,14 +836,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        139,
-        159,
-        159
+        140,
+        160,
+        160
       ],
       "unknown_views": [
-        116,
-        130,
-        130
+        117,
+        131,
+        131
       ]
     },
     {
@@ -845,9 +853,9 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        58,
-        64,
-        64
+        59,
+        65,
+        65
       ],
       "unknown_views": [
         8,
@@ -886,9 +894,9 @@
       "lat": 39.0,
       "kind": "unrecorded",
       "views": [
-        14,
-        16,
-        16
+        15,
+        17,
+        17
       ]
     },
     {
@@ -940,22 +948,22 @@
       ]
     },
     {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
-      "kind": "city",
-      "views": [
-        5,
-        5,
-        5
-      ]
-    },
-    {
       "name": "Puteaux",
       "country": "France",
       "lon": 2.24,
       "lat": 48.88,
+      "kind": "city",
+      "views": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
+      "name": "Draper",
+      "country": "United States",
+      "lon": -111.86,
+      "lat": 40.52,
       "kind": "city",
       "views": [
         5,
@@ -985,6 +993,18 @@
         4,
         4,
         4
+      ]
+    },
+    {
+      "name": "Argentina (city unrecorded)",
+      "country": "Argentina",
+      "lon": -63.62,
+      "lat": -38.42,
+      "kind": "unrecorded",
+      "views": [
+        3,
+        3,
+        3
       ]
     },
     {
@@ -1045,18 +1065,6 @@
         3,
         3,
         3
-      ]
-    },
-    {
-      "name": "Argentina (city unrecorded)",
-      "country": "Argentina",
-      "lon": -63.62,
-      "lat": -38.42,
-      "kind": "unrecorded",
-      "views": [
-        2,
-        2,
-        2
       ]
     },
     {
@@ -1136,6 +1144,18 @@
       "country": "United States",
       "lon": -112.07,
       "lat": 33.45,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Quito",
+      "country": "Ecuador",
+      "lon": -78.47,
+      "lat": -0.18,
       "kind": "city",
       "views": [
         2,
@@ -1408,18 +1428,6 @@
       ]
     },
     {
-      "name": "Quito",
-      "country": "Ecuador",
-      "lon": -78.47,
-      "lat": -0.18,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "name": "Quíbor",
       "country": "Venezuela",
       "lon": -69.62,
@@ -1427,6 +1435,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Santa Clara",
+      "country": "United States",
+      "lon": -121.96,
+      "lat": 37.35,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
