@@ -18,7 +18,7 @@
 
 * [arXiv'26](https://arxiv.org/abs/2612.05355){: .btn} <span style="color:DarkBlue">LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4</span>  
 <span style="color:DimGray; font-size:85%"><u>Wenji Fang</u>, Ziyi Yang, Peichen Xie, Xian Zhang, Ruize Tang, Tianyu Chen, Fan Yang, <u>Jing Wang</u>, <u>Yao Lu</u>, <u>Mengming Li</u>, <u>Wenkai Li</u>, Zhiyuan Yan, Hongce Zhang, and <span style="color:black">**Zhiyao Xie\***</span></span>  
-<span style="font-size:95%">arXiv preprint arXiv:2612.05355, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.05355){: .btn--paper}  
+<span style="font-size:95%">arXiv preprint arXiv:2612.05355, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.05355){: .btn--paper} [project](https://hkust-zhiyao.github.io/LeanHardware/){: .btn--code}  
 
 * [arXiv'26](https://arxiv.org/abs/2609.11294){: .btn} <span style="color:DarkBlue">Memory Compression for High-Fanout Agent Sandboxes</span>  
 <span style="color:DimGray; font-size:85%"><u>Mengming Li</u>, Ceyu Xu, <u>Qijun Zhang</u>, Jiangnan Yu, Xiangfeng Sun, Haohui Mai, and <span style="color:black">**Zhiyao Xie\***</span></span>  

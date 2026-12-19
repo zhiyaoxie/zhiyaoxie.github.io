@@ -48,9 +48,10 @@ bash _tools/site preview   # http://127.0.0.1:4000/，Ctrl+C 停止
 | 内容 | 文件 |
 |---|---|
 | 首页简介、荣誉、新闻摘要 | `_pages/about.md` |
-| 完整论文 | `_includes/publications-records.md` |
+| 完整论文与 Preprints | `_includes/publications-records.md` / `_pages/publications.md` |
 | 六个研究方向与精选论文 | `_data/research_directions.json` |
 | 首页统计 | `_includes/home-statistics.html` |
+| 首页访客地图与导出 | `_includes/visitors.html` / `_data/visitor_stats.json` / `_tools/export-visitor-stats.py` |
 | 新闻 / 媒体报道 | `_pages/news.md` / `_includes/media-coverage.md` |
 | 学生 / Biography / 招聘 | `_pages/students.md` / `_pages/profile.md` / `_pages/recruitment.md` |
 | 样式 / 交互 | `assets/css/violet.css` / `assets/js/violet-publications.js` |
@@ -87,15 +88,13 @@ bash visitor-stats.sh --json      # 输出汇总 JSON，不写入网站
 
 查询按香港时间从首日零点开始。总计和事件使用 GoatCounter API 原值，跨日累计并非全时段去重人数。地区数据受平台的地理统计口径影响。脚本不修改网站，也不会开启公开地图。
 
-### 恢复访客地图
+### 首页访客地图与自动更新
 
-地图和折叠面板的备份保存在 `_tools/visitor-panel.patch`，随 Git 同步。仅在需要恢复时，从项目根目录运行：
+首页底部 `Global visitors` 面板（`_includes/visitors.html`、`assets/css/visitors.css`、`assets/js/visitors.js`）通过 `_config.yml` 中的 `show_visitor_stats` 控制开关，展示 `Cities + regions` 与 `Countries` 两种视图以及 `3 days` / `7 days` / `All time` 的 Page views 统计（含 `China Mainland` 与多城市国家 `city unrecorded` 聚合）。
 
-```bash
-git apply --check _tools/visitor-panel.patch && git apply _tools/visitor-panel.patch
-```
-
-恢复后，本地预览使用模拟数据，正式站默认仍不展示地图。公开前需接入真实汇总数据并开启 `show_visitor_stats`。如果补丁检查失败，请对照当前模板手动合并。
+- **每 6 小时自动更新**：[`.github/workflows/update-visitor-stats.yml`](.github/workflows/update-visitor-stats.yml) 通过 GitHub Actions Secret `POSTHOG_PERSONAL_API_KEY` 运行 `_tools/export-visitor-stats.py`，仅将最新汇总写入独立分支 `visitor-data` 的 `visitor-stats.json`，不改动 `master`。线上页面内嵌 `_data/visitor_stats.json` 作为首屏兜底，并在后台拉取 `visitor-data` 分支的最新数据。
+- **手动刷新本地基准数据**：可在项目根目录运行 `python3 _tools/export-visitor-stats.py`（读取环境变量 `POSTHOG_PERSONAL_API_KEY` 或 Mac 钥匙串）更新 `_data/visitor_stats.json`。
+- **历史备份**：早期未启用版本的独立补丁保留在 `_tools/visitor-panel.patch`。修改 `.github/workflows/` 下文件并推送时，使用的 GitHub PAT 需包含 `workflow` 权限。
 
 ### PostHog 城市统计（可选）
 

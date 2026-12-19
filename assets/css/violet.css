@@ -62,6 +62,7 @@ html{scroll-padding-top:115px}.home-jumps{position:sticky;top:0;z-index:15;backg
 .stats>div{min-width:0}
 .stats span{display:block;line-height:1.55}
 .stats sup{font-size:72%;line-height:0}
+.author-nowrap,.publist span[style*="DimGray"] u,.publist span[style*="DimGray"] strong,.feature-paper span[style*="DimGray"] u,.feature-paper span[style*="DimGray"] strong{white-space:nowrap}
 .stats strong{margin-bottom:5px}
 .stats span a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 

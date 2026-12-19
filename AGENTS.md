@@ -20,12 +20,19 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 
 ## Shared data and editing rules
 
-- `_includes/publications-records.md` is the canonical publication source. Research selections and descriptions are in `_data/research_directions.json`, rendered by shared `_includes/research-*.html` templates.
-- When changing the first line of a selected publication, update its JSON `match` and run the reference validator. Removing a paper from a research selection must not remove its full publication record.
+- `_includes/publications-records.md` is the canonical publication source. `## Preprints` sits above `## Peer-reviewed publications` and is split out by `_pages/publications.md` and `_includes/home-statistics.html` so preprints remain searchable on `/publications/` without entering peer-reviewed totals or EDA counts.
+- Keep publication author lines inside `<span style="color:DimGray; font-size:85%">...</span>`, underline supervised HKUST students per `_pages/students.md`, and bold `Zhiyao Xie` (with `\*` when corresponding author). `assets/css/violet.css` and `assets/js/violet-publications.js` (`.author-nowrap`) keep individual author names from splitting across lines while keeping ASCII spaces intact for search.
+- Research selections and descriptions are in `_data/research_directions.json`, rendered by shared `_includes/research-*.html` templates. When changing the first line of a selected publication, update its JSON `match` and run the reference validator. Removing a paper from a research selection must not remove its full publication record.
 - The six research directions organize homepage/Research showcases, not the full publication database. Preserve the full page's keyword, year, and venue filters and its peer-reviewed-only count.
-- `_includes/home-statistics.html` holds homepage statistics. EDA venue subtotals derive from publication records; other headline figures require intentional updates.
+- `_includes/home-statistics.html` holds homepage statistics. EDA venue subtotals derive from peer-reviewed publication records; other headline figures require intentional updates.
 - Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news.
 - Prefer existing shared sources over duplicate content. Check the actual files for current names, order, counts, and implementation details rather than keeping snapshots of those values here.
+
+## Visitor map and automated stats
+
+- `_includes/visitors.html`, `assets/css/visitors.css`, and `assets/js/visitors.js` render the homepage `Global visitors` map when `show_visitor_stats: true` in `_config.yml` (or during `localhost` / `127.0.0.1` preview). `_layouts/violet.html` appends `?v={{ site.time | date: '%s' }}` to CSS/JS assets so rebuilds bust browser caches.
+- `_data/visitor_stats.json` acts as the inline baseline and fallback; production fetches live `3 days` / `7 days` / `All time` page-view aggregates from the orphan `visitor-data` branch (`visitor-stats.json`), refreshed every 6 hours by `.github/workflows/update-visitor-stats.yml` and `_tools/export-visitor-stats.py` using the `POSTHOG_PERSONAL_API_KEY` GitHub Secret without modifying `master`.
+- Preserve `China Mainland` naming, `Hong Kong` / `Singapore` city-region merging, `(city unrecorded)` aggregate markers, and lossless country/city totals in `_tools/export-visitor-stats.py` and `visitors.js`. Pushing changes under `.github/workflows/` requires a GitHub token with `workflow` scope.
 
 ## Homepage photos
 

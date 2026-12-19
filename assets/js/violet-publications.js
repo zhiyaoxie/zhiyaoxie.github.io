@@ -1,4 +1,35 @@
 (() => {
+  for (const line of document.querySelectorAll('.publist span[style*="DimGray"], .feature-paper span[style*="DimGray"]')) {
+    for (const node of [...line.childNodes]) {
+      if (node.nodeType !== Node.TEXT_NODE || !node.nodeValue.trim()) continue;
+      const frag = document.createDocumentFragment();
+      const parts = node.nodeValue.split(/(,)/);
+      for (let i = 0; i < parts.length; i++) {
+        const part = parts[i];
+        if (part === ',') {
+          if (frag.lastChild?.classList?.contains('author-nowrap')) frag.lastChild.append(',');
+          else frag.append(',');
+          continue;
+        }
+        const m = part.match(/^(\s*(?:and\s+)?)([\s\S]*?)(\s*)$/);
+        const prefix = m[1], body = m[2], suffix = m[3];
+        if (prefix) frag.append(prefix);
+        const words = body.trim().split(/\s+/);
+        if (body && words.length >= 2 && words.length <= 4 && !/authors/i.test(body)) {
+          const span = document.createElement('span');
+          span.className = 'author-nowrap';
+          span.textContent = body;
+          frag.append(span);
+        } else if (body) {
+          frag.append(body);
+        }
+        if (suffix) frag.append(suffix);
+      }
+      node.replaceWith(frag);
+    }
+  }
+})();
+(() => {
   const host = document.querySelector('.publist');
   if (!host) return;
   const search = document.getElementById('pq');
