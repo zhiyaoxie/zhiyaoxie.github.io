@@ -1,8 +1,8 @@
 {
   "views": [
-    369,
-    369,
-    369
+    319,
+    396,
+    396
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        144,
-        144,
-        144
+        139,
+        159,
+        159
       ],
       "unknown_views": [
-        128,
-        128,
-        128
+        116,
+        130,
+        130
       ],
       "city_state": true,
       "cities": []
@@ -27,12 +27,12 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        81,
-        81,
-        81
+        56,
+        88,
+        88
       ],
       "unknown_views": [
-        16,
+        14,
         16,
         16
       ],
@@ -41,7 +41,7 @@
         {
           "name": "Los Angeles",
           "views": [
-            17,
+            7,
             17,
             17
           ]
@@ -49,9 +49,17 @@
         {
           "name": "San Jose",
           "views": [
-            15,
+            3,
             15,
             15
+          ]
+        },
+        {
+          "name": "New York",
+          "views": [
+            5,
+            11,
+            11
           ]
         },
         {
@@ -63,15 +71,15 @@
           ]
         },
         {
-          "name": "New York",
+          "name": "Draper",
           "views": [
-            6,
-            6,
-            6
+            5,
+            5,
+            5
           ]
         },
         {
-          "name": "Draper",
+          "name": "The Dalles",
           "views": [
             4,
             4,
@@ -81,15 +89,7 @@
         {
           "name": "Las Vegas",
           "views": [
-            3,
-            3,
-            3
-          ]
-        },
-        {
-          "name": "The Dalles",
-          "views": [
-            3,
+            2,
             3,
             3
           ]
@@ -121,7 +121,7 @@
         {
           "name": "Manassas",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -149,12 +149,12 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        63,
-        63,
-        63
+        58,
+        64,
+        64
       ],
       "unknown_views": [
-        10,
+        8,
         10,
         10
       ],
@@ -166,14 +166,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        25,
-        25,
-        25
+        26,
+        28,
+        28
       ],
       "unknown_views": [
-        15,
-        15,
-        15
+        18,
+        18,
+        18
       ],
       "city_state": false,
       "cities": [
@@ -204,7 +204,7 @@
         {
           "name": "Guangzhou",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -212,7 +212,7 @@
         {
           "name": "Suzhou",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -224,7 +224,7 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        8,
+        7,
         8,
         8
       ],
@@ -238,7 +238,7 @@
         {
           "name": "Tokyo",
           "views": [
-            7,
+            6,
             7,
             7
           ]
@@ -250,7 +250,7 @@
       "lon": 121.0,
       "lat": 23.7,
       "views": [
-        8,
+        2,
         8,
         8
       ],
@@ -264,7 +264,7 @@
         {
           "name": "Taipei",
           "views": [
-            4,
+            2,
             4,
             4
           ]
@@ -272,7 +272,7 @@
         {
           "name": "New Taipei City",
           "views": [
-            3,
+            0,
             3,
             3
           ]
@@ -280,7 +280,7 @@
         {
           "name": "Kaohsiung",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -378,7 +378,7 @@
       "lon": -102.55,
       "lat": 23.63,
       "views": [
-        4,
+        3,
         4,
         4
       ],
@@ -392,7 +392,7 @@
         {
           "name": "Mexico City",
           "views": [
-            2,
+            1,
             2,
             2
           ]
@@ -420,7 +420,7 @@
       "lon": -66.59,
       "lat": 6.42,
       "views": [
-        4,
+        2,
         4,
         4
       ],
@@ -442,7 +442,7 @@
         {
           "name": "Ciudad Ojeda",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -450,7 +450,7 @@
         {
           "name": "Quíbor",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -556,7 +556,7 @@
       "lon": 78.96,
       "lat": 20.59,
       "views": [
-        2,
+        0,
         2,
         2
       ],
@@ -570,9 +570,35 @@
         {
           "name": "Hyderabad",
           "views": [
-            2,
+            0,
             2,
             2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Türkiye",
+      "lon": 35.24,
+      "lat": 38.96,
+      "views": [
+        1,
+        2,
+        2
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Ankara",
+          "views": [
+            0,
+            1,
+            1
           ]
         }
       ]
@@ -582,7 +608,7 @@
       "lon": 47.58,
       "lat": 40.14,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -596,7 +622,7 @@
         {
           "name": "Baku",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -634,7 +660,7 @@
       "lon": 113.92,
       "lat": -0.79,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -648,7 +674,7 @@
         {
           "name": "Palembang",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -677,7 +703,7 @@
       "lon": 12.57,
       "lat": 41.87,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -691,7 +717,7 @@
         {
           "name": "Catania",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -755,7 +781,7 @@
       "lon": 127.77,
       "lat": 35.91,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -769,33 +795,7 @@
         {
           "name": "Seoul",
           "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Türkiye",
-      "lon": 35.24,
-      "lat": 38.96,
-      "views": [
-        1,
-        1,
-        1
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Ankara",
-          "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -828,14 +828,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        144,
-        144,
-        144
+        139,
+        159,
+        159
       ],
       "unknown_views": [
-        128,
-        128,
-        128
+        116,
+        130,
+        130
       ]
     },
     {
@@ -845,14 +845,26 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        63,
-        63,
-        63
+        58,
+        64,
+        64
       ],
       "unknown_views": [
-        10,
+        8,
         10,
         10
+      ]
+    },
+    {
+      "name": "China Mainland (city unrecorded)",
+      "country": "China Mainland",
+      "lon": 104.2,
+      "lat": 35.86,
+      "kind": "unrecorded",
+      "views": [
+        18,
+        18,
+        18
       ]
     },
     {
@@ -862,7 +874,7 @@
       "lat": 34.05,
       "kind": "city",
       "views": [
-        17,
+        7,
         17,
         17
       ]
@@ -874,21 +886,9 @@
       "lat": 39.0,
       "kind": "unrecorded",
       "views": [
-        16,
+        14,
         16,
         16
-      ]
-    },
-    {
-      "name": "China Mainland (city unrecorded)",
-      "country": "China Mainland",
-      "lon": 104.2,
-      "lat": 35.86,
-      "kind": "unrecorded",
-      "views": [
-        15,
-        15,
-        15
       ]
     },
     {
@@ -898,9 +898,21 @@
       "lat": 37.34,
       "kind": "city",
       "views": [
-        15,
+        3,
         15,
         15
+      ]
+    },
+    {
+      "name": "New York",
+      "country": "United States",
+      "lon": -74.01,
+      "lat": 40.71,
+      "kind": "city",
+      "views": [
+        5,
+        11,
+        11
       ]
     },
     {
@@ -922,21 +934,21 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        7,
+        6,
         7,
         7
       ]
     },
     {
-      "name": "New York",
+      "name": "Draper",
       "country": "United States",
-      "lon": -74.01,
-      "lat": 40.71,
+      "lon": -111.86,
+      "lat": 40.52,
       "kind": "city",
       "views": [
-        6,
-        6,
-        6
+        5,
+        5,
+        5
       ]
     },
     {
@@ -952,22 +964,22 @@
       ]
     },
     {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lon": 121.56,
+      "lat": 25.03,
       "kind": "city",
       "views": [
-        4,
+        2,
         4,
         4
       ]
     },
     {
-      "name": "Taipei",
-      "country": "Taiwan",
-      "lon": 121.56,
-      "lat": 25.03,
+      "name": "The Dalles",
+      "country": "United States",
+      "lon": -121.18,
+      "lat": 45.59,
       "kind": "city",
       "views": [
         4,
@@ -982,7 +994,7 @@
       "lat": 36.17,
       "kind": "city",
       "views": [
-        3,
+        2,
         3,
         3
       ]
@@ -1006,7 +1018,7 @@
       "lat": 25.01,
       "kind": "city",
       "views": [
-        3,
+        0,
         3,
         3
       ]
@@ -1016,18 +1028,6 @@
       "country": "China Mainland",
       "lon": 121.47,
       "lat": 31.23,
-      "kind": "city",
-      "views": [
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "The Dalles",
-      "country": "United States",
-      "lon": -121.18,
-      "lat": 45.59,
       "kind": "city",
       "views": [
         3,
@@ -1102,7 +1102,7 @@
       "lat": 17.39,
       "kind": "city",
       "views": [
-        2,
+        0,
         2,
         2
       ]
@@ -1114,7 +1114,7 @@
       "lat": 19.43,
       "kind": "city",
       "views": [
-        2,
+        1,
         2,
         2
       ]
@@ -1150,7 +1150,7 @@
       "lat": 39.93,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1162,7 +1162,7 @@
       "lat": 40.41,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1198,7 +1198,7 @@
       "lat": 37.5,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1210,7 +1210,7 @@
       "lat": 10.2,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1270,7 +1270,7 @@
       "lat": 23.13,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1342,7 +1342,7 @@
       "lat": 22.63,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1378,7 +1378,7 @@
       "lat": 38.75,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1402,7 +1402,7 @@
       "lat": -2.98,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1426,7 +1426,7 @@
       "lat": 9.93,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1450,7 +1450,7 @@
       "lat": 37.57,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1462,7 +1462,7 @@
       "lat": 31.3,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1473,6 +1473,18 @@
       "lon": -93.12,
       "lat": 16.75,
       "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Türkiye (city unrecorded)",
+      "country": "Türkiye",
+      "lon": 35.24,
+      "lat": 38.96,
+      "kind": "unrecorded",
       "views": [
         1,
         1,
