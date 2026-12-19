@@ -1,8 +1,8 @@
 {
   "views": [
-    357,
-    357,
-    357
+    369,
+    369,
+    369
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        138,
-        138,
-        138
+        144,
+        144,
+        144
       ],
       "unknown_views": [
-        124,
-        124,
-        124
+        128,
+        128,
+        128
       ],
       "city_state": true,
       "cities": []
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        80,
-        80,
-        80
+        81,
+        81,
+        81
       ],
       "unknown_views": [
         16,
@@ -73,9 +73,9 @@
         {
           "name": "Draper",
           "views": [
-            3,
-            3,
-            3
+            4,
+            4,
+            4
           ]
         },
         {
@@ -220,6 +220,32 @@
       ]
     },
     {
+      "name": "Japan",
+      "lon": 138.25,
+      "lat": 36.2,
+      "views": [
+        8,
+        8,
+        8
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Tokyo",
+          "views": [
+            7,
+            7,
+            7
+          ]
+        }
+      ]
+    },
+    {
       "name": "Taiwan",
       "lon": 121.0,
       "lat": 23.7,
@@ -348,32 +374,6 @@
       ]
     },
     {
-      "name": "Japan",
-      "lon": 138.25,
-      "lat": 36.2,
-      "views": [
-        4,
-        4,
-        4
-      ],
-      "unknown_views": [
-        1,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Tokyo",
-          "views": [
-            3,
-            3,
-            3
-          ]
-        }
-      ]
-    },
-    {
       "name": "Mexico",
       "lon": -102.55,
       "lat": 23.63,
@@ -416,44 +416,18 @@
       ]
     },
     {
-      "name": "Brazil",
-      "lon": -51.93,
-      "lat": -14.24,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        2,
-        2,
-        2
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Gramado",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Venezuela",
       "lon": -66.59,
       "lat": 6.42,
       "views": [
-        3,
-        3,
-        3
+        4,
+        4,
+        4
       ],
       "unknown_views": [
-        0,
-        0,
-        0
+        1,
+        1,
+        1
       ],
       "city_state": false,
       "cities": [
@@ -475,6 +449,32 @@
         },
         {
           "name": "Quíbor",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "lon": -51.93,
+      "lat": -14.24,
+      "views": [
+        3,
+        3,
+        3
+      ],
+      "unknown_views": [
+        2,
+        2,
+        2
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Gramado",
           "views": [
             1,
             1,
@@ -828,14 +828,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        138,
-        138,
-        138
+        144,
+        144,
+        144
       ],
       "unknown_views": [
-        124,
-        124,
-        124
+        128,
+        128,
+        128
       ]
     },
     {
@@ -916,6 +916,18 @@
       ]
     },
     {
+      "name": "Tokyo",
+      "country": "Japan",
+      "lon": 139.69,
+      "lat": 35.69,
+      "kind": "city",
+      "views": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
       "name": "New York",
       "country": "United States",
       "lon": -74.01,
@@ -940,6 +952,18 @@
       ]
     },
     {
+      "name": "Draper",
+      "country": "United States",
+      "lon": -111.86,
+      "lat": 40.52,
+      "kind": "city",
+      "views": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
       "name": "Taipei",
       "country": "Taiwan",
       "lon": 121.56,
@@ -949,18 +973,6 @@
         4,
         4,
         4
-      ]
-    },
-    {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
-      "kind": "city",
-      "views": [
-        3,
-        3,
-        3
       ]
     },
     {
@@ -1016,18 +1028,6 @@
       "country": "United States",
       "lon": -121.18,
       "lat": 45.59,
-      "kind": "city",
-      "views": [
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "Tokyo",
-      "country": "Japan",
-      "lon": 139.69,
-      "lat": 35.69,
       "kind": "city",
       "views": [
         3,
@@ -1484,6 +1484,18 @@
       "country": "United Kingdom",
       "lon": -3.44,
       "lat": 55.38,
+      "kind": "unrecorded",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Venezuela (city unrecorded)",
+      "country": "Venezuela",
+      "lon": -66.59,
+      "lat": 6.42,
       "kind": "unrecorded",
       "views": [
         1,
