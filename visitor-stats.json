@@ -1,8 +1,8 @@
 {
   "views": [
-    351,
-    351,
-    351
+    357,
+    357,
+    357
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        133,
-        133,
-        133
+        138,
+        138,
+        138
       ],
       "unknown_views": [
-        119,
-        119,
-        119
+        124,
+        124,
+        124
       ],
       "city_state": true,
       "cities": []
@@ -166,14 +166,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        24,
-        24,
-        24
+        25,
+        25,
+        25
       ],
       "unknown_views": [
-        14,
-        14,
-        14
+        15,
+        15,
+        15
       ],
       "city_state": false,
       "cities": [
@@ -828,14 +828,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        133,
-        133,
-        133
+        138,
+        138,
+        138
       ],
       "unknown_views": [
-        119,
-        119,
-        119
+        124,
+        124,
+        124
       ]
     },
     {
@@ -880,6 +880,18 @@
       ]
     },
     {
+      "name": "China Mainland (city unrecorded)",
+      "country": "China Mainland",
+      "lon": 104.2,
+      "lat": 35.86,
+      "kind": "unrecorded",
+      "views": [
+        15,
+        15,
+        15
+      ]
+    },
+    {
       "name": "San Jose",
       "country": "United States",
       "lon": -121.89,
@@ -889,18 +901,6 @@
         15,
         15,
         15
-      ]
-    },
-    {
-      "name": "China Mainland (city unrecorded)",
-      "country": "China Mainland",
-      "lon": 104.2,
-      "lat": 35.86,
-      "kind": "unrecorded",
-      "views": [
-        14,
-        14,
-        14
       ]
     },
     {
