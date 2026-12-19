@@ -1,3 +1,37 @@
+## Preprints
+
+* [arXiv'26](https://arxiv.org/abs/2612.20526){: .btn} <span style="color:DarkBlue">SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering</span>  
+<span style="color:DimGray; font-size:85%"><u>Shang Liu</u>, <u>Wenji Fang</u>, <u>Jing Wang</u>, <u>Ziyan Guo</u>, <u>Yao Lu</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2612.20526, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.20526){: .btn--paper} [project](https://siliconbench.github.io/){: .btn--code}  
+
+* [arXiv'26](https://arxiv.org/abs/2612.26037){: .btn} <span style="color:DarkBlue">SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design</span>  
+<span style="color:DimGray; font-size:85%"><u>Buqing Xu</u>, <u>Mengming Li</u>, <u>Zhicheng Guo</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2612.26037, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.26037){: .btn--paper}  
+
+* [arXiv'26](https://arxiv.org/abs/2612.24533){: .btn} <span style="color:DarkBlue">SPoTT: Spatio-Temporal Point Cloud Modeling for Transient Thermal Analysis in 3D/3.5D ICs with Physics-Guided Learning</span>  
+<span style="color:DimGray; font-size:85%"><u>Yao Lu</u>, <u>Qijun Zhang</u>, <u>Ziyan Guo</u>, <u>Mengming Li</u>, <u>Yugao Zhu</u>, Bing Li, Darong Huang, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2612.24533, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.24533){: .btn--paper}  
+
+* [arXiv'26](https://arxiv.org/abs/2612.09327){: .btn} <span style="color:DarkBlue">ThermoAgent: Multimodal LLM-Guided 3D Floorplanning with Distilled Thermal Strategies</span>  
+<span style="color:DimGray; font-size:85%"><u>Yao Lu</u>, <u>Shang Liu</u>, <u>Qijun Zhang</u>, <u>Wenkai Li</u>, Bing Li, Darong Huang, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2612.09327, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.09327){: .btn--paper}  
+
+* [arXiv'26](https://arxiv.org/abs/2612.05355){: .btn} <span style="color:DarkBlue">LeanHardware: Bringing Formal Assurance to Vibe Hardware Development from Intent to RTL via Lean 4</span>  
+<span style="color:DimGray; font-size:85%"><u>Wenji Fang</u>, Ziyi Yang, Peichen Xie, Xian Zhang, Ruize Tang, Tianyu Chen, Fan Yang, <u>Jing Wang</u>, <u>Yao Lu</u>, <u>Mengming Li</u>, <u>Wenkai Li</u>, Zhiyuan Yan, Hongce Zhang, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2612.05355, December 2026.</span> [arxiv](https://arxiv.org/abs/2612.05355){: .btn--paper}  
+
+* [arXiv'26](https://arxiv.org/abs/2609.11294){: .btn} <span style="color:DarkBlue">Memory Compression for High-Fanout Agent Sandboxes</span>  
+<span style="color:DimGray; font-size:85%"><u>Mengming Li</u>, Ceyu Xu, <u>Qijun Zhang</u>, Jiangnan Yu, Xiangfeng Sun, Haohui Mai, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2609.11294, September 2026.</span> [arxiv](https://arxiv.org/abs/2609.11294){: .btn--paper}  
+
+* [arXiv'26](https://arxiv.org/abs/2608.30268){: .btn} <span style="color:DarkBlue">FABO: Agent-Guided Discovery of Joint Breakpoint Optimization for Timing-Driven Routing Trees</span>  
+<span style="color:DimGray; font-size:85%"><u>Shang Liu</u>, <u>Wenji Fang</u>, <u>Jing Wang</u>, Hongxin Kong, <u>Yao Lu</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>  
+<span style="font-size:95%">arXiv preprint arXiv:2608.30268, August 2026.</span> [arxiv](https://arxiv.org/abs/2608.30268){: .btn--paper} [code](https://github.com/DevinShang/routing-FABO){: .btn--code}  
+
+* [arXiv'26](https://arxiv.org/abs/2607.27259){: .btn} <span style="color:DarkBlue">CircuitProver: Agentic Lean 4 Theorem Proving with Reusable Circuit Proof Library for Hardware Verification</span>  
+<span style="color:DimGray; font-size:85%">Ziyi Yang, <u>Wenji Fang</u>, Chen Chen, <span style="color:black">**Zhiyao Xie**</span>, and Hongce Zhang</span>  
+<span style="font-size:95%">arXiv preprint arXiv:2607.27259, July 2026.</span> [arxiv](https://arxiv.org/abs/2607.27259){: .btn--paper}  
+
 ## Peer-reviewed publications
 
 <p id="pcount" aria-live="polite"></p>

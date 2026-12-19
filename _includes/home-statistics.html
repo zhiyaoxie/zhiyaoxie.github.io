@@ -1,5 +1,5 @@
 {% capture statistics_source %}{% include publications-records.md %}{% endcapture %}
-{% assign reviewed_source = statistics_source | split: '## Book Chapter' | first %}
+{% assign reviewed_source = statistics_source | split: '## Peer-reviewed publications' | last | split: '## Book Chapter' | first %}
 {% assign statistics_records = reviewed_source | split: '* [' %}
 {% assign eda_primary = 'DAC,ICCAD,TCAD' | split: ',' %}
 {% assign eda_secondary = 'DATE,ASPDAC,TODAES' | split: ',' %}
