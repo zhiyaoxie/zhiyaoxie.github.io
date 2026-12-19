@@ -1,8 +1,8 @@
 {
   "views": [
-    312,
-    312,
-    312
+    351,
+    351,
+    351
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        108,
-        108,
-        108
+        133,
+        133,
+        133
       ],
       "unknown_views": [
-        94,
-        94,
-        94
+        119,
+        119,
+        119
       ],
       "city_state": true,
       "cities": []
@@ -27,14 +27,14 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        73,
-        73,
-        73
+        80,
+        80,
+        80
       ],
       "unknown_views": [
-        15,
-        15,
-        15
+        16,
+        16,
+        16
       ],
       "city_state": false,
       "cities": [
@@ -49,9 +49,9 @@
         {
           "name": "San Jose",
           "views": [
-            12,
-            12,
-            12
+            15,
+            15,
+            15
           ]
         },
         {
@@ -68,6 +68,14 @@
             6,
             6,
             6
+          ]
+        },
+        {
+          "name": "Draper",
+          "views": [
+            3,
+            3,
+            3
           ]
         },
         {
@@ -95,7 +103,7 @@
           ]
         },
         {
-          "name": "Draper",
+          "name": "New Brunswick",
           "views": [
             2,
             2,
@@ -103,7 +111,7 @@
           ]
         },
         {
-          "name": "New Brunswick",
+          "name": "Phoenix",
           "views": [
             2,
             2,
@@ -141,9 +149,9 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        59,
-        59,
-        59
+        63,
+        63,
+        63
       ],
       "unknown_views": [
         10,
@@ -258,9 +266,9 @@
       "lon": 2.21,
       "lat": 46.23,
       "views": [
-        4,
-        4,
-        4
+        5,
+        5,
+        5
       ],
       "unknown_views": [
         0,
@@ -272,9 +280,43 @@
         {
           "name": "Puteaux",
           "views": [
-            4,
-            4,
-            4
+            5,
+            5,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Argentina",
+      "lon": -63.62,
+      "lat": -38.42,
+      "views": [
+        4,
+        4,
+        4
+      ],
+      "unknown_views": [
+        2,
+        2,
+        2
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Hurlingham",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "La Rioja",
+          "views": [
+            1,
+            1,
+            1
           ]
         }
       ]
@@ -332,23 +374,31 @@
       ]
     },
     {
-      "name": "Argentina",
-      "lon": -63.62,
-      "lat": -38.42,
+      "name": "Mexico",
+      "lon": -102.55,
+      "lat": 23.63,
       "views": [
-        3,
-        3,
-        3
+        4,
+        4,
+        4
       ],
       "unknown_views": [
-        1,
-        1,
-        1
+        0,
+        0,
+        0
       ],
       "city_state": false,
       "cities": [
         {
-          "name": "Hurlingham",
+          "name": "Mexico City",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Comalcalco",
           "views": [
             1,
             1,
@@ -356,7 +406,7 @@
           ]
         },
         {
-          "name": "La Rioja",
+          "name": "Tuxtla Gutiérrez",
           "views": [
             1,
             1,
@@ -383,48 +433,6 @@
       "cities": [
         {
           "name": "Gramado",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mexico",
-      "lon": -102.55,
-      "lat": 23.63,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Comalcalco",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Mexico City",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Tuxtla Gutiérrez",
           "views": [
             1,
             1,
@@ -820,14 +828,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        108,
-        108,
-        108
+        133,
+        133,
+        133
       ],
       "unknown_views": [
-        94,
-        94,
-        94
+        119,
+        119,
+        119
       ]
     },
     {
@@ -837,9 +845,9 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        59,
-        59,
-        59
+        63,
+        63,
+        63
       ],
       "unknown_views": [
         10,
@@ -866,6 +874,18 @@
       "lat": 39.0,
       "kind": "unrecorded",
       "views": [
+        16,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "San Jose",
+      "country": "United States",
+      "lon": -121.89,
+      "lat": 37.34,
+      "kind": "city",
+      "views": [
         15,
         15,
         15
@@ -881,18 +901,6 @@
         14,
         14,
         14
-      ]
-    },
-    {
-      "name": "San Jose",
-      "country": "United States",
-      "lon": -121.89,
-      "lat": 37.34,
-      "kind": "city",
-      "views": [
-        12,
-        12,
-        12
       ]
     },
     {
@@ -926,9 +934,9 @@
       "lat": 48.88,
       "kind": "city",
       "views": [
-        4,
-        4,
-        4
+        5,
+        5,
+        5
       ]
     },
     {
@@ -941,6 +949,18 @@
         4,
         4,
         4
+      ]
+    },
+    {
+      "name": "Draper",
+      "country": "United States",
+      "lon": -111.86,
+      "lat": 40.52,
+      "kind": "city",
+      "views": [
+        3,
+        3,
+        3
       ]
     },
     {
@@ -1028,6 +1048,18 @@
       ]
     },
     {
+      "name": "Argentina (city unrecorded)",
+      "country": "Argentina",
+      "lon": -63.62,
+      "lat": -38.42,
+      "kind": "unrecorded",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Beijing",
       "country": "China Mainland",
       "lon": 116.41,
@@ -1064,10 +1096,10 @@
       ]
     },
     {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
+      "name": "Hyderabad",
+      "country": "India",
+      "lon": 78.49,
+      "lat": 17.39,
       "kind": "city",
       "views": [
         2,
@@ -1076,10 +1108,10 @@
       ]
     },
     {
-      "name": "Hyderabad",
-      "country": "India",
-      "lon": 78.49,
-      "lat": 17.39,
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lon": -99.13,
+      "lat": 19.43,
       "kind": "city",
       "views": [
         2,
@@ -1100,23 +1132,23 @@
       ]
     },
     {
+      "name": "Phoenix",
+      "country": "United States",
+      "lon": -112.07,
+      "lat": 33.45,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Ankara",
       "country": "Türkiye",
       "lon": 32.86,
       "lat": 39.93,
       "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Argentina (city unrecorded)",
-      "country": "Argentina",
-      "lon": -63.62,
-      "lat": -38.42,
-      "kind": "unrecorded",
       "views": [
         1,
         1,
@@ -1344,18 +1376,6 @@
       "country": "United States",
       "lon": -77.48,
       "lat": 38.75,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Mexico City",
-      "country": "Mexico",
-      "lon": -99.13,
-      "lat": 19.43,
       "kind": "city",
       "views": [
         1,
