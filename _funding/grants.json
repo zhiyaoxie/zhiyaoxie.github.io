@@ -55,6 +55,12 @@
       "name": "ACCESS - AI Chip Center for Emerging Smart Systems (InnoHK)",
       "funder": "InnoHK / ITC Hong Kong",
       "aliases": ["ACCESS-InnoHK", "AI Chip Center for Emerging Smart Systems"]
+    },
+    {
+      "id": "HKUST-SEU",
+      "name": "HKUST-SEU Joint Research Seed Fund",
+      "funder": "HKUST-SEU",
+      "aliases": ["HKUST-SEU", "HKUST-SEU Joint Research Seed Fund"]
     }
   ]
 }

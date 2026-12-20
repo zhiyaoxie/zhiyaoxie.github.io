@@ -1,6 +1,8 @@
 # Publication Funding Acknowledgements Cache
 
-This directory stores the cached funding acknowledgement index extracted from local publication PDFs (and optionally arXiv preprints), excluded from Jekyll site builds via `_config.yml`.
+This directory stores the cached funding acknowledgement index extracted from local publication PDFs (and official-link publications), excluded from Jekyll site builds via `_config.yml`.
+
+> **Scope policy:** Only publications with a **local PDF** (`files/` / `files-other/`) or an **official publisher link** (ACM, IEEE, Springer, etc.) are tracked and queried. ArXiv-only preprints and entries without a local PDF or official publisher link are skipped (`skipped_unofficial`) and are not fetched from arXiv; every query prints how many arXiv-only and other unchecked papers were skipped so you know what may still need manual checking.
 
 > **Note on visibility:** This repository (`zhiyaoxie.github.io`) is public. Keep only publicly available paper acknowledgement metadata here—do **not** store private grant budgets, internal account numbers, or confidential reporting notes.
 

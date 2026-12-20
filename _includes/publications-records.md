@@ -44,7 +44,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 
 * [TODAES-Early](https://dl.acm.org/journal/todaes){: .btn} <span style="color:DarkBlue">A Survey of Circuit Foundation Model: Foundation AI Models for VLSI Circuit Design and EDA</span>   
   <span style="color:DimGray; font-size:85%"><u>Wenji Fang</u>, <u>Jing Wang</u>, <u>Yao Lu</u>, <u>Shang Liu</u>, <u>Yuchao Wu</u>, Yuzhe Ma, and <span style="color:black">**Zhiyao Xie\***</span></span>    
-  <span style="font-size:95%">ACM Transactions on Design Automation of Electronic Systems (TODAES), Early Access.</span> [ACM](https://dl.acm.org/doi/10.1145/3827602){: .btn--paper} [arxiv](https://arxiv.org/abs/2504.03711){: .btn--paper}       
+  <span style="font-size:95%">ACM Transactions on Design Automation of Electronic Systems (TODAES), Early Access.</span> [ACM](https://dl.acm.org/doi/10.1145/3827602){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/TODAES26_CFM.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2504.03711){: .btn--paper}       
   <span style="font-size:95%">[A 60-page survey on circuit foundation models, covering 130+ works]</span>   
 
 * [TODAES-Early](https://dl.acm.org/journal/todaes){: .btn} <span style="color:DarkBlue">OSCAR: An Open-Source Flexible and Hierarchical AI Accelerator Generator with Accurate Power Model</span>   
@@ -133,7 +133,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 
 * [ICCAD'26](https://iccad.com/){: .btn} <span style="color:DarkBlue">AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications</span>     
 <span style="color:DimGray; font-size:85%"><u>Yuchao Wu</u>, <u>Wenji Fang</u>, <u>Jing Wang</u>, <u>Wenkai Li</u>, <u>Ziyan Guo</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>     
-<span style="font-size:95%">IEEE/ACM International Conference on Computer Aided Design (ICCAD), 2026. <span style="font-size:85%">*(Acceptance rate=23.8%)*</span></span> [arxiv](https://arxiv.org/abs/2605.27472){: .btn--paper} [code](https://github.com/hkust-zhiyao/AssertLLM2){: .btn--code}  
+<span style="font-size:95%">IEEE/ACM International Conference on Computer Aided Design (ICCAD), 2026. <span style="font-size:85%">*(Acceptance rate=23.8%)*</span></span> [pdf](https://zhiyaoxie.github.io/files/ICCAD26_AssertLLM2.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2605.27472){: .btn--paper} [code](https://github.com/hkust-zhiyao/AssertLLM2){: .btn--code}  
 <span style="font-size:85%">San Jose, United States, November 8–12, 2026.</span>  
 
 * [ICCAD'26](https://iccad.com/){: .btn} <span style="color:DarkBlue">CorrectRTL: Boost RTL Generation Quality Through Automated Self-Correction with Instruction Decomposition</span>     
@@ -371,7 +371,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 
 * [LAD'24](https://www.islad.org/){: .btn} <span style="color:DarkBlue">AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs</span>   
 <span style="color:DimGray; font-size:85%"><u>Wenji Fang</u>, <u>Mengming Li</u>, Min Li, Zhiyuan Yan, <u>Shang Liu</u>, Hongce Zhang\*, and <span style="color:black">**Zhiyao Xie\***</span></span>     
-<span style="font-size:95%">IEEE International Workshop on LLM-Aided Design (LAD), 2024.</span> [IEEE](https://ieeexplore.ieee.org/document/10691792){: .btn--paper} [arxiv](https://arxiv.org/abs/2402.00386){: .btn--paper} [code](https://github.com/hkust-zhiyao/AssertLLM){: .btn--code}   
+<span style="font-size:95%">IEEE International Workshop on LLM-Aided Design (LAD), 2024.</span> [IEEE](https://ieeexplore.ieee.org/document/10691792){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/LAD24_AssertLLM.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2402.00386){: .btn--paper} [code](https://github.com/hkust-zhiyao/AssertLLM){: .btn--code}   
 <span style="font-size:85%">San Jose, United States, June 28–29, 2024.</span>  
 
 * [LAD'24](https://www.islad.org/){: .btn} <span style="color:DarkBlue">RTLCoder: Outperforming GPT-3.5 in Design RTL Generation with Our Open-Source Dataset and Lightweight Solution</span>    

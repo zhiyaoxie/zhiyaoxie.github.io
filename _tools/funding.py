@@ -445,6 +445,13 @@ def detect_preprint_pdf(pages: list[str], pub: dict[str, Any]) -> bool:
     if pub.get("category") == "preprint":
         return True
     first = normalize_pdf_text(pages[0]) if pages else ""
+    # Official IEEE/ACM/Springer publisher stamps override citation mentions of arXiv on Page 1
+    if re.search(
+        r"(?:DOI:\s*10\.(?:1109|1145|1007)/|©\s*20\d{2}\s*(?:IEEE|ACM)|Authorized licensed use limited to:|ACM\s+Trans\.\s+Des\.\s+Autom\.)",
+        first,
+        re.IGNORECASE,
+    ):
+        return False
     if re.search(r"arXiv:\s*\d{4}\.\d{4,5}", first, re.IGNORECASE):
         return True
     if re.search(r"\bPreprint\.\s*Under review\b|\bUnder review as a conference paper\b", first, re.IGNORECASE):
@@ -710,6 +717,13 @@ def save_cache(cache: dict[str, Any]) -> None:
     )
 
 
+def is_official_scope(pub: dict[str, Any]) -> bool:
+    """Policy: only track non-patent publications that have a local PDF or official publisher link."""
+    if pub.get("category") == "patent":
+        return False
+    return bool(pub.get("pdf_path")) or bool(pub.get("publisher_url"))
+
+
 def match_cached_entry(
     pub: dict[str, Any],
     by_id: dict[str, dict[str, Any]],
@@ -761,6 +775,7 @@ def compute_freshness(
             cached.get("category") != pub.get("category")
             or cached.get("venue_tag") != pub.get("venue_tag")
             or cached.get("title") != pub.get("title")
+            or bool(cached.get("publisher_url")) != bool(pub.get("publisher_url"))
         ):
             metadata_changed.append(pub)
 
@@ -817,6 +832,7 @@ def cmd_scan(args: argparse.Namespace) -> int:
         "extracted_local": 0,
         "extracted_arxiv": 0,
         "missing_pdf": 0,
+        "skipped_unofficial": 0,
         "not_applicable": 0,
         "manual_preserved": 0,
         "errors": 0,
@@ -853,6 +869,16 @@ def cmd_scan(args: argparse.Namespace) -> int:
             record["status"] = "not_applicable"
             record["funding_confidence"] = "not_applicable"
             stats["not_applicable"] += 1
+            new_records.append(record)
+            continue
+
+        # Policy: skip arXiv-only / no-official-link entries unless manually overridden
+        if not is_official_scope(pub) and not (cached and cached.get("manual_override")):
+            record["status"] = "skipped_unofficial"
+            record["funding_confidence"] = "out_of_scope"
+            if cached and cached.get("notes"):
+                record["notes"] = cached["notes"]
+            stats["skipped_unofficial"] += 1
             new_records.append(record)
             continue
 
@@ -1026,6 +1052,7 @@ def cmd_scan(args: argparse.Namespace) -> int:
         f"  Extracted arXiv PDFs   : {stats['extracted_arxiv']}\n"
         f"  Manual overrides kept  : {stats['manual_preserved']}\n"
         f"  Missing local PDF      : {stats['missing_pdf']}\n"
+        f"  Skipped (no PDF/link)  : {stats['skipped_unofficial']}\n"
         f"  Not applicable (patent): {stats['not_applicable']}\n"
         f"  Errors                 : {stats['errors']}"
     )
@@ -1059,12 +1086,20 @@ def print_freshness_banner(
             print(f"  - {len(freshness['removed_pubs'])} cached entry(ies) no longer in publications-records.md.", file=stream)
         print("  -> Run `python3 _tools/funding.py scan` (or re-run query with `--refresh`) to update.\n", file=stream)
 
-    # Check incomplete coverage (missing PDFs or arXiv/preprint versions that might lack final funding IDs)
+    # Check incomplete coverage within official scope (local PDF or official publisher link)
     y_min, y_max = year_range
     missing = []
     preprint_risk = []
+    skipped_arxiv_only = 0
+    skipped_no_link = 0
     for p in cache_pubs:
         if p.get("category") == "patent":
+            continue
+        if p.get("status") == "skipped_unofficial":
+            if p.get("arxiv_id"):
+                skipped_arxiv_only += 1
+            else:
+                skipped_no_link += 1
             continue
         yr = p.get("year")
         if y_min is not None and (yr is None or yr < y_min):
@@ -1076,13 +1111,17 @@ def print_freshness_banner(
         elif p.get("is_preprint_version") and not p.get("manual_override"):
             preprint_risk.append(p)
 
-    if missing or preprint_risk:
+    if missing or preprint_risk or skipped_arxiv_only or skipped_no_link:
         parts = []
         if missing:
-            parts.append(f"{len(missing)} paper(s) without PDF/acknowledgement")
+            parts.append(f"{len(missing)} official-link paper(s) without local PDF")
         if preprint_risk:
-            parts.append(f"{len(preprint_risk)} paper(s) indexed only from preprint/arXiv version (may lack final camera-ready funding numbers)")
-        print(f"[COMPLETENESS NOTE] {'; '.join(parts)}. Run `python3 _tools/funding.py missing` for details.\n", file=stream)
+            parts.append(f"{len(preprint_risk)} in-scope paper(s) indexed from preprint/arXiv version (may lack final camera-ready funding numbers)")
+        if skipped_arxiv_only:
+            parts.append(f"{skipped_arxiv_only} arXiv-only paper(s) NOT checked by policy")
+        if skipped_no_link:
+            parts.append(f"{skipped_no_link} paper(s) without PDF or official/arXiv link NOT checked")
+        print(f"[COMPLETENESS NOTE] {'; '.join(parts)}. Run `python3 _tools/funding.py missing` to see which papers need manual checking.\n", file=stream)
 
 
 def parse_year_range(spec: str | None) -> tuple[int | None, int | None]:
@@ -1119,17 +1158,29 @@ def cmd_status(args: argparse.Namespace) -> int:
         else:
             extracted = sum(1 for p in pubs if p.get("status") in ("extracted", "verified"))
             missing = sum(1 for p in pubs if p.get("status") == "missing_pdf")
+            skipped = sum(1 for p in pubs if p.get("status") == "skipped_unofficial")
             print(
-                f"Funding cache: UP TO DATE ({len(pubs)} publications; {extracted} indexed, {missing} missing PDF)."
+                f"Funding cache: UP TO DATE ({len(pubs)} publications; {extracted} indexed, {missing} missing local PDF, {skipped} unofficial skipped)."
             )
         return 1 if (args.strict and freshness["is_stale"]) else 0
 
     counts: dict[str, int] = {}
     preprint_risk = 0
+    skipped_arxiv_only = 0
+    skipped_no_link = 0
     for p in pubs:
         st = p.get("status", "unknown")
         counts[st] = counts.get(st, 0) + 1
-        if p.get("is_preprint_version") and p.get("category") != "patent" and not p.get("manual_override"):
+        if st == "skipped_unofficial":
+            if p.get("arxiv_id"):
+                skipped_arxiv_only += 1
+            else:
+                skipped_no_link += 1
+        elif (
+            p.get("is_preprint_version")
+            and p.get("category") != "patent"
+            and not p.get("manual_override")
+        ):
             preprint_risk += 1
 
     print(f"Cache file   : {CACHE_FILE.relative_to(ROOT)} (last scan: {cache.get('generated_at') or 'never'})")
@@ -1138,7 +1189,8 @@ def cmd_status(args: argparse.Namespace) -> int:
     print("Status breakdown:")
     for k, v in sorted(counts.items()):
         print(f"  - {k}: {v}")
-    print(f"Preprint/arXiv-sourced (may lack final grant IDs): {preprint_risk}")
+    print(f"In-scope preprint/arXiv-sourced (may lack final grant IDs): {preprint_risk}")
+    print(f"Unchecked by policy: {skipped_arxiv_only} arXiv-only paper(s), {skipped_no_link} paper(s) without PDF/official/arXiv link")
 
     if freshness["is_stale"]:
         print("\nDetected changes since last scan:")
@@ -1201,7 +1253,7 @@ def cmd_query(args: argparse.Namespace) -> int:
 
     matches: list[dict[str, Any]] = []
     for p in cache.get("publications", []):
-        if p.get("category") == "patent":
+        if p.get("category") == "patent" or p.get("status") == "skipped_unofficial":
             continue
         if args.peer_reviewed and p.get("category") != "peer_reviewed":
             continue
@@ -1298,7 +1350,7 @@ def cmd_list_grants(args: argparse.Namespace) -> int:
 
     counts: dict[str, list[dict[str, Any]]] = {}
     for p in cache.get("publications", []):
-        if p.get("category") == "patent":
+        if p.get("category") == "patent" or p.get("status") == "skipped_unofficial":
             continue
         if args.peer_reviewed and p.get("category") != "peer_reviewed":
             continue
@@ -1329,12 +1381,18 @@ def cmd_missing(args: argparse.Namespace) -> int:
     missing_pdf = []
     no_ack = []
     preprint_only = []
+    skipped_arxiv = []
+    skipped_other = []
 
     for p in pubs:
         if p.get("category") == "patent":
             continue
-        if not args.include_preprints and p.get("category") == "preprint":
-            pass
+        if p.get("status") == "skipped_unofficial":
+            if p.get("arxiv_id"):
+                skipped_arxiv.append(p)
+            else:
+                skipped_other.append(p)
+            continue
         if p.get("status") == "missing_pdf":
             missing_pdf.append(p)
         elif p.get("status") == "no_ack_found":
@@ -1342,18 +1400,26 @@ def cmd_missing(args: argparse.Namespace) -> int:
         if p.get("is_preprint_version") and not p.get("manual_override"):
             preprint_only.append(p)
 
-    print(f"1. Missing PDF / not yet extracted ({len(missing_pdf)}):")
+    print(f"1. In-scope (official link) but missing local PDF ({len(missing_pdf)}):")
     for p in missing_pdf:
-        src = f"arXiv:{p['arxiv_id']}" if p.get("arxiv_id") else "no local PDF or arXiv"
+        src = p.get("publisher_url") or "official link"
         print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']} [{src}]")
 
-    print(f"\n2. PDF scanned but no acknowledgement text found ({len(no_ack)}):")
+    print(f"\n2. In-scope PDF scanned but no acknowledgement text found ({len(no_ack)}):")
     for p in no_ack:
-        print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']} ({p.get('pdf_path') or p.get('arxiv_id')})")
+        print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']} ({p.get('pdf_path') or p.get('publisher_url')})")
 
-    print(f"\n3. Indexed from preprint/arXiv version (camera-ready funding numbers may be incomplete) ({len(preprint_only)}):")
+    print(f"\n3. In-scope papers indexed from preprint/arXiv version (may lack final camera-ready funding numbers) ({len(preprint_only)}):")
     for p in preprint_only:
         print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']} [status={p['status']}, grants={', '.join(p.get('grants', [])) or 'none'}]")
+
+    print(f"\n4. Unchecked by policy — arXiv-only papers ({len(skipped_arxiv)}):")
+    for p in skipped_arxiv:
+        print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']} [arXiv:{p['arxiv_id']}]")
+
+    print(f"\n5. Unchecked by policy — no local PDF, official link, or arXiv ({len(skipped_other)}):")
+    for p in skipped_other:
+        print(f"   - [{p['venue_tag']}] ({p.get('year') or '?'}) {p['id']} | {p['title']}")
 
     return 0
 

@@ -78,7 +78,7 @@ cwebp -q 86 -m 6 -resize 0 800 images/CityU_award.png -o images/webp/CityU_award
 
 ## 论文基金致谢缓存与检索
 
-`_funding/` 与 `_tools/funding.py` 用于增量缓存每篇论文 PDF 中的 Funding / Acknowledgement 段落，方便快速查询哪些论文致谢了某个基金项目（已通过 `_config.yml` 的 `exclude` 排除，不会发布到网站页面；仓库本身为公开仓库，仅保存论文中已公开的致谢文本和项目编号）。
+`_funding/` 与 `_tools/funding.py` 用于增量缓存每篇论文 PDF 中的 Funding / Acknowledgement 段落，方便快速查询哪些论文致谢了某个基金项目（已通过 `_config.yml` 的 `exclude` 排除，不会发布到网站页面；仓库本身为公开仓库，仅保存论文中已公开的致谢文本和项目编号）。按约定**仅追踪并检索含本地 PDF 或官方出版商链接（ACM/IEEE/Springer 等）的论文**，不抓取仅 arXiv 预印本。
 
 ```bash
 python3 _tools/funding.py status                    # 检查缓存是否与最新论文/PDF 同步

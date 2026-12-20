@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T06:40:05+00:00",
+  "generated_at": "2026-12-20T07:22:29+00:00",
   "source_file": "_includes/publications-records.md",
   "publications": [
     {
@@ -18,8 +18,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -42,8 +42,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -66,8 +66,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -90,8 +90,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -114,8 +114,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -138,8 +138,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -162,8 +162,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -186,8 +186,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": true,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -196,28 +196,33 @@
       "extracted_at": null
     },
     {
-      "id": "arxiv_2504_03711",
+      "id": "todaes26_cfm",
       "title": "A Survey of Circuit Foundation Model: Foundation AI Models for VLSI Circuit Design and EDA",
       "venue_tag": "TODAES-Early",
       "venue": "ACM Transactions on Design Automation of Electronic Systems (TODAES), Early Access.",
       "authors": "Wenji Fang, Jing Wang, Yao Lu, Shang Liu, Yuchao Wu, Yuzhe Ma, and Zhiyao Xie*",
-      "year": 2025,
+      "year": 2026,
       "early_access": true,
       "category": "peer_reviewed",
-      "pdf_path": null,
+      "pdf_path": "files/TODAES26_CFM.pdf",
       "arxiv_id": "2504.03711",
       "publisher_url": "https://dl.acm.org/doi/10.1145/3827602",
-      "source_type": "none",
-      "source_hash": null,
+      "source_type": "local_pdf",
+      "source_hash": "sha256:3377b66f2e65ab0bff1531a1de0c40b92dd2e2237d4254b734f87ff6bed00671",
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
-      "extraction_method": "none",
-      "acknowledgement_text": "",
-      "grants": [],
+      "funding_confidence": "camera_ready",
+      "status": "extracted",
+      "extraction_method": "page1_footnote",
+      "acknowledgement_text": "This work is supported by Guangdong Science and Technology Department (No. 2025A0505000035), HKUST-SEU Joint Research Seed Fund, and Hong Kong Research Grants Council (RGC) CRF-YCRG C6003-24Y. It was partially conducted by ACCESS - AI Chip Center for Emerging Smart Systems, supported by the InnoHK initiative of the Innovation and Technology Commission of the Hong Kong Special Administrative Region Government.",
+      "grants": [
+        "C6003-24Y",
+        "ACCESS-InnoHK",
+        "HKUST-SEU",
+        "HK-RGC"
+      ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": null
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "todaes26_oscar",
@@ -252,7 +257,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad26_atlas",
@@ -281,7 +286,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad26_mfspart",
@@ -310,7 +315,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "arxiv_2606_08976",
@@ -327,8 +332,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -351,8 +356,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -375,8 +380,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -399,8 +404,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -423,8 +428,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -447,8 +452,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -471,8 +476,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -495,8 +500,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -519,8 +524,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -557,7 +562,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac27_optimization",
@@ -588,7 +593,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "neurips_26_gem_interpretable_language_models_vi",
@@ -605,8 +610,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -629,8 +634,8 @@
       "source_type": "none",
       "source_hash": null,
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "out_of_scope",
+      "status": "skipped_unofficial",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
@@ -639,7 +644,7 @@
       "extracted_at": null
     },
     {
-      "id": "arxiv_2605_27472",
+      "id": "iccad26_assertllm2",
       "title": "AssertLLM2: A Comprehensive LLM Benchmark for Assertion Generation from Design Specifications",
       "venue_tag": "ICCAD'26",
       "venue": "IEEE/ACM International Conference on Computer Aided Design (ICCAD), 2026. *(Acceptance rate=23.8%)*",
@@ -647,20 +652,27 @@
       "year": 2026,
       "early_access": false,
       "category": "peer_reviewed",
-      "pdf_path": null,
+      "pdf_path": "files/ICCAD26_AssertLLM2.pdf",
       "arxiv_id": "2605.27472",
       "publisher_url": null,
-      "source_type": "none",
-      "source_hash": null,
+      "source_type": "local_pdf",
+      "source_hash": "sha256:519de9f439f4b39c97df1743dae700a3f55dd4d681aaa44df02f83d6095cd19b",
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
-      "extraction_method": "none",
-      "acknowledgement_text": "",
-      "grants": [],
+      "funding_confidence": "camera_ready",
+      "status": "extracted",
+      "extraction_method": "section",
+      "acknowledgement_text": "This work is supported by Hong Kong Research Grants Council (RGC) CRF-YCRG C6003-24Y, 16216825, and T46-415/25-R. It is also supported by the HKUST-SEU Joint Research Seed Fund. It was partially conducted by ACCESS - AI Chip Center for Emerging Smart Systems, supported by the InnoHK initiative of the Innovation and Technology Commission of the Hong Kong Special Administrative Region Government.",
+      "grants": [
+        "C6003-24Y",
+        "16216825",
+        "T46-415/25-R",
+        "ACCESS-InnoHK",
+        "HKUST-SEU",
+        "HK-RGC"
+      ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": null
+      "extracted_at": "2026-12-20T07:22:29+00:00"
     },
     {
       "id": "iccad26_correctrtl",
@@ -691,7 +703,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad26_drrtl",
@@ -722,7 +734,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad26_e_layout",
@@ -753,7 +765,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "micro26_halo",
@@ -782,7 +794,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_leap",
@@ -813,7 +825,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_rtl_sequencer",
@@ -843,7 +855,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_cool",
@@ -873,7 +885,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_compart",
@@ -902,7 +914,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_impart",
@@ -933,7 +945,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_rtl_benchmt",
@@ -962,7 +974,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_g_power",
@@ -992,7 +1004,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_fsgen",
@@ -1022,7 +1034,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac26_shortcircuit",
@@ -1049,7 +1061,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "isca26_icp",
@@ -1079,7 +1091,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "isca26_dysharp",
@@ -1108,7 +1120,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "date26_dapo",
@@ -1137,7 +1149,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "asplos26_pf_llm",
@@ -1167,7 +1179,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac26_readypower",
@@ -1198,7 +1210,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "neurips25_archpower",
@@ -1229,7 +1241,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "emnlp25_sync_llm",
@@ -1258,7 +1270,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad25_geneda",
@@ -1287,7 +1299,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad25_hlsdebugger",
@@ -1316,7 +1328,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac25_autopower",
@@ -1346,7 +1358,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac25_atlas",
@@ -1376,7 +1388,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac25_nettag",
@@ -1406,7 +1418,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac25_syncircuit",
@@ -1435,7 +1447,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac25_elf",
@@ -1462,7 +1474,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "isca25_prophet",
@@ -1492,7 +1504,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "hpca25_alecto",
@@ -1523,7 +1535,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iseda25_specllm",
@@ -1551,7 +1563,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iclr25_circuitfusion",
@@ -1581,7 +1593,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_circuitencoder",
@@ -1612,7 +1624,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_circuitgen",
@@ -1643,7 +1655,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_firepower",
@@ -1671,7 +1683,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_pointer",
@@ -1699,7 +1711,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_smart",
@@ -1729,7 +1741,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_assertllm",
@@ -1758,7 +1770,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac25_pricing",
@@ -1785,7 +1797,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad25_panda",
@@ -1813,7 +1825,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad25_rtlcoder",
@@ -1844,7 +1856,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad25_masterrtl",
@@ -1874,7 +1886,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "todaes25_lithoexp",
@@ -1904,7 +1916,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad24_openllm",
@@ -1934,7 +1946,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad24_edalearn",
@@ -1962,7 +1974,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "islped24_agiledev",
@@ -1989,10 +2001,10 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
-      "id": "arxiv_2402_00386",
+      "id": "lad24_assertllm",
       "title": "AssertLLM: Generating Hardware Verification Assertions from Design Specifications via Multi-LLMs",
       "venue_tag": "LAD'24",
       "venue": "IEEE International Workshop on LLM-Aided Design (LAD), 2024.",
@@ -2000,20 +2012,20 @@
       "year": 2024,
       "early_access": false,
       "category": "peer_reviewed",
-      "pdf_path": null,
+      "pdf_path": "files/LAD24_AssertLLM.pdf",
       "arxiv_id": "2402.00386",
       "publisher_url": "https://ieeexplore.ieee.org/document/10691792",
-      "source_type": "none",
-      "source_hash": null,
+      "source_type": "local_pdf",
+      "source_hash": "sha256:9a01371e770cf371df7101fec82a4035096b999b442c0f58a8df4c7046e43e3e",
       "is_preprint_version": false,
-      "funding_confidence": "missing",
-      "status": "missing_pdf",
+      "funding_confidence": "camera_ready",
+      "status": "no_ack_found",
       "extraction_method": "none",
       "acknowledgement_text": "",
       "grants": [],
       "manual_override": false,
       "notes": "",
-      "extracted_at": null
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "lad24_rtlcoder",
@@ -2040,7 +2052,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac24_rtltimer",
@@ -2072,7 +2084,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac24_nasbench",
@@ -2100,7 +2112,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "arxiv23_rtllm",
@@ -2131,7 +2143,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac24_apple",
@@ -2162,7 +2174,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "scis24_lcm",
@@ -2190,7 +2202,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad24_opm",
@@ -2218,7 +2230,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad24_automated",
@@ -2248,7 +2260,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "trets24_fado",
@@ -2276,7 +2288,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad23_panda",
@@ -2307,7 +2319,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad23_masterrtl",
@@ -2337,7 +2349,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac23_pertnas",
@@ -2363,7 +2375,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac23_prophet",
@@ -2391,7 +2403,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "isqed23_survey",
@@ -2417,7 +2429,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "ispd23_opm",
@@ -2443,7 +2455,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "fpga23_fado",
@@ -2471,7 +2483,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac23_model_extraction",
@@ -2502,7 +2514,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac23_nas_analog",
@@ -2533,7 +2545,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad22_dark",
@@ -2562,7 +2574,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad22_deep",
@@ -2591,7 +2603,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad22_robust",
@@ -2621,7 +2633,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dac22_fl",
@@ -2652,7 +2664,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "tcad21_time",
@@ -2681,7 +2693,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad21_nas",
@@ -2711,7 +2723,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "micro21_apollo",
@@ -2741,7 +2753,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac21_net2",
@@ -2769,7 +2781,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad20_ir",
@@ -2793,7 +2805,7 @@
       "grants": [],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad20_crosstalk",
@@ -2821,7 +2833,7 @@
       ],
       "manual_override": false,
       "notes": "osascript failed (rc=0)",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac20_fist",
@@ -2850,7 +2862,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "aspdac20_powernet",
@@ -2878,7 +2890,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "date19_macro",
@@ -2902,7 +2914,7 @@
       "grants": [],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "iccad18_routenet",
@@ -2931,7 +2943,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "chapter_route",
@@ -2955,7 +2967,7 @@
       "grants": [],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "chapter_net",
@@ -2979,7 +2991,7 @@
       "grants": [],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "dissertation22",
@@ -3008,7 +3020,7 @@
       ],
       "manual_override": false,
       "notes": "",
-      "extracted_at": "2026-12-20T06:39:21+00:00"
+      "extracted_at": "2026-12-20T07:18:53+00:00"
     },
     {
       "id": "patent_method_and_apparatus_for_on_chip_pow",
