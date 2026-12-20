@@ -28,6 +28,13 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 - Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news.
 - Prefer existing shared sources over duplicate content. Check the actual files for current names, order, counts, and implementation details rather than keeping snapshots of those values here.
 
+## Funding acknowledgement index
+
+- `_funding/acknowledgements.json`, `_funding/grants.json`, and `_tools/funding.py` maintain an incremental cache of publication funding acknowledgements extracted from local PDFs (and optionally arXiv preprints). `_funding` and `_tools` are excluded from Jekyll builds in `_config.yml` and are never rendered on the website; remember this GitHub repository is public, so store only public paper acknowledgement metadata here (no private budgets or internal account codes).
+- When asked which publications acknowledge a research fund or grant, **always** query via `_tools/funding.py` (or read `_funding/acknowledgements.json`) instead of re-reading PDFs from scratch.
+- Before answering a funding query, check freshness (`python3 _tools/funding.py status` or `query --refresh`). If new publications or new/replaced local PDFs are detected, run `python3 _tools/funding.py scan` first. Always note any papers in scope that still have `missing_pdf` or `is_preprint_version: true` (arXiv/preprint PDFs may not yet contain final camera-ready grant numbers).
+- Whenever adding new publication PDFs or replacing a preprint PDF with a camera-ready PDF, run `python3 _tools/funding.py scan` to keep `_funding/acknowledgements.json` up to date.
+
 ## Visitor map and automated stats
 
 - `_includes/visitors.html`, `assets/css/visitors.css`, and `assets/js/visitors.js` render the homepage `Global visitors` map when `show_visitor_stats: true` in `_config.yml` (or during `localhost` / `127.0.0.1` preview). `_layouts/violet.html` appends `?v={{ site.time | date: '%s' }}` to CSS/JS assets so rebuilds bust browser caches.

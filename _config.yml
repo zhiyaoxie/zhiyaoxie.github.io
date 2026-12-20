@@ -134,6 +134,8 @@ include:
   - files
 exclude:
   - AGENTS.md
+  - _funding
+  - _tools
   - fastpush.sh
   - sync-down.sh
   - sync-up.sh

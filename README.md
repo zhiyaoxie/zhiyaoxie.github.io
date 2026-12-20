@@ -49,6 +49,7 @@ bash _tools/site preview   # http://127.0.0.1:4000/，Ctrl+C 停止
 |---|---|
 | 首页简介、荣誉、新闻摘要 | `_pages/about.md` |
 | 完整论文与 Preprints | `_includes/publications-records.md` / `_pages/publications.md` |
+| 论文基金致谢缓存与检索 | `_funding/acknowledgements.json` / `_funding/grants.json` / `_tools/funding.py` |
 | 六个研究方向与精选论文 | `_data/research_directions.json` |
 | 首页统计 | `_includes/home-statistics.html` |
 | 首页访客地图与导出 | `_includes/visitors.html` / `_data/visitor_stats.json` / `_tools/export-visitor-stats.py` |
@@ -74,6 +75,23 @@ cwebp -q 86 -m 6 -resize 0 800 images/CityU_award.png -o images/webp/CityU_award
 - 本地预览时检查头像和轮播图能否正常显示。提交时一并包含新增或更新的原图、WebP 副本和页面引用。
 
 基于 academicpages / Minimal Mistakes 模板；保留原始 `LICENSE`。
+
+## 论文基金致谢缓存与检索
+
+`_funding/` 与 `_tools/funding.py` 用于增量缓存每篇论文 PDF 中的 Funding / Acknowledgement 段落，方便快速查询哪些论文致谢了某个基金项目（已通过 `_config.yml` 的 `exclude` 排除，不会发布到网站页面；仓库本身为公开仓库，仅保存论文中已公开的致谢文本和项目编号）。
+
+```bash
+python3 _tools/funding.py status                    # 检查缓存是否与最新论文/PDF 同步
+python3 _tools/funding.py scan                      # 增量扫描新增或更新的本地 PDF（未改动文件直接跳过）
+python3 _tools/funding.py scan --fetch-arxiv        # 可选：按需临时抓取仅 arXiv 论文提取致谢（不保存 PDF）
+python3 _tools/funding.py query "C6003-24Y"         # 秒查某基金致谢论文（自动检测更新并提示 preprint/缺 PDF 缺口）
+python3 _tools/funding.py query "26208723" --refresh --peer-reviewed --format md
+python3 _tools/funding.py list-grants               # 汇总所有已识别的项目号与论文数
+python3 _tools/funding.py missing                   # 列出缺 PDF、未检出致谢或仅来自 preprint/arXiv 的论文
+python3 _tools/funding.py set <paper_id> --ack "..." --grants "C6003-24Y" --camera-ready
+```
+
+每次 `query` 都会自动对比 `_includes/publications-records.md` 和本地 `files/*.pdf` 的 SHA-256 哈希；如检测到新论文、新 PDF 或 PDF 被替换（例如 preprint 换为 camera-ready），会立即提示更新（加 `--refresh` 可自动增量刷新后再输出）。
 
 ## 查询访客统计
 

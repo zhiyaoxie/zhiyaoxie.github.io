@@ -325,6 +325,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 <span style="color:DimGray; font-size:85%"> Zhiyuan Yan, <u>Wenji Fang</u>, <u>Mengming Li</u>, Min Li, <u>Shang Liu</u>, <span style="color:black">**Zhiyao Xie\***</span>, and Hongce Zhang* </span>    
 <span style="font-size:95%">Asia and South Pacific Design Automation Conference (ASP-DAC), 2025. <span style="font-size:85%">*(Acceptance rate=28.6%)*</span></span> [ACM](https://dl.acm.org/doi/10.1145/3658617.3697756){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/ASPDAC25_AssertLLM.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2411.14436){: .btn--paper} [code](https://github.com/hkust-zhiyao/AssertLLM){: .btn--code}    
 <span style="font-size:85%">Tokyo, Japan, January 20–23, 2025.</span>  
+<span class="publication-highlight">200+ citations</span>  
 
 * [ASPDAC'25](https://www.aspdac.com/){: .btn} <span style="color:DarkBlue"> PRICING: Privacy-Preserving Circuit Data Sharing Framework for Lithographic Hotspot Detection</span>   
 <span style="color:DimGray; font-size:85%"> Chen-Chia Chang, Wan-Hsuan Lin, Jingyu Pan, Guanglei Zhou, <span style="color:black">**Zhiyao Xie**</span>, Jiang Hu, and Yiran Chen</span>    
@@ -355,6 +356,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 <span style="color:DimGray; font-size:85%"><u>Shang Liu</u>, <u>Yao Lu</u>, <u>Wenji Fang</u>, <u>Mengming Li</u>, and <span style="color:black">**Zhiyao Xie\***</span></span>     
 <span style="font-size:95%">IEEE/ACM International Conference on Computer Aided Design (ICCAD), 2024. <span style="font-size:85%">*(Acceptance rate=24%)*</span></span> [ACM](https://dl.acm.org/doi/10.1145/3676536.3697118){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/ICCAD24_OpenLLM.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2503.15112){: .btn--paper}     
 <span style="font-size:85%">Newark, United States, October 27–31, 2024.</span>  
+<span class="publication-highlight">100+ citations</span>  
 
 * [ICCAD'24](https://iccad.com/){: .btn} <span style="color:DarkBlue">EDALearn: A Comprehensive RTL-to-Signoff EDA Benchmark for Democratized and Reproducible ML for EDA Research <span style="font-size:90%">(Invited)</span></span>     
 <span style="color:DimGray; font-size:85%">Jingyu Pan, Chen-Chia Chang, <span style="color:black">**Zhiyao Xie**</span>, Yiran Chen, Hai Li</span>    
@@ -393,7 +395,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 <span style="font-size:95%">Asia and South Pacific Design Automation Conference (ASP-DAC), 2024. <span style="font-size:85%">*(Acceptance rate=29%)*</span></span> [IEEE](https://ieeexplore.ieee.org/document/10473904){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/Arxiv23_RTLLM.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2308.05345){: .btn--paper} [code](https://github.com/hkust-zhiyao/RTLLM){: .btn--code}   
 <span style="font-size:90%; color:red">Trending CS Papers (Top 5 in Hardware Architecture, 08/2024) </span> [record](https://zhiyaoxie.github.io/files-record/record_RTLLM.pdf){: .btn--orange}    
 <span style="font-size:85%">Incheon, South Korea, January 22–25, 2024.</span>    
-<span class="publication-highlight">500+ citations</span>  
+<span class="publication-highlight">500+ citations</span> <span class="publication-highlight">GitHub: 200+ stars</span>  
 
 * [ASPDAC'24](https://www.aspdac.com/){: .btn} <span style="color:DarkBlue">APPLE: An Explainer of ML Predictions on Circuit Layout at the Circuit-Element Level</span>   
 <span style="color:DimGray; font-size:85%"><u>Tao Zhang</u>, Haoyu Yang, Kang Liu, and <span style="color:black">**Zhiyao Xie\***</span></span>    
@@ -427,6 +429,7 @@ My own supervised students in HKUST are highlighted with <u>underline</u>. Corre
 <span style="color:DimGray; font-size:85%"><u>Wenji Fang</u>, <u>Yao Lu</u>, <u>Shang Liu</u>, <u>Qijun Zhang</u>, Ceyu Xu, Lisa Wu Wills, Hongce Zhang\*, and <span style="color:black">**Zhiyao Xie\***</span></span>   
 <span style="font-size:95%">IEEE/ACM International Conference on Computer Aided Design (ICCAD), 2023. <span style="font-size:85%">*(Acceptance rate=23%)*</span></span> [IEEE](https://ieeexplore.ieee.org/document/10323951){: .btn--paper} [pdf](https://zhiyaoxie.github.io/files/ICCAD23_MasterRTL.pdf){: .btn--paper} [arxiv](https://arxiv.org/abs/2311.08441){: .btn--paper} [code](https://github.com/hkust-zhiyao/MasterRTL){: .btn--code}   
 <span style="font-size:85%">San Francisco, United States, October 29–November 2, 2023.</span>  
+<span class="publication-highlight">100+ citations</span>  
 
 * [DAC'23](https://www.dac.com/){: .btn} <span style="color:DarkBlue">PertNAS: Architectural Perturbations for Memory-Efficient Neural Architecture Search</span>     
 <span style="color:DimGray; font-size:85%">Afzal Ahmad, <span style="color:black">**Zhiyao Xie**</span>, and Wei Zhang</span>   

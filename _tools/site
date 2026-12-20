@@ -11,6 +11,9 @@ case "${1:-help}" in
     ;;
   check)
     python3 _tools/validate-research.py
+    if [ -f _tools/funding.py ]; then
+      python3 _tools/funding.py status --brief
+    fi
     if command -v node >/dev/null 2>&1; then
       node --check assets/js/violet-publications.js
       node --check assets/js/research-motion.js

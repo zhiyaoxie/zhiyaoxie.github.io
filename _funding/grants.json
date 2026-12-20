@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "description": "Canonical grant registry and alias table for normalizing funding queries across publications. Edit freely and re-run `python3 _tools/funding.py scan --retag` to refresh tags.",
+  "grants": [
+    {
+      "id": "C6003-24Y",
+      "name": "HK RGC CRF-YCRG (Young Collaborative Research Grant)",
+      "funder": "HK RGC",
+      "aliases": ["C6003-24Y", "YCRG C6003-24Y", "CRF-YCRG C6003-24Y"]
+    },
+    {
+      "id": "26208723",
+      "name": "HK RGC Early Career Scheme (ECS)",
+      "funder": "HK RGC",
+      "aliases": ["26208723", "ECS 26208723", "ECS Grant 26208723"]
+    },
+    {
+      "id": "16200724",
+      "name": "HK RGC General Research Fund (GRF 2024)",
+      "funder": "HK RGC",
+      "aliases": ["16200724", "GRF 16200724"]
+    },
+    {
+      "id": "16216825",
+      "name": "HK RGC General Research Fund (GRF 2025)",
+      "funder": "HK RGC",
+      "aliases": ["16216825", "GRF 16216825"]
+    },
+    {
+      "id": "T46-415/25-R",
+      "name": "HK RGC Theme-based Research Scheme (TRS)",
+      "funder": "HK RGC",
+      "aliases": ["T46-415/25-R", "TRS T46-415/25-R"]
+    },
+    {
+      "id": "JLFS-YSF/E-605/26",
+      "name": "HK RGC Joint Laboratory Funding Scheme (JLFS-YSF)",
+      "funder": "HK RGC",
+      "aliases": ["JLFS-YSF/E-605/26", "JLFSYSF/E-605/26"]
+    },
+    {
+      "id": "62304192",
+      "name": "NSFC Youth / General Grant 62304192",
+      "funder": "NSFC",
+      "aliases": ["62304192", "NSFC 62304192"]
+    },
+    {
+      "id": "92364102",
+      "name": "NSFC Grant 92364102",
+      "funder": "NSFC",
+      "aliases": ["92364102", "NSFC 92364102"]
+    },
+    {
+      "id": "ACCESS-InnoHK",
+      "name": "ACCESS - AI Chip Center for Emerging Smart Systems (InnoHK)",
+      "funder": "InnoHK / ITC Hong Kong",
+      "aliases": ["ACCESS-InnoHK", "AI Chip Center for Emerging Smart Systems"]
+    }
+  ]
+}
