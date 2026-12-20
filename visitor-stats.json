@@ -1,8 +1,8 @@
 {
   "views": [
-    326,
-    403,
-    403
+    335,
+    412,
+    412
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        140,
-        160,
-        160
+        141,
+        161,
+        161
       ],
       "unknown_views": [
-        117,
-        131,
-        131
+        118,
+        132,
+        132
       ],
       "city_state": true,
       "cities": []
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        58,
-        90,
-        90
+        60,
+        92,
+        92
       ],
       "unknown_views": [
         15,
@@ -73,9 +73,9 @@
         {
           "name": "Draper",
           "views": [
-            5,
-            5,
-            5
+            6,
+            6,
+            6
           ]
         },
         {
@@ -116,6 +116,14 @@
             2,
             2,
             2
+          ]
+        },
+        {
+          "name": "Ashburn",
+          "views": [
+            1,
+            1,
+            1
           ]
         },
         {
@@ -174,14 +182,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        26,
-        28,
-        28
+        29,
+        31,
+        31
       ],
       "unknown_views": [
-        18,
-        18,
-        18
+        20,
+        20,
+        20
       ],
       "city_state": false,
       "cities": [
@@ -221,6 +229,14 @@
           "name": "Suzhou",
           "views": [
             0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Wuhan",
+          "views": [
+            1,
             1,
             1
           ]
@@ -356,6 +372,66 @@
       ]
     },
     {
+      "name": "Brazil",
+      "lon": -51.93,
+      "lat": -14.24,
+      "views": [
+        4,
+        4,
+        4
+      ],
+      "unknown_views": [
+        3,
+        3,
+        3
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Gramado",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ecuador",
+      "lon": -78.18,
+      "lat": -1.83,
+      "views": [
+        4,
+        4,
+        4
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Quito",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "General Villamil",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Germany",
       "lon": 10.45,
       "lat": 51.17,
@@ -466,73 +542,13 @@
       ]
     },
     {
-      "name": "Brazil",
-      "lon": -51.93,
-      "lat": -14.24,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        2,
-        2,
-        2
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Gramado",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Ecuador",
-      "lon": -78.18,
-      "lat": -1.83,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Quito",
-          "views": [
-            2,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "General Villamil",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Colombia",
       "lon": -74.3,
       "lat": 4.57,
       "views": [
-        2,
-        2,
-        2
+        3,
+        3,
+        3
       ],
       "unknown_views": [
         0,
@@ -543,6 +559,14 @@
       "cities": [
         {
           "name": "Barranquilla",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Bogotá",
           "views": [
             1,
             1,
@@ -836,14 +860,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        140,
-        160,
-        160
+        141,
+        161,
+        161
       ],
       "unknown_views": [
-        117,
-        131,
-        131
+        118,
+        132,
+        132
       ]
     },
     {
@@ -870,9 +894,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        18,
-        18,
-        18
+        20,
+        20,
+        20
       ]
     },
     {
@@ -948,6 +972,18 @@
       ]
     },
     {
+      "name": "Draper",
+      "country": "United States",
+      "lon": -111.86,
+      "lat": 40.52,
+      "kind": "city",
+      "views": [
+        6,
+        6,
+        6
+      ]
+    },
+    {
       "name": "Puteaux",
       "country": "France",
       "lon": 2.24,
@@ -957,18 +993,6 @@
         6,
         6,
         6
-      ]
-    },
-    {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
-      "kind": "city",
-      "views": [
-        5,
-        5,
-        5
       ]
     },
     {
@@ -1000,6 +1024,18 @@
       "country": "Argentina",
       "lon": -63.62,
       "lat": -38.42,
+      "kind": "unrecorded",
+      "views": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "Brazil (city unrecorded)",
+      "country": "Brazil",
+      "lon": -51.93,
+      "lat": -14.24,
       "kind": "unrecorded",
       "views": [
         3,
@@ -1092,18 +1128,6 @@
       ]
     },
     {
-      "name": "Brazil (city unrecorded)",
-      "country": "Brazil",
-      "lon": -51.93,
-      "lat": -14.24,
-      "kind": "unrecorded",
-      "views": [
-        2,
-        2,
-        2
-      ]
-    },
-    {
       "name": "Hyderabad",
       "country": "India",
       "lon": 78.49,
@@ -1176,6 +1200,18 @@
       ]
     },
     {
+      "name": "Ashburn",
+      "country": "United States",
+      "lon": -77.49,
+      "lat": 39.04,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Baku",
       "country": "Azerbaijan",
       "lon": 49.87,
@@ -1192,6 +1228,18 @@
       "country": "Colombia",
       "lon": -74.8,
       "lat": 10.96,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Bogotá",
+      "country": "Colombia",
+      "lon": -74.07,
+      "lat": 4.71,
       "kind": "city",
       "views": [
         1,
@@ -1241,6 +1289,18 @@
       "lon": -93.22,
       "lat": 18.26,
       "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ecuador (city unrecorded)",
+      "country": "Ecuador",
+      "lon": -78.18,
+      "lat": -1.83,
+      "kind": "unrecorded",
       "views": [
         1,
         1,
@@ -1540,6 +1600,18 @@
       "country": "United States",
       "lon": -80.24,
       "lat": 36.1,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Wuhan",
+      "country": "China Mainland",
+      "lon": 114.31,
+      "lat": 30.59,
       "kind": "city",
       "views": [
         1,
