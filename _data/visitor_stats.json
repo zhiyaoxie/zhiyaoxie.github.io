@@ -1,8 +1,8 @@
 {
   "views": [
-    247,
-    247,
-    247
+    244,
+    524,
+    524
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        72,
-        72,
-        72
+        89,
+        184,
+        184
       ],
       "unknown_views": [
-        60,
-        60,
-        60
+        71,
+        152,
+        152
       ],
       "city_state": true,
       "cities": []
@@ -27,51 +27,67 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        70,
-        70,
-        70
+        32,
+        104,
+        104
       ],
       "unknown_views": [
-        13,
-        13,
-        13
+        1,
+        14,
+        14
       ],
       "city_state": false,
       "cities": [
         {
           "name": "Los Angeles",
           "views": [
-            17,
-            17,
-            17
+            3,
+            20,
+            20
           ]
         },
         {
           "name": "San Jose",
           "views": [
-            12,
-            12,
-            12
-          ]
-        },
-        {
-          "name": "Minneapolis",
-          "views": [
-            8,
-            8,
-            8
+            4,
+            16,
+            16
           ]
         },
         {
           "name": "New York",
           "views": [
-            6,
+            5,
+            11,
+            11
+          ]
+        },
+        {
+          "name": "Minneapolis",
+          "views": [
+            0,
+            8,
+            8
+          ]
+        },
+        {
+          "name": "Draper",
+          "views": [
+            4,
             6,
             6
           ]
         },
         {
-          "name": "Las Vegas",
+          "name": "The Dalles",
+          "views": [
+            1,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "Edison",
           "views": [
             3,
             3,
@@ -79,17 +95,25 @@
           ]
         },
         {
-          "name": "Boca Raton",
+          "name": "Irvine",
           "views": [
-            2,
-            2,
-            2
+            3,
+            3,
+            3
           ]
         },
         {
-          "name": "Draper",
+          "name": "Las Vegas",
           "views": [
-            2,
+            0,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Boca Raton",
+          "views": [
+            0,
             2,
             2
           ]
@@ -97,13 +121,13 @@
         {
           "name": "New Brunswick",
           "views": [
-            2,
+            0,
             2,
             2
           ]
         },
         {
-          "name": "The Dalles",
+          "name": "Phoenix",
           "views": [
             2,
             2,
@@ -111,7 +135,15 @@
           ]
         },
         {
-          "name": "Manassas",
+          "name": "Seattle",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Ashburn",
           "views": [
             1,
             1,
@@ -119,7 +151,47 @@
           ]
         },
         {
+          "name": "Eatonville",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Manassas",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Oakland",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Richmond",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Santa Clara",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Silver Spring",
           "views": [
             1,
             1,
@@ -129,7 +201,7 @@
         {
           "name": "Winston-Salem",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -141,14 +213,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        48,
-        48,
-        48
+        30,
+        80,
+        80
       ],
       "unknown_views": [
-        10,
-        10,
-        10
+        2,
+        12,
+        12
       ],
       "city_state": true,
       "cities": []
@@ -158,27 +230,43 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        18,
-        18,
-        18
+        26,
+        48,
+        48
       ],
       "unknown_views": [
-        10,
-        10,
-        10
+        18,
+        31,
+        31
       ],
       "city_state": false,
       "cities": [
         {
+          "name": "Shanghai",
+          "views": [
+            5,
+            7,
+            7
+          ]
+        },
+        {
           "name": "Nanjing",
           "views": [
-            3,
+            0,
             3,
             3
           ]
         },
         {
-          "name": "Shanghai",
+          "name": "Beijing",
+          "views": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Hangzhou",
           "views": [
             2,
             2,
@@ -186,23 +274,23 @@
           ]
         },
         {
-          "name": "Beijing",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
           "name": "Guangzhou",
           "views": [
-            1,
+            0,
             1,
             1
           ]
         },
         {
           "name": "Suzhou",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Wuhan",
           "views": [
             1,
             1,
@@ -212,13 +300,155 @@
       ]
     },
     {
+      "name": "Japan",
+      "lon": 138.25,
+      "lat": 36.2,
+      "views": [
+        17,
+        20,
+        20
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Tokyo",
+          "views": [
+            17,
+            19,
+            19
+          ]
+        }
+      ]
+    },
+    {
       "name": "Taiwan",
       "lon": 121.0,
       "lat": 23.7,
       "views": [
+        2,
+        10,
+        10
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "New Taipei City",
+          "views": [
+            1,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "Taipei",
+          "views": [
+            0,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "Kaohsiung",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Argentina",
+      "lon": -63.62,
+      "lat": -38.42,
+      "views": [
+        6,
+        8,
+        8
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Ciudad Madero",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Hurlingham",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "La Rioja",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Quilmes",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Rawson",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Rivadavia",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "San Juan",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brazil",
+      "lon": -51.93,
+      "lat": -14.24,
+      "views": [
         7,
-        7,
-        7
+        8,
+        8
       ],
       "unknown_views": [
         0,
@@ -228,23 +458,63 @@
       "city_state": false,
       "cities": [
         {
-          "name": "New Taipei City",
+          "name": "Brasília",
           "views": [
-            3,
-            3,
-            3
+            1,
+            1,
+            1
           ]
         },
         {
-          "name": "Taipei",
+          "name": "Concórdia",
           "views": [
-            3,
-            3,
-            3
+            1,
+            1,
+            1
           ]
         },
         {
-          "name": "Kaohsiung",
+          "name": "Gramado",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Limeira",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Nova Hartz",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Santa Cruz do Sul",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "São Paulo",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Vigia",
           "views": [
             1,
             1,
@@ -258,9 +528,9 @@
       "lon": 2.21,
       "lat": 46.23,
       "views": [
-        3,
-        3,
-        3
+        4,
+        7,
+        7
       ],
       "unknown_views": [
         0,
@@ -272,21 +542,21 @@
         {
           "name": "Puteaux",
           "views": [
-            3,
-            3,
-            3
+            4,
+            7,
+            7
           ]
         }
       ]
     },
     {
-      "name": "Germany",
-      "lon": 10.45,
-      "lat": 51.17,
+      "name": "Poland",
+      "lon": 19.15,
+      "lat": 51.92,
       "views": [
-        3,
-        3,
-        3
+        7,
+        7,
+        7
       ],
       "unknown_views": [
         0,
@@ -296,79 +566,11 @@
       "city_state": false,
       "cities": [
         {
-          "name": "Tübingen",
+          "name": "Warsaw",
           "views": [
-            3,
-            3,
-            3
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Japan",
-      "lon": 138.25,
-      "lat": 36.2,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        1,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Tokyo",
-          "views": [
-            2,
-            2,
-            2
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mexico",
-      "lon": -102.55,
-      "lat": 23.63,
-      "views": [
-        3,
-        3,
-        3
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Comalcalco",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Mexico City",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Tuxtla Gutiérrez",
-          "views": [
-            1,
-            1,
-            1
+            7,
+            7,
+            7
           ]
         }
       ]
@@ -378,9 +580,9 @@
       "lon": -66.59,
       "lat": 6.42,
       "views": [
-        3,
-        3,
-        3
+        4,
+        7,
+        7
       ],
       "unknown_views": [
         0,
@@ -393,12 +595,36 @@
           "name": "Caracas",
           "views": [
             1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Barquisimeto",
+          "views": [
+            1,
             1,
             1
           ]
         },
         {
           "name": "Ciudad Ojeda",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "La Guaira",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Maracaibo",
           "views": [
             1,
             1,
@@ -408,41 +634,7 @@
         {
           "name": "Quíbor",
           "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Argentina",
-      "lon": -63.62,
-      "lat": -38.42,
-      "views": [
-        2,
-        2,
-        2
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Hurlingham",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "La Rioja",
-          "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -454,9 +646,51 @@
       "lon": -74.3,
       "lat": 4.57,
       "views": [
+        3,
+        5,
+        5
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Bogotá",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Barranquilla",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Jamundí",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Germany",
+      "lon": 10.45,
+      "lat": 51.17,
+      "views": [
         2,
-        2,
-        2
+        5,
+        5
       ],
       "unknown_views": [
         0,
@@ -466,7 +700,15 @@
       "city_state": false,
       "cities": [
         {
-          "name": "Barranquilla",
+          "name": "Tübingen",
+          "views": [
+            0,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Düsseldorf",
           "views": [
             1,
             1,
@@ -474,7 +716,7 @@
           ]
         },
         {
-          "name": "Jamundí",
+          "name": "Frankfurt am Main",
           "views": [
             1,
             1,
@@ -489,6 +731,116 @@
       "lat": -1.83,
       "views": [
         2,
+        4,
+        4
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Quito",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "General Villamil",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Ibarra",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mexico",
+      "lon": -102.55,
+      "lat": 23.63,
+      "views": [
+        1,
+        4,
+        4
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Mexico City",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Comalcalco",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Tuxtla Gutiérrez",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Israel",
+      "lon": 34.85,
+      "lat": 31.05,
+      "views": [
+        2,
+        3,
+        3
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Tel Aviv",
+          "views": [
+            2,
+            3,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Azerbaijan",
+      "lon": 47.58,
+      "lat": 40.14,
+      "views": [
+        1,
         2,
         2
       ],
@@ -500,15 +852,15 @@
       "city_state": false,
       "cities": [
         {
-          "name": "General Villamil",
+          "name": "Baku",
           "views": [
-            1,
+            0,
             1,
             1
           ]
         },
         {
-          "name": "Quito",
+          "name": "Yevlakh",
           "views": [
             1,
             1,
@@ -522,7 +874,7 @@
       "lon": 78.96,
       "lat": 20.59,
       "views": [
-        2,
+        0,
         2,
         2
       ],
@@ -536,7 +888,7 @@
         {
           "name": "Hyderabad",
           "views": [
-            2,
+            0,
             2,
             2
           ]
@@ -544,13 +896,13 @@
       ]
     },
     {
-      "name": "Azerbaijan",
-      "lon": 47.58,
-      "lat": 40.14,
+      "name": "Indonesia",
+      "lon": 113.92,
+      "lat": -0.79,
       "views": [
         1,
-        1,
-        1
+        2,
+        2
       ],
       "unknown_views": [
         0,
@@ -560,7 +912,75 @@
       "city_state": false,
       "cities": [
         {
-          "name": "Baku",
+          "name": "Kota Banjarmasin",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Palembang",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Peru",
+      "lon": -75.02,
+      "lat": -9.19,
+      "views": [
+        1,
+        2,
+        2
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Lima",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Türkiye",
+      "lon": 35.24,
+      "lat": 38.96,
+      "views": [
+        1,
+        2,
+        2
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Ankara",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Antalya",
           "views": [
             1,
             1,
@@ -570,9 +990,35 @@
       ]
     },
     {
-      "name": "Brazil",
-      "lon": -51.93,
-      "lat": -14.24,
+      "name": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
+      "views": [
+        2,
+        2,
+        2
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "City of London",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "lon": 90.36,
+      "lat": 23.68,
       "views": [
         1,
         1,
@@ -586,7 +1032,50 @@
       "city_state": false,
       "cities": [
         {
-          "name": "Gramado",
+          "name": "Dhaka",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Bhutan",
+      "lon": 90.43,
+      "lat": 27.51,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": []
+    },
+    {
+      "name": "Bulgaria",
+      "lon": 25.49,
+      "lat": 42.73,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Yambol",
           "views": [
             1,
             1,
@@ -600,7 +1089,7 @@
       "lon": -70.16,
       "lat": 18.74,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -614,33 +1103,7 @@
         {
           "name": "Santo Domingo Province",
           "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Indonesia",
-      "lon": 113.92,
-      "lat": -0.79,
-      "views": [
-        1,
-        1,
-        1
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Palembang",
-          "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -652,7 +1115,7 @@
       "lon": 12.57,
       "lat": 41.87,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -666,33 +1129,7 @@
         {
           "name": "Catania",
           "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Peru",
-      "lon": -75.02,
-      "lat": -9.19,
-      "views": [
-        1,
-        1,
-        1
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Lima",
-          "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -704,7 +1141,7 @@
       "lon": 45.08,
       "lat": 23.89,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -718,7 +1155,7 @@
         {
           "name": "Jeddah",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -730,7 +1167,7 @@
       "lon": 127.77,
       "lat": 35.91,
       "views": [
-        1,
+        0,
         1,
         1
       ],
@@ -744,7 +1181,7 @@
         {
           "name": "Seoul",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -752,9 +1189,9 @@
       ]
     },
     {
-      "name": "Türkiye",
-      "lon": 35.24,
-      "lat": 38.96,
+      "name": "Spain",
+      "lon": -3.75,
+      "lat": 40.46,
       "views": [
         1,
         1,
@@ -768,7 +1205,7 @@
       "city_state": false,
       "cities": [
         {
-          "name": "Ankara",
+          "name": "Roda de Berà",
           "views": [
             1,
             1,
@@ -786,14 +1223,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        72,
-        72,
-        72
+        89,
+        184,
+        184
       ],
       "unknown_views": [
-        60,
-        60,
-        60
+        71,
+        152,
+        152
       ]
     },
     {
@@ -803,48 +1240,12 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        48,
-        48,
-        48
+        30,
+        80,
+        80
       ],
       "unknown_views": [
-        10,
-        10,
-        10
-      ]
-    },
-    {
-      "name": "Los Angeles",
-      "country": "United States",
-      "lon": -118.24,
-      "lat": 34.05,
-      "kind": "city",
-      "views": [
-        17,
-        17,
-        17
-      ]
-    },
-    {
-      "name": "United States (city unrecorded)",
-      "country": "United States",
-      "lon": -98.0,
-      "lat": 39.0,
-      "kind": "unrecorded",
-      "views": [
-        13,
-        13,
-        13
-      ]
-    },
-    {
-      "name": "San Jose",
-      "country": "United States",
-      "lon": -121.89,
-      "lat": 37.34,
-      "kind": "city",
-      "views": [
-        12,
+        2,
         12,
         12
       ]
@@ -856,21 +1257,57 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        10,
-        10,
-        10
+        18,
+        31,
+        31
       ]
     },
     {
-      "name": "Minneapolis",
+      "name": "Los Angeles",
       "country": "United States",
-      "lon": -93.27,
-      "lat": 44.98,
+      "lon": -118.24,
+      "lat": 34.05,
       "kind": "city",
       "views": [
-        8,
-        8,
-        8
+        3,
+        20,
+        20
+      ]
+    },
+    {
+      "name": "Tokyo",
+      "country": "Japan",
+      "lon": 139.69,
+      "lat": 35.69,
+      "kind": "city",
+      "views": [
+        17,
+        19,
+        19
+      ]
+    },
+    {
+      "name": "San Jose",
+      "country": "United States",
+      "lon": -121.89,
+      "lat": 37.34,
+      "kind": "city",
+      "views": [
+        4,
+        16,
+        16
+      ]
+    },
+    {
+      "name": "United States (city unrecorded)",
+      "country": "United States",
+      "lon": -98.0,
+      "lat": 39.0,
+      "kind": "unrecorded",
+      "views": [
+        1,
+        14,
+        14
       ]
     },
     {
@@ -880,9 +1317,129 @@
       "lat": 40.71,
       "kind": "city",
       "views": [
-        6,
+        5,
+        11,
+        11
+      ]
+    },
+    {
+      "name": "Minneapolis",
+      "country": "United States",
+      "lon": -93.27,
+      "lat": 44.98,
+      "kind": "city",
+      "views": [
+        0,
+        8,
+        8
+      ]
+    },
+    {
+      "name": "Puteaux",
+      "country": "France",
+      "lon": 2.24,
+      "lat": 48.88,
+      "kind": "city",
+      "views": [
+        4,
+        7,
+        7
+      ]
+    },
+    {
+      "name": "Shanghai",
+      "country": "China Mainland",
+      "lon": 121.47,
+      "lat": 31.23,
+      "kind": "city",
+      "views": [
+        5,
+        7,
+        7
+      ]
+    },
+    {
+      "name": "Warsaw",
+      "country": "Poland",
+      "lon": 21.01,
+      "lat": 52.23,
+      "kind": "city",
+      "views": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "name": "Draper",
+      "country": "United States",
+      "lon": -111.86,
+      "lat": 40.52,
+      "kind": "city",
+      "views": [
+        4,
         6,
         6
+      ]
+    },
+    {
+      "name": "New Taipei City",
+      "country": "Taiwan",
+      "lon": 121.46,
+      "lat": 25.01,
+      "kind": "city",
+      "views": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lon": 121.56,
+      "lat": 25.03,
+      "kind": "city",
+      "views": [
+        0,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "The Dalles",
+      "country": "United States",
+      "lon": -121.18,
+      "lat": 45.59,
+      "kind": "city",
+      "views": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Edison",
+      "country": "United States",
+      "lon": -74.4,
+      "lat": 40.52,
+      "kind": "city",
+      "views": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "name": "Irvine",
+      "country": "United States",
+      "lon": -117.71,
+      "lat": 33.71,
+      "kind": "city",
+      "views": [
+        3,
+        3,
+        3
       ]
     },
     {
@@ -892,7 +1449,7 @@
       "lat": 36.17,
       "kind": "city",
       "views": [
-        3,
+        0,
         3,
         3
       ]
@@ -904,43 +1461,19 @@
       "lat": 32.06,
       "kind": "city",
       "views": [
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "New Taipei City",
-      "country": "Taiwan",
-      "lon": 121.46,
-      "lat": 25.01,
-      "kind": "city",
-      "views": [
-        3,
+        0,
         3,
         3
       ]
     },
     {
-      "name": "Puteaux",
-      "country": "France",
-      "lon": 2.24,
-      "lat": 48.88,
+      "name": "Tel Aviv",
+      "country": "Israel",
+      "lon": 34.78,
+      "lat": 32.08,
       "kind": "city",
       "views": [
-        3,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "Taipei",
-      "country": "Taiwan",
-      "lon": 121.56,
-      "lat": 25.03,
-      "kind": "city",
-      "views": [
-        3,
+        2,
         3,
         3
       ]
@@ -952,9 +1485,21 @@
       "lat": 48.52,
       "kind": "city",
       "views": [
-        3,
+        0,
         3,
         3
+      ]
+    },
+    {
+      "name": "Beijing",
+      "country": "China Mainland",
+      "lon": 116.41,
+      "lat": 39.9,
+      "kind": "city",
+      "views": [
+        0,
+        2,
+        2
       ]
     },
     {
@@ -964,16 +1509,52 @@
       "lat": 26.36,
       "kind": "city",
       "views": [
+        0,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Bogotá",
+      "country": "Colombia",
+      "lon": -74.07,
+      "lat": 4.71,
+      "kind": "city",
+      "views": [
         2,
         2,
         2
       ]
     },
     {
-      "name": "Draper",
-      "country": "United States",
-      "lon": -111.86,
-      "lat": 40.52,
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lon": -66.9,
+      "lat": 10.48,
+      "kind": "city",
+      "views": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "City of London",
+      "country": "United Kingdom",
+      "lon": -0.09,
+      "lat": 51.52,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Hangzhou",
+      "country": "China Mainland",
+      "lon": 120.16,
+      "lat": 30.27,
       "kind": "city",
       "views": [
         2,
@@ -988,7 +1569,31 @@
       "lat": 17.39,
       "kind": "city",
       "views": [
+        0,
         2,
+        2
+      ]
+    },
+    {
+      "name": "Lima",
+      "country": "Peru",
+      "lon": -77.04,
+      "lat": -12.05,
+      "kind": "city",
+      "views": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lon": -99.13,
+      "lat": 19.43,
+      "kind": "city",
+      "views": [
+        1,
         2,
         2
       ]
@@ -1000,28 +1605,16 @@
       "lat": 40.49,
       "kind": "city",
       "views": [
-        2,
-        2,
-        2
-      ]
-    },
-    {
-      "name": "Shanghai",
-      "country": "China Mainland",
-      "lon": 121.47,
-      "lat": 31.23,
-      "kind": "city",
-      "views": [
-        2,
+        0,
         2,
         2
       ]
     },
     {
-      "name": "The Dalles",
+      "name": "Phoenix",
       "country": "United States",
-      "lon": -121.18,
-      "lat": 45.59,
+      "lon": -112.07,
+      "lat": 33.45,
       "kind": "city",
       "views": [
         2,
@@ -1030,10 +1623,22 @@
       ]
     },
     {
-      "name": "Tokyo",
-      "country": "Japan",
-      "lon": 139.69,
-      "lat": 35.69,
+      "name": "Quito",
+      "country": "Ecuador",
+      "lon": -78.47,
+      "lat": -0.18,
+      "kind": "city",
+      "views": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Seattle",
+      "country": "United States",
+      "lon": -122.33,
+      "lat": 47.61,
       "kind": "city",
       "views": [
         2,
@@ -1048,6 +1653,42 @@
       "lat": 39.93,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Antalya",
+      "country": "Türkiye",
+      "lon": 30.72,
+      "lat": 36.94,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Argentina (city unrecorded)",
+      "country": "Argentina",
+      "lon": -63.62,
+      "lat": -38.42,
+      "kind": "unrecorded",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ashburn",
+      "country": "United States",
+      "lon": -77.49,
+      "lat": 39.04,
+      "kind": "city",
+      "views": [
         1,
         1,
         1
@@ -1058,6 +1699,18 @@
       "country": "Azerbaijan",
       "lon": 49.87,
       "lat": 40.41,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Barquisimeto",
+      "country": "Venezuela",
+      "lon": -69.36,
+      "lat": 10.07,
       "kind": "city",
       "views": [
         1,
@@ -1072,17 +1725,17 @@
       "lat": 10.96,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
     },
     {
-      "name": "Beijing",
-      "country": "China Mainland",
-      "lon": 116.41,
-      "lat": 39.9,
-      "kind": "city",
+      "name": "Bhutan (city unrecorded)",
+      "country": "Bhutan",
+      "lon": 90.43,
+      "lat": 27.51,
+      "kind": "unrecorded",
       "views": [
         1,
         1,
@@ -1090,10 +1743,10 @@
       ]
     },
     {
-      "name": "Caracas",
-      "country": "Venezuela",
-      "lon": -66.9,
-      "lat": 10.48,
+      "name": "Brasília",
+      "country": "Brazil",
+      "lon": -47.93,
+      "lat": -15.78,
       "kind": "city",
       "views": [
         1,
@@ -1108,6 +1761,18 @@
       "lat": 37.5,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ciudad Madero",
+      "country": "Argentina",
+      "lon": -58.49,
+      "lat": -34.68,
+      "kind": "city",
+      "views": [
         1,
         1,
         1
@@ -1120,6 +1785,18 @@
       "lat": 10.2,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Colombia (city unrecorded)",
+      "country": "Colombia",
+      "lon": -74.3,
+      "lat": 4.57,
+      "kind": "unrecorded",
+      "views": [
         1,
         1,
         1
@@ -1130,6 +1807,66 @@
       "country": "Mexico",
       "lon": -93.22,
       "lat": 18.26,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Concórdia",
+      "country": "Brazil",
+      "lon": -52.0,
+      "lat": -27.23,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Dhaka",
+      "country": "Bangladesh",
+      "lon": 90.41,
+      "lat": 23.73,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Düsseldorf",
+      "country": "Germany",
+      "lon": 6.89,
+      "lat": 51.26,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Eatonville",
+      "country": "United States",
+      "lon": -122.27,
+      "lat": 46.87,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Frankfurt am Main",
+      "country": "Germany",
+      "lon": 8.68,
+      "lat": 50.12,
       "kind": "city",
       "views": [
         1,
@@ -1144,7 +1881,7 @@
       "lat": -2.63,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1156,7 +1893,7 @@
       "lat": -29.38,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1168,7 +1905,7 @@
       "lat": 23.13,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1178,6 +1915,18 @@
       "country": "Argentina",
       "lon": -58.64,
       "lat": -34.59,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Ibarra",
+      "country": "Ecuador",
+      "lon": -78.12,
+      "lat": 0.35,
       "kind": "city",
       "views": [
         1,
@@ -1192,7 +1941,7 @@
       "lat": 3.26,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1204,7 +1953,7 @@
       "lat": 36.2,
       "kind": "unrecorded",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1216,7 +1965,7 @@
       "lat": 21.49,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1226,6 +1975,30 @@
       "country": "Taiwan",
       "lon": 120.3,
       "lat": 22.63,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Kota Banjarmasin",
+      "country": "Indonesia",
+      "lon": 114.59,
+      "lat": -3.32,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "La Guaira",
+      "country": "Venezuela",
+      "lon": -66.94,
+      "lat": 10.6,
       "kind": "city",
       "views": [
         1,
@@ -1240,16 +2013,16 @@
       "lat": -29.41,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
     },
     {
-      "name": "Lima",
-      "country": "Peru",
-      "lon": -77.04,
-      "lat": -12.05,
+      "name": "Limeira",
+      "country": "Brazil",
+      "lon": -47.4,
+      "lat": -22.57,
       "kind": "city",
       "views": [
         1,
@@ -1264,16 +2037,28 @@
       "lat": 38.75,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Maracaibo",
+      "country": "Venezuela",
+      "lon": -71.61,
+      "lat": 10.64,
+      "kind": "city",
+      "views": [
         1,
         1,
         1
       ]
     },
     {
-      "name": "Mexico City",
-      "country": "Mexico",
-      "lon": -99.13,
-      "lat": 19.43,
+      "name": "Nova Hartz",
+      "country": "Brazil",
+      "lon": -50.91,
+      "lat": -29.6,
       "kind": "city",
       "views": [
         1,
@@ -1288,7 +2073,7 @@
       "lat": 37.8,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1300,16 +2085,16 @@
       "lat": -2.98,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
     },
     {
-      "name": "Quito",
-      "country": "Ecuador",
-      "lon": -78.47,
-      "lat": -0.18,
+      "name": "Quilmes",
+      "country": "Argentina",
+      "lon": -58.26,
+      "lat": -34.72,
       "kind": "city",
       "views": [
         1,
@@ -1324,6 +2109,90 @@
       "lat": 9.93,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Rawson",
+      "country": "Argentina",
+      "lon": -68.54,
+      "lat": -31.58,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Richmond",
+      "country": "United States",
+      "lon": -77.39,
+      "lat": 37.55,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Rivadavia",
+      "country": "Argentina",
+      "lon": -68.47,
+      "lat": -33.18,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Roda de Berà",
+      "country": "Spain",
+      "lon": 1.46,
+      "lat": 41.18,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "San Juan",
+      "country": "Argentina",
+      "lon": -68.53,
+      "lat": -31.54,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Santa Clara",
+      "country": "United States",
+      "lon": -121.96,
+      "lat": 37.35,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Santa Cruz do Sul",
+      "country": "Brazil",
+      "lon": -52.41,
+      "lat": -29.62,
+      "kind": "city",
+      "views": [
         1,
         1,
         1
@@ -1336,7 +2205,7 @@
       "lat": 18.49,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -1346,6 +2215,18 @@
       "country": "South Korea",
       "lon": 126.98,
       "lat": 37.57,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Silver Spring",
+      "country": "United States",
+      "lon": -77.06,
+      "lat": 39.09,
       "kind": "city",
       "views": [
         1,
@@ -1360,6 +2241,30 @@
       "lat": 31.3,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "São Paulo",
+      "country": "Brazil",
+      "lon": -46.63,
+      "lat": -23.55,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Taiwan (city unrecorded)",
+      "country": "Taiwan",
+      "lon": 121.0,
+      "lat": 23.7,
+      "kind": "unrecorded",
+      "views": [
         1,
         1,
         1
@@ -1372,6 +2277,18 @@
       "lat": 16.75,
       "kind": "city",
       "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Vigia",
+      "country": "Brazil",
+      "lon": -48.15,
+      "lat": -0.89,
+      "kind": "city",
+      "views": [
         1,
         1,
         1
@@ -1382,6 +2299,42 @@
       "country": "United States",
       "lon": -80.24,
       "lat": 36.1,
+      "kind": "city",
+      "views": [
+        0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Wuhan",
+      "country": "China Mainland",
+      "lon": 114.31,
+      "lat": 30.59,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Yambol",
+      "country": "Bulgaria",
+      "lon": 26.5,
+      "lat": 42.48,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Yevlakh",
+      "country": "Azerbaijan",
+      "lon": 47.15,
+      "lat": 40.61,
       "kind": "city",
       "views": [
         1,

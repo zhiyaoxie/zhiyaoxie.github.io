@@ -319,6 +319,8 @@ def query_posthog(host, project, key, days):
 SELECT properties.$geoip_country_name AS country,
        properties.$geoip_subdivision_1_name AS region_name,
        properties.$geoip_city_name AS city,
+       avg(toFloat(properties.$geoip_longitude)) AS lon,
+       avg(toFloat(properties.$geoip_latitude)) AS lat,
        count() AS pageviews
 FROM events
 WHERE event = '$pageview' AND timestamp >= toDateTime({int(start.timestamp())})
@@ -345,6 +347,10 @@ def normalize_country(raw_country):
     return "China Mainland" if raw_country == "China" else raw_country
 
 
+def valid_coords(lon, lat):
+    return isinstance(lon, (int, float)) and isinstance(lat, (int, float)) and -180 <= lon <= 180 and -90 <= lat <= 90
+
+
 def aggregate(rows):
     regions = {}
     for row in rows:
@@ -352,8 +358,11 @@ def aggregate(rows):
         if not c:
             continue
         pv = int(row["pageviews"])
-        reg = regions.setdefault(c, {"pv": 0, "unknown_pv": 0, "cities": {}})
+        lon, lat = row.get("lon"), row.get("lat")
+        reg = regions.setdefault(c, {"pv": 0, "unknown_pv": 0, "cities": {}, "coords": None, "city_coords": {}})
         reg["pv"] += pv
+        if reg["coords"] is None and valid_coords(lon, lat):
+            reg["coords"] = (round(lon, 2), round(lat, 2))
         if c in CITY_STATES:
             if row["city"] is None:
                 reg["unknown_pv"] += pv
@@ -366,8 +375,12 @@ def aggregate(rows):
                 city = "Taipei"
             elif row["region_name"] == "Santo Domingo Province":
                 city = "Santo Domingo Province"
-        if city and (c, city) in CITY_COORDS:
+        coords = CITY_COORDS.get((c, city)) if city else None
+        if coords is None and city and valid_coords(lon, lat):
+            coords = (round(lon, 2), round(lat, 2))
+        if city and coords is not None:
             reg["cities"][city] = reg["cities"].get(city, 0) + pv
+            reg["city_coords"].setdefault(city, coords)
         else:
             reg["unknown_pv"] += pv
     return regions
@@ -380,9 +393,10 @@ def build_payload(rows_3, rows_7, rows_all):
     regions_out = []
     places_out = []
     for c in countries:
-        if c not in COUNTRY_COORDS:
+        coords_c = COUNTRY_COORDS.get(c) or mall[c]["coords"]
+        if coords_c is None:
             continue
-        lon_c, lat_c = COUNTRY_COORDS[c]
+        lon_c, lat_c = coords_c
         city_names = sorted(mall[c]["cities"].keys(), key=lambda cn: (-mall[c]["cities"][cn], cn))
         city_summary = [
             {
@@ -417,7 +431,7 @@ def build_payload(rows_3, rows_7, rows_all):
             })
         else:
             for cn in city_names:
-                lon, lat = CITY_COORDS[(c, cn)]
+                lon, lat = mall[c]["city_coords"][cn]
                 places_out.append({
                     "name": cn,
                     "country": c,

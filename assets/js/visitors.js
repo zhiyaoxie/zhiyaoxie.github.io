@@ -43,7 +43,9 @@
 
   function activeItems() {
     const list = mode === 'places' ? places : regions;
-    return list.filter(item => (item.views?.[period] || 0) > 0);
+    return list
+      .filter(item => (item.views?.[period] || 0) > 0)
+      .sort((a, b) => (b.views[period] || 0) - (a.views[period] || 0) || a.name.localeCompare(b.name));
   }
 
   function formatCountryDetail(item) {
