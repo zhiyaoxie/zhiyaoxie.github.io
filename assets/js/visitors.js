@@ -162,8 +162,12 @@
   map.addEventListener('pointerleave', () => tip.hidden = true);
 
   const details = root.querySelector('details');
+  let userToggle = false;
+  details.querySelector('summary')?.addEventListener('pointerdown', () => { userToggle = true; });
+  details.querySelector('summary')?.addEventListener('keydown', () => { userToggle = true; });
   details.addEventListener('toggle', () => {
-    if (details.open) root.scrollIntoView({block: 'nearest'});
+    if (userToggle && details.open) root.scrollIntoView({block: 'nearest'});
+    userToggle = false;
   });
   root.hidden = false;
   render();
