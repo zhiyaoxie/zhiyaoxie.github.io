@@ -34,7 +34,7 @@
   const format = n => n.toLocaleString('en-US');
 
   let mode = stats.places?.length ? 'places' : 'countries';
-  let period = 0;
+  let period = 1;
   let selected = mode === 'places' ? 'Los Angeles' : 'United States';
 
   function regionByName(name) {
