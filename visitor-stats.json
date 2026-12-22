@@ -1,8 +1,8 @@
 {
   "views": [
-    247,
-    643,
-    643
+    279,
+    675,
+    675
   ],
   "regions": [
     {
@@ -10,9 +10,9 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        71,
-        230,
-        230
+        72,
+        231,
+        231
       ],
       "unknown_views": [
         46,
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        30,
-        118,
-        118
+        44,
+        132,
+        132
       ],
       "unknown_views": [
         5,
@@ -41,9 +41,9 @@
         {
           "name": "Los Angeles",
           "views": [
-            7,
-            24,
-            24
+            10,
+            27,
+            27
           ]
         },
         {
@@ -58,6 +58,14 @@
           "name": "New York",
           "views": [
             0,
+            11,
+            11
+          ]
+        },
+        {
+          "name": "Santa Clara",
+          "views": [
+            11,
             11,
             11
           ]
@@ -81,9 +89,9 @@
         {
           "name": "The Dalles",
           "views": [
-            1,
-            5,
-            5
+            2,
+            6,
+            6
           ]
         },
         {
@@ -191,14 +199,6 @@
           ]
         },
         {
-          "name": "Santa Clara",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
           "name": "Silver Spring",
           "views": [
             1,
@@ -221,14 +221,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        33,
-        97,
-        97
+        37,
+        101,
+        101
       ],
       "unknown_views": [
-        8,
-        18,
-        18
+        12,
+        22,
+        22
       ],
       "city_state": true,
       "cities": []
@@ -238,14 +238,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        34,
-        62,
-        62
+        45,
+        73,
+        73
       ],
       "unknown_views": [
-        23,
-        41,
-        41
+        34,
+        52,
+        52
       ],
       "city_state": false,
       "cities": [
@@ -376,6 +376,104 @@
       ]
     },
     {
+      "name": "Brazil",
+      "lon": -51.93,
+      "lat": -14.24,
+      "views": [
+        7,
+        10,
+        10
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Belém",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Brasília",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Concórdia",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Curitiba",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Gramado",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Limeira",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Nova Hartz",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Santa Cruz do Sul",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "São Paulo",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Vigia",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Taiwan",
       "lon": 121.0,
       "lat": 23.7,
@@ -491,96 +589,6 @@
         },
         {
           "name": "San Juan",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Brazil",
-      "lon": -51.93,
-      "lat": -14.24,
-      "views": [
-        6,
-        9,
-        9
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Brasília",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Concórdia",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Curitiba",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Gramado",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Limeira",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Nova Hartz",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Santa Cruz do Sul",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "São Paulo",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Vigia",
           "views": [
             1,
             1,
@@ -750,6 +758,56 @@
       ]
     },
     {
+      "name": "Ecuador",
+      "lon": -78.18,
+      "lat": -1.83,
+      "views": [
+        3,
+        5,
+        5
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Quito",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "General Villamil",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Guayaquil",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Ibarra",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "South Korea",
       "lon": 127.77,
       "lat": 35.91,
@@ -809,48 +867,6 @@
         },
         {
           "name": "Roda de Berà",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Ecuador",
-      "lon": -78.18,
-      "lat": -1.83,
-      "views": [
-        2,
-        4,
-        4
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Quito",
-          "views": [
-            1,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "General Villamil",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Ibarra",
           "views": [
             1,
             1,
@@ -1297,9 +1313,9 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        71,
-        230,
-        230
+        72,
+        231,
+        231
       ],
       "unknown_views": [
         46,
@@ -1314,14 +1330,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        33,
-        97,
-        97
+        37,
+        101,
+        101
       ],
       "unknown_views": [
-        8,
-        18,
-        18
+        12,
+        22,
+        22
       ]
     },
     {
@@ -1331,9 +1347,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        23,
-        41,
-        41
+        34,
+        52,
+        52
       ]
     },
     {
@@ -1343,9 +1359,9 @@
       "lat": 34.05,
       "kind": "city",
       "views": [
-        7,
-        24,
-        24
+        10,
+        27,
+        27
       ]
     },
     {
@@ -1404,6 +1420,18 @@
       "kind": "city",
       "views": [
         0,
+        11,
+        11
+      ]
+    },
+    {
+      "name": "Santa Clara",
+      "country": "United States",
+      "lon": -121.96,
+      "lat": 37.35,
+      "kind": "city",
+      "views": [
+        11,
         11,
         11
       ]
@@ -1475,9 +1503,9 @@
       "lat": 45.59,
       "kind": "city",
       "views": [
-        1,
-        5,
-        5
+        2,
+        6,
+        6
       ]
     },
     {
@@ -1877,6 +1905,18 @@
       ]
     },
     {
+      "name": "Belém",
+      "country": "Brazil",
+      "lon": -48.51,
+      "lat": -1.45,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Bhutan (city unrecorded)",
       "country": "Bhutan",
       "lon": 90.43,
@@ -2052,6 +2092,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Guayaquil",
+      "country": "Ecuador",
+      "lon": -79.88,
+      "lat": -2.2,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
@@ -2337,18 +2389,6 @@
       "country": "Argentina",
       "lon": -68.53,
       "lat": -31.54,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Santa Clara",
-      "country": "United States",
-      "lon": -121.96,
-      "lat": 37.35,
       "kind": "city",
       "views": [
         1,
