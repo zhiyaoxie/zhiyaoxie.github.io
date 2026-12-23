@@ -127,7 +127,7 @@
     }
 
     const peak = Math.max(...active.map(item => item.views[period]));
-    const peakLog = Math.log1p(peak) || 1;
+    const peakLog = Math.log(peak);
     for (const item of active) {
       const pv = item.views[period];
       const label = item.country && item.country !== item.name && item.kind !== 'unrecorded'
@@ -142,7 +142,8 @@
       dot.setAttribute('aria-label', `${item.name}, ${format(pv)} page views`);
       dot.style.left = (item.lon + 180) / 360 * 100 + '%';
       dot.style.top = (86 - item.lat) / 146 * 100 + '%';
-      dot.style.setProperty('--size', (4.5 + 6.5 * (Math.log1p(pv) / peakLog)).toFixed(2) + 'px');
+      const ratio = peakLog > 0 ? Math.log(pv) / peakLog : 0;
+      dot.style.setProperty('--size', (2.5 + 8.5 * Math.pow(ratio, 1.25)).toFixed(2) + 'px');
       dot.addEventListener('pointerenter', () => choose(item.name, true));
       dot.addEventListener('focus', () => choose(item.name, true));
       dot.addEventListener('click', () => choose(item.name, true));

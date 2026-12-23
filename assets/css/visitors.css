@@ -13,13 +13,12 @@
 .visit-layout{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);gap:22px;align-items:start;padding:0 0 12px}
 .visit-map{position:relative;width:100%;aspect-ratio:720/292;isolation:isolate}
 .visit-map::before{content:"";position:absolute;inset:0;background:url(../images/visitor-land.svg) center/contain no-repeat;opacity:.56}
-.visit-map button{position:absolute;transform:translate(-50%,-50%);padding:0;background:transparent;border:0;width:14px;height:14px;display:grid;place-items:center;border-radius:50%;cursor:pointer}
-.visit-map button::before,.visit-map button::after{content:"";grid-area:1/1;width:var(--size);height:var(--size);border-radius:50%;background:#cfbaff;box-shadow:0 0 10px #ad8afd}
-.visit-map button.is-unrecorded{z-index:1}
-.visit-map button.is-unrecorded::before{background:rgba(255,212,128,.16);border:1.5px dashed #ffd480;box-shadow:0 0 8px rgba(255,212,128,.45)}
+.visit-map button{position:absolute;transform:translate(-50%,-50%);padding:0;background:transparent;border:0;width:clamp(4px,calc(var(--size)*1.5 - 1px),16px);height:clamp(4px,calc(var(--size)*1.5 - 1px),16px);display:grid;place-items:center;border-radius:50%;cursor:pointer}
+.visit-map button::before,.visit-map button::after{content:"";grid-area:1/1;width:var(--size);height:var(--size);border-radius:50%;background:#cfbaff;box-shadow:0 0 calc(var(--size)*.75) #ad8afd}
+.visit-map button.is-unrecorded::before{width:calc(var(--size)*.88);height:calc(var(--size)*.88);background:rgba(255,212,128,.16);border:1px dashed #ffd480;box-shadow:0 0 calc(var(--size)*.45) rgba(255,212,128,.35)}
 .visit-map button[aria-pressed=true]{z-index:2}
-.visit-map button[aria-pressed=true]::before{background:#86f2da;box-shadow:0 0 15px #51ebce}
-.visit-map button.is-unrecorded[aria-pressed=true]::before{background:rgba(134,242,218,.2);border:1.5px dashed #86f2da;box-shadow:0 0 14px #51ebce}
+.visit-map button[aria-pressed=true]::before{background:#86f2da;box-shadow:0 0 calc(var(--size)*1.2 + 3px) #51ebce}
+.visit-map button.is-unrecorded[aria-pressed=true]::before{background:rgba(134,242,218,.2);border:1px dashed #86f2da;box-shadow:0 0 calc(var(--size)*1.1 + 3px) #51ebce}
 .visit-map button::after{display:none}
 .visit-map button[aria-pressed=true]::after{display:block;background:none;border:1px solid #86f2da;box-shadow:none;transform:scale(1.6)}
 @media(prefers-reduced-motion:no-preference){
@@ -60,6 +59,7 @@
  .visit-summary{order:1;width:100%;margin:0;font-size:12.5px}
  .visitors details[open] .visit-summary{display:none}
  .visit-detail span{min-height:0}
- .visit-map button{width:12px;height:12px}
+ .visit-map button{width:clamp(6px,calc(var(--size)*1.2),14px);height:clamp(6px,calc(var(--size)*1.2),14px)}
  .visit-map button::before,.visit-map button::after{width:calc(var(--size)*.68);height:calc(var(--size)*.68)}
+ .visit-map button.is-unrecorded::before{width:calc(var(--size)*.6);height:calc(var(--size)*.6)}
 }
