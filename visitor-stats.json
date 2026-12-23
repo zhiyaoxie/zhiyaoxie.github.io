@@ -1,8 +1,8 @@
 {
   "views": [
-    293,
-    776,
-    776
+    318,
+    801,
+    801
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        69,
-        251,
-        251
+        77,
+        259,
+        259
       ],
       "unknown_views": [
-        37,
-        188,
-        188
+        38,
+        189,
+        189
       ],
       "city_state": true,
       "cities": []
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        52,
-        145,
-        145
+        55,
+        148,
+        148
       ],
       "unknown_views": [
         5,
@@ -41,9 +41,9 @@
         {
           "name": "Los Angeles",
           "views": [
-            20,
-            37,
-            37
+            23,
+            40,
+            40
           ]
         },
         {
@@ -225,35 +225,18 @@
       ]
     },
     {
-      "name": "Singapore",
-      "lon": 103.82,
-      "lat": 1.35,
-      "views": [
-        25,
-        103,
-        103
-      ],
-      "unknown_views": [
-        10,
-        22,
-        22
-      ],
-      "city_state": true,
-      "cities": []
-    },
-    {
       "name": "China Mainland",
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        54,
-        97,
-        97
+        62,
+        105,
+        105
       ],
       "unknown_views": [
-        38,
-        66,
-        66
+        46,
+        74,
+        74
       ],
       "city_state": false,
       "cities": [
@@ -324,6 +307,23 @@
       ]
     },
     {
+      "name": "Singapore",
+      "lon": 103.82,
+      "lat": 1.35,
+      "views": [
+        26,
+        104,
+        104
+      ],
+      "unknown_views": [
+        11,
+        23,
+        23
+      ],
+      "city_state": true,
+      "cities": []
+    },
+    {
       "name": "Japan",
       "lon": 138.25,
       "lat": 36.2,
@@ -384,6 +384,48 @@
       ]
     },
     {
+      "name": "Taiwan",
+      "lon": 121.0,
+      "lat": 23.7,
+      "views": [
+        7,
+        16,
+        16
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "New Taipei City",
+          "views": [
+            4,
+            7,
+            7
+          ]
+        },
+        {
+          "name": "Taipei",
+          "views": [
+            3,
+            7,
+            7
+          ]
+        },
+        {
+          "name": "Kaohsiung",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Germany",
       "lon": 10.45,
       "lat": 51.17,
@@ -430,9 +472,9 @@
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        8,
-        13,
-        13
+        9,
+        14,
+        14
       ],
       "unknown_views": [
         0,
@@ -544,45 +586,11 @@
             1,
             1
           ]
-        }
-      ]
-    },
-    {
-      "name": "Taiwan",
-      "lon": 121.0,
-      "lat": 23.7,
-      "views": [
-        4,
-        13,
-        13
-      ],
-      "unknown_views": [
-        0,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "New Taipei City",
-          "views": [
-            4,
-            7,
-            7
-          ]
         },
         {
-          "name": "Taipei",
+          "name": "Viçosa",
           "views": [
-            0,
-            4,
-            4
-          ]
-        },
-        {
-          "name": "Kaohsiung",
-          "views": [
-            0,
+            1,
             1,
             1
           ]
@@ -756,6 +764,56 @@
       ]
     },
     {
+      "name": "Colombia",
+      "lon": -74.3,
+      "lat": 4.57,
+      "views": [
+        4,
+        7,
+        7
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Barranquilla",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Bogotá",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Chía",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Jamundí",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Poland",
       "lon": 19.15,
       "lat": 51.92,
@@ -839,56 +897,6 @@
         },
         {
           "name": "Quíbor",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Colombia",
-      "lon": -74.3,
-      "lat": 4.57,
-      "views": [
-        3,
-        6,
-        6
-      ],
-      "unknown_views": [
-        1,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Bogotá",
-          "views": [
-            1,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "Barranquilla",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Chía",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Jamundí",
           "views": [
             0,
             1,
@@ -1419,14 +1427,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        69,
-        251,
-        251
+        77,
+        259,
+        259
       ],
       "unknown_views": [
-        37,
-        188,
-        188
+        38,
+        189,
+        189
       ]
     },
     {
@@ -1436,14 +1444,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        25,
-        103,
-        103
+        26,
+        104,
+        104
       ],
       "unknown_views": [
-        10,
-        22,
-        22
+        11,
+        23,
+        23
       ]
     },
     {
@@ -1453,9 +1461,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        38,
-        66,
-        66
+        46,
+        74,
+        74
       ]
     },
     {
@@ -1465,9 +1473,9 @@
       "lat": 34.05,
       "kind": "city",
       "views": [
-        20,
-        37,
-        37
+        23,
+        40,
+        40
       ]
     },
     {
@@ -1639,6 +1647,18 @@
       ]
     },
     {
+      "name": "Taipei",
+      "country": "Taiwan",
+      "lon": 121.56,
+      "lat": 25.03,
+      "kind": "city",
+      "views": [
+        3,
+        7,
+        7
+      ]
+    },
+    {
       "name": "Warsaw",
       "country": "Poland",
       "lon": 21.01,
@@ -1718,18 +1738,6 @@
       "kind": "city",
       "views": [
         4,
-        4,
-        4
-      ]
-    },
-    {
-      "name": "Taipei",
-      "country": "Taiwan",
-      "lon": 121.56,
-      "lat": 25.03,
-      "kind": "city",
-      "views": [
-        0,
         4,
         4
       ]
@@ -1850,6 +1858,18 @@
       "kind": "unrecorded",
       "views": [
         2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Barranquilla",
+      "country": "Colombia",
+      "lon": -74.8,
+      "lat": 10.96,
+      "kind": "city",
+      "views": [
+        1,
         2,
         2
       ]
@@ -2039,18 +2059,6 @@
       "country": "Venezuela",
       "lon": -69.36,
       "lat": 10.07,
-      "kind": "city",
-      "views": [
-        0,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Barranquilla",
-      "country": "Colombia",
-      "lon": -74.8,
-      "lat": 10.96,
       "kind": "city",
       "views": [
         0,
@@ -2735,6 +2743,18 @@
       "country": "Brazil",
       "lon": -48.15,
       "lat": -0.89,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Viçosa",
+      "country": "Brazil",
+      "lon": -42.89,
+      "lat": -20.73,
       "kind": "city",
       "views": [
         1,
