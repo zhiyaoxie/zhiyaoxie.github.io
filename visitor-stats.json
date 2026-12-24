@@ -1,8 +1,8 @@
 {
   "views": [
-    289,
-    830,
-    907
+    339,
+    880,
+    957
   ],
   "regions": [
     {
@@ -10,14 +10,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        52,
-        261,
-        281
+        66,
+        275,
+        295
       ],
       "unknown_views": [
-        14,
-        176,
-        190
+        21,
+        183,
+        197
       ],
       "city_state": true,
       "cities": []
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        63,
-        143,
-        175
+        64,
+        144,
+        176
       ],
       "unknown_views": [
         6,
@@ -239,6 +239,14 @@
           ]
         },
         {
+          "name": "Washington",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Winston-Salem",
           "views": [
             0,
@@ -253,31 +261,31 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        69,
-        125,
-        127
+        78,
+        134,
+        136
       ],
       "unknown_views": [
-        57,
-        94,
-        94
+        63,
+        100,
+        100
       ],
       "city_state": false,
       "cities": [
         {
           "name": "Beijing",
           "views": [
-            8,
-            10,
-            10
+            9,
+            11,
+            11
           ]
         },
         {
           "name": "Shanghai",
           "views": [
-            0,
-            8,
-            8
+            2,
+            10,
+            10
           ]
         },
         {
@@ -335,14 +343,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        27,
-        115,
-        121
+        38,
+        126,
+        132
       ],
       "unknown_views": [
-        16,
-        30,
-        32
+        18,
+        32,
+        34
       ],
       "city_state": true,
       "cities": []
@@ -352,9 +360,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        7,
-        26,
-        27
+        14,
+        33,
+        34
       ],
       "unknown_views": [
         0,
@@ -366,9 +374,59 @@
         {
           "name": "Tokyo",
           "views": [
+            14,
+            32,
+            33
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Taiwan",
+      "lon": 121.0,
+      "lat": 23.7,
+      "views": [
+        11,
+        15,
+        21
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "New Taipei City",
+          "views": [
             7,
-            25,
-            26
+            8,
+            11
+          ]
+        },
+        {
+          "name": "Taipei",
+          "views": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "name": "Kaohsiung",
+          "views": [
+            0,
+            0,
+            1
+          ]
+        },
+        {
+          "name": "Taichung",
+          "views": [
+            1,
+            1,
+            1
           ]
         }
       ]
@@ -408,42 +466,42 @@
       ]
     },
     {
-      "name": "Taiwan",
-      "lon": 121.0,
-      "lat": 23.7,
+      "name": "Germany",
+      "lon": 10.45,
+      "lat": 51.17,
       "views": [
-        7,
-        11,
-        17
+        8,
+        16,
+        16
       ],
       "unknown_views": [
         0,
-        1,
-        1
+        0,
+        0
       ],
       "city_state": false,
       "cities": [
         {
-          "name": "New Taipei City",
+          "name": "Frankfurt am Main",
           "views": [
-            4,
-            5,
-            8
+            8,
+            12,
+            12
           ]
         },
         {
-          "name": "Taipei",
+          "name": "Tübingen",
           "views": [
+            0,
             3,
-            5,
-            7
+            3
           ]
         },
         {
-          "name": "Kaohsiung",
+          "name": "Düsseldorf",
           "views": [
             0,
-            0,
+            1,
             1
           ]
         }
@@ -622,55 +680,13 @@
       ]
     },
     {
-      "name": "Germany",
-      "lon": 10.45,
-      "lat": 51.17,
-      "views": [
-        7,
-        15,
-        15
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Frankfurt am Main",
-          "views": [
-            7,
-            11,
-            11
-          ]
-        },
-        {
-          "name": "Tübingen",
-          "views": [
-            0,
-            3,
-            3
-          ]
-        },
-        {
-          "name": "Düsseldorf",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Spain",
       "lon": -3.75,
       "lat": 40.46,
       "views": [
-        7,
-        12,
-        12
+        8,
+        13,
+        13
       ],
       "unknown_views": [
         0,
@@ -696,6 +712,14 @@
           ]
         },
         {
+          "name": "Murcia",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Roda de Berà",
           "views": [
             0,
@@ -710,9 +734,9 @@
       "lon": -63.62,
       "lat": -38.42,
       "views": [
-        2,
-        11,
-        11
+        3,
+        12,
+        12
       ],
       "unknown_views": [
         0,
@@ -741,6 +765,14 @@
           "name": "Hurlingham",
           "views": [
             0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "La Plata",
+          "views": [
+            1,
             1,
             1
           ]
@@ -1260,6 +1292,40 @@
       ]
     },
     {
+      "name": "Dominican Republic",
+      "lon": -70.16,
+      "lat": 18.74,
+      "views": [
+        1,
+        2,
+        2
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Santo Domingo",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Santo Domingo Province",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Indonesia",
       "lon": 113.92,
       "lat": -0.79,
@@ -1382,32 +1448,6 @@
           "name": "Ouagadougou",
           "views": [
             1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Dominican Republic",
-      "lon": -70.16,
-      "lat": 18.74,
-      "views": [
-        0,
-        1,
-        1
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Santo Domingo Province",
-          "views": [
-            0,
             1,
             1
           ]
@@ -1605,14 +1645,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        52,
-        261,
-        281
+        66,
+        275,
+        295
       ],
       "unknown_views": [
-        14,
-        176,
-        190
+        21,
+        183,
+        197
       ]
     },
     {
@@ -1622,14 +1662,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        27,
-        115,
-        121
+        38,
+        126,
+        132
       ],
       "unknown_views": [
-        16,
-        30,
-        32
+        18,
+        32,
+        34
       ]
     },
     {
@@ -1639,9 +1679,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        57,
-        94,
-        94
+        63,
+        100,
+        100
       ]
     },
     {
@@ -1663,9 +1703,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        7,
-        25,
-        26
+        14,
+        32,
+        33
       ]
     },
     {
@@ -1719,12 +1759,36 @@
     {
       "name": "Frankfurt am Main",
       "country": "Germany",
-      "lon": 8.68,
+      "lon": 8.69,
       "lat": 50.12,
       "kind": "city",
       "views": [
-        7,
+        8,
+        12,
+        12
+      ]
+    },
+    {
+      "name": "Beijing",
+      "country": "China Mainland",
+      "lon": 116.41,
+      "lat": 39.9,
+      "kind": "city",
+      "views": [
+        9,
         11,
+        11
+      ]
+    },
+    {
+      "name": "New Taipei City",
+      "country": "Taiwan",
+      "lon": 121.46,
+      "lat": 25.01,
+      "kind": "city",
+      "views": [
+        7,
+        8,
         11
       ]
     },
@@ -1753,13 +1817,13 @@
       ]
     },
     {
-      "name": "Beijing",
+      "name": "Shanghai",
       "country": "China Mainland",
-      "lon": 116.41,
-      "lat": 39.9,
+      "lon": 121.47,
+      "lat": 31.23,
       "kind": "city",
       "views": [
-        8,
+        2,
         10,
         10
       ]
@@ -1789,18 +1853,6 @@
       ]
     },
     {
-      "name": "New Taipei City",
-      "country": "Taiwan",
-      "lon": 121.46,
-      "lat": 25.01,
-      "kind": "city",
-      "views": [
-        4,
-        5,
-        8
-      ]
-    },
-    {
       "name": "Newark",
       "country": "United States",
       "lon": -74.18,
@@ -1808,18 +1860,6 @@
       "kind": "city",
       "views": [
         8,
-        8,
-        8
-      ]
-    },
-    {
-      "name": "Shanghai",
-      "country": "China Mainland",
-      "lon": 121.47,
-      "lat": 31.23,
-      "kind": "city",
-      "views": [
-        0,
         8,
         8
       ]
@@ -2713,6 +2753,18 @@
       ]
     },
     {
+      "name": "La Plata",
+      "country": "Argentina",
+      "lon": -57.94,
+      "lat": -34.93,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "La Rioja",
       "country": "Argentina",
       "lon": -66.86,
@@ -2777,6 +2829,18 @@
       "country": "Brazil",
       "lon": -43.9,
       "lat": -16.59,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Murcia",
+      "country": "Spain",
+      "lon": -1.13,
+      "lat": 37.98,
       "kind": "city",
       "views": [
         1,
@@ -2965,6 +3029,18 @@
       ]
     },
     {
+      "name": "Santo Domingo",
+      "country": "Dominican Republic",
+      "lon": -69.9,
+      "lat": 18.48,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Santo Domingo Province",
       "country": "Dominican Republic",
       "lon": -69.93,
@@ -3025,6 +3101,18 @@
       ]
     },
     {
+      "name": "Taichung",
+      "country": "Taiwan",
+      "lon": 120.67,
+      "lat": 24.15,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Taiwan (city unrecorded)",
       "country": "Taiwan",
       "lon": 121.0,
@@ -3077,6 +3165,18 @@
       "country": "Brazil",
       "lon": -42.89,
       "lat": -20.73,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Washington",
+      "country": "United States",
+      "lon": -77.04,
+      "lat": 38.91,
       "kind": "city",
       "views": [
         1,
