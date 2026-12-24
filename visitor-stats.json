@@ -1,8 +1,8 @@
 {
   "views": [
-    278,
-    819,
-    896
+    289,
+    830,
+    907
   ],
   "regions": [
     {
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        61,
-        141,
-        173
+        63,
+        143,
+        175
       ],
       "unknown_views": [
         6,
@@ -49,9 +49,9 @@
         {
           "name": "San Jose",
           "views": [
-            0,
-            4,
-            16
+            2,
+            6,
+            18
           ]
         },
         {
@@ -253,14 +253,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        68,
-        124,
-        126
+        69,
+        125,
+        127
       ],
       "unknown_views": [
-        56,
-        93,
-        93
+        57,
+        94,
+        94
       ],
       "city_state": false,
       "cities": [
@@ -335,9 +335,9 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        24,
-        112,
-        118
+        27,
+        115,
+        121
       ],
       "unknown_views": [
         16,
@@ -710,9 +710,9 @@
       "lon": -63.62,
       "lat": -38.42,
       "views": [
-        1,
-        10,
-        10
+        2,
+        11,
+        11
       ],
       "unknown_views": [
         0,
@@ -792,53 +792,11 @@
             1,
             1
           ]
-        }
-      ]
-    },
-    {
-      "name": "Colombia",
-      "lon": -74.3,
-      "lat": 4.57,
-      "views": [
-        3,
-        8,
-        8
-      ],
-      "unknown_views": [
-        0,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Bogotá",
-          "views": [
-            1,
-            3,
-            3
-          ]
         },
         {
-          "name": "Barranquilla",
+          "name": "San Miguel de Tucumán",
           "views": [
             1,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "Chía",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Jamundí",
-          "views": [
-            0,
             1,
             1
           ]
@@ -850,14 +808,14 @@
       "lon": -66.59,
       "lat": 6.42,
       "views": [
-        1,
-        6,
-        8
+        2,
+        7,
+        9
       ],
       "unknown_views": [
-        0,
-        0,
-        0
+        1,
+        1,
+        1
       ],
       "city_state": false,
       "cities": [
@@ -914,6 +872,56 @@
           "views": [
             0,
             0,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Colombia",
+      "lon": -74.3,
+      "lat": 4.57,
+      "views": [
+        3,
+        8,
+        8
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Bogotá",
+          "views": [
+            1,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Barranquilla",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Chía",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Jamundí",
+          "views": [
+            0,
+            1,
             1
           ]
         }
@@ -1286,6 +1294,32 @@
       ]
     },
     {
+      "name": "Algeria",
+      "lon": 1.66,
+      "lat": 28.03,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Constantine",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Bhutan",
       "lon": 90.43,
       "lat": 27.51,
@@ -1459,6 +1493,32 @@
       ]
     },
     {
+      "name": "The Netherlands",
+      "lon": 5.41,
+      "lat": 51.44,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Eindhoven",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "United Arab Emirates",
       "lon": 53.85,
       "lat": 23.42,
@@ -1509,6 +1569,32 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Zimbabwe",
+      "lon": 31.05,
+      "lat": -17.84,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Harare",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
     }
   ],
   "places": [
@@ -1536,9 +1622,9 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        24,
-        112,
-        118
+        27,
+        115,
+        121
       ],
       "unknown_views": [
         16,
@@ -1553,9 +1639,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        56,
-        93,
-        93
+        57,
+        94,
+        94
       ]
     },
     {
@@ -1595,6 +1681,18 @@
       ]
     },
     {
+      "name": "San Jose",
+      "country": "United States",
+      "lon": -121.89,
+      "lat": 37.34,
+      "kind": "city",
+      "views": [
+        2,
+        6,
+        18
+      ]
+    },
+    {
       "name": "Kolkata",
       "country": "India",
       "lon": 88.37,
@@ -1603,18 +1701,6 @@
       "views": [
         16,
         16,
-        16
-      ]
-    },
-    {
-      "name": "San Jose",
-      "country": "United States",
-      "lon": -121.89,
-      "lat": 37.34,
-      "kind": "city",
-      "views": [
-        0,
-        4,
         16
       ]
     },
@@ -2339,6 +2425,18 @@
       ]
     },
     {
+      "name": "Constantine",
+      "country": "Algeria",
+      "lon": 6.65,
+      "lat": 36.35,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Coronel Brandsen",
       "country": "Argentina",
       "lon": -58.23,
@@ -2435,6 +2533,18 @@
       ]
     },
     {
+      "name": "Eindhoven",
+      "country": "The Netherlands",
+      "lon": 5.41,
+      "lat": 51.44,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Eldoret",
       "country": "Kenya",
       "lon": 35.27,
@@ -2475,6 +2585,18 @@
       "country": "Ecuador",
       "lon": -79.88,
       "lat": -2.2,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Harare",
+      "country": "Zimbabwe",
+      "lon": 31.05,
+      "lat": -17.84,
       "kind": "city",
       "views": [
         1,
@@ -2819,6 +2941,18 @@
       ]
     },
     {
+      "name": "San Miguel de Tucumán",
+      "country": "Argentina",
+      "lon": -65.22,
+      "lat": -26.82,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Santa Cruz do Sul",
       "country": "Brazil",
       "lon": -52.41,
@@ -2910,6 +3044,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Venezuela (city unrecorded)",
+      "country": "Venezuela",
+      "lon": -66.59,
+      "lat": 6.42,
+      "kind": "unrecorded",
+      "views": [
+        1,
         1,
         1
       ]
