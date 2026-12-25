@@ -177,7 +177,7 @@
     fetch(root.dataset.remoteUrl, {cache: 'no-cache'})
       .then(res => (res.ok ? res.json() : null))
       .then(remote => {
-        if (!remote?.regions?.length) return;
+        if (!remote?.regions?.length || remote.periods?.[0] !== 7 || remote.periods?.[1] !== 30) return;
         stats = remote;
         ({regions, places} = parseStats(remote));
         render();

@@ -39,7 +39,7 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 ## Visitor map and automated stats
 
 - `_includes/visitors.html`, `assets/css/visitors.css`, and `assets/js/visitors.js` render the homepage `Global visitors` map when `show_visitor_stats: true` in `_config.yml` (or during `localhost` / `127.0.0.1` preview). `_layouts/violet.html` appends `?v={{ site.time | date: '%s' }}` to CSS/JS assets so rebuilds bust browser caches.
-- `_data/visitor_stats.json` acts as the inline baseline and fallback; production fetches live `3 days` / `7 days` / `All time` page-view aggregates from the orphan `visitor-data` branch (`visitor-stats.json`), refreshed every 6 hours by `.github/workflows/update-visitor-stats.yml` and `_tools/export-visitor-stats.py` using the `POSTHOG_PERSONAL_API_KEY` GitHub Secret without modifying `master`.
+- `_data/visitor_stats.json` acts as the inline baseline and fallback; production fetches live `7 days` / `30 days` / `All time` page-view aggregates from the orphan `visitor-data` branch (`visitor-stats.json`), refreshed every 6 hours by `.github/workflows/update-visitor-stats.yml` and `_tools/export-visitor-stats.py` using the `POSTHOG_PERSONAL_API_KEY` GitHub Secret without modifying `master`.
 - Preserve `China Mainland` naming, `Hong Kong` / `Singapore` city-region merging, `(city unrecorded)` aggregate markers, and lossless country/city totals in `_tools/export-visitor-stats.py` and `visitors.js`. Pushing changes under `.github/workflows/` requires a GitHub token with `workflow` scope.
 
 ## Homepage photos

@@ -108,7 +108,7 @@ bash visitor-stats.sh --json      # 输出汇总 JSON，不写入网站
 
 ### 首页访客地图与自动更新
 
-首页底部 `Global visitors` 面板（`_includes/visitors.html`、`assets/css/visitors.css`、`assets/js/visitors.js`）通过 `_config.yml` 中的 `show_visitor_stats` 控制开关，展示 `Cities + regions` 与 `Countries` 两种视图以及 `3 days` / `7 days` / `All time` 的 Page views 统计（含 `China Mainland` 与多城市国家 `city unrecorded` 聚合）。
+首页底部 `Global visitors` 面板（`_includes/visitors.html`、`assets/css/visitors.css`、`assets/js/visitors.js`）通过 `_config.yml` 中的 `show_visitor_stats` 控制开关，展示 `Cities + regions` 与 `Countries` 两种视图以及 `7 days` / `30 days` / `All time` 的 Page views 统计（含 `China Mainland` 与多城市国家 `city unrecorded` 聚合）。
 
 - **每 6 小时自动更新**：[`.github/workflows/update-visitor-stats.yml`](.github/workflows/update-visitor-stats.yml) 通过 GitHub Actions Secret `POSTHOG_PERSONAL_API_KEY` 运行 `_tools/export-visitor-stats.py`，仅将最新汇总写入独立分支 `visitor-data` 的 `visitor-stats.json`，不改动 `master`。线上页面内嵌 `_data/visitor_stats.json` 作为首屏兜底，并在后台拉取 `visitor-data` 分支的最新数据。
 - **手动刷新本地基准数据**：可在项目根目录运行 `python3 _tools/export-visitor-stats.py`（读取环境变量 `POSTHOG_PERSONAL_API_KEY` 或 Mac 钥匙串）更新 `_data/visitor_stats.json`。

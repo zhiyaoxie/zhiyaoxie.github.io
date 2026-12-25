@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export PostHog 3d / 7d / All-time visitor aggregates for the homepage map."""
+"""Export PostHog 7d / 30d / All-time visitor aggregates for the homepage map."""
 import argparse
 from datetime import datetime, timedelta, timezone
 import json
@@ -386,8 +386,8 @@ def aggregate(rows):
     return regions
 
 
-def build_payload(rows_3, rows_7, rows_all):
-    m3, m7, mall = aggregate(rows_3), aggregate(rows_7), aggregate(rows_all)
+def build_payload(rows_7, rows_30, rows_all):
+    m7, m30, mall = aggregate(rows_7), aggregate(rows_30), aggregate(rows_all)
     countries = sorted(mall.keys(), key=lambda c: (-mall[c]["pv"], c))
 
     regions_out = []
@@ -402,8 +402,8 @@ def build_payload(rows_3, rows_7, rows_all):
             {
                 "name": cn,
                 "views": [
-                    m3.get(c, {}).get("cities", {}).get(cn, 0),
                     m7.get(c, {}).get("cities", {}).get(cn, 0),
+                    m30.get(c, {}).get("cities", {}).get(cn, 0),
                     mall[c]["cities"][cn],
                 ],
             }
@@ -413,8 +413,8 @@ def build_payload(rows_3, rows_7, rows_all):
             "name": c,
             "lon": lon_c,
             "lat": lat_c,
-            "views": [m3.get(c, {}).get("pv", 0), m7.get(c, {}).get("pv", 0), mall[c]["pv"]],
-            "unknown_views": [m3.get(c, {}).get("unknown_pv", 0), m7.get(c, {}).get("unknown_pv", 0), mall[c]["unknown_pv"]],
+            "views": [m7.get(c, {}).get("pv", 0), m30.get(c, {}).get("pv", 0), mall[c]["pv"]],
+            "unknown_views": [m7.get(c, {}).get("unknown_pv", 0), m30.get(c, {}).get("unknown_pv", 0), mall[c]["unknown_pv"]],
             "city_state": c in CITY_STATES,
             "cities": city_summary,
         })
@@ -426,8 +426,8 @@ def build_payload(rows_3, rows_7, rows_all):
                 "lon": lon_c,
                 "lat": lat_c,
                 "kind": "city",
-                "views": [m3.get(c, {}).get("pv", 0), m7.get(c, {}).get("pv", 0), mall[c]["pv"]],
-                "unknown_views": [m3.get(c, {}).get("unknown_pv", 0), m7.get(c, {}).get("unknown_pv", 0), mall[c]["unknown_pv"]],
+                "views": [m7.get(c, {}).get("pv", 0), m30.get(c, {}).get("pv", 0), mall[c]["pv"]],
+                "unknown_views": [m7.get(c, {}).get("unknown_pv", 0), m30.get(c, {}).get("unknown_pv", 0), mall[c]["unknown_pv"]],
             })
         else:
             for cn in city_names:
@@ -439,8 +439,8 @@ def build_payload(rows_3, rows_7, rows_all):
                     "lat": lat,
                     "kind": "city",
                     "views": [
-                        m3.get(c, {}).get("cities", {}).get(cn, 0),
                         m7.get(c, {}).get("cities", {}).get(cn, 0),
+                        m30.get(c, {}).get("cities", {}).get(cn, 0),
                         mall[c]["cities"][cn],
                     ],
                 })
@@ -452,17 +452,18 @@ def build_payload(rows_3, rows_7, rows_all):
                     "lat": lat_c,
                     "kind": "unrecorded",
                     "views": [
-                        m3.get(c, {}).get("unknown_pv", 0),
                         m7.get(c, {}).get("unknown_pv", 0),
+                        m30.get(c, {}).get("unknown_pv", 0),
                         mall[c]["unknown_pv"],
                     ],
                 })
 
     places_out.sort(key=lambda x: (-x["views"][2], x["name"]))
     return {
+        "periods": [7, 30, 365],
         "views": [
-            sum(r["pageviews"] for r in rows_3),
             sum(r["pageviews"] for r in rows_7),
+            sum(r["pageviews"] for r in rows_30),
             sum(r["pageviews"] for r in rows_all),
         ],
         "regions": regions_out,
@@ -484,10 +485,10 @@ def main():
     if not key or key.startswith("phc_"):
         sys.exit("POSTHOG_PERSONAL_API_KEY (or macOS Keychain entry) is required.")
 
-    rows_3 = query_posthog(host, args.project, key, 3)
     rows_7 = query_posthog(host, args.project, key, 7)
+    rows_30 = query_posthog(host, args.project, key, 30)
     rows_all = query_posthog(host, args.project, key, 365)
-    payload = build_payload(rows_3, rows_7, rows_all)
+    payload = build_payload(rows_7, rows_30, rows_all)
     args.out.parent.mkdir(parents=True, exist_ok=True)
     args.out.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
     print(f"Wrote {args.out}: views={payload['views']}, regions={len(payload['regions'])}, places={len(payload['places'])}")
