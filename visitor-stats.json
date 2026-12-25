@@ -1,8 +1,8 @@
 {
   "views": [
-    210,
-    692,
-    972
+    219,
+    701,
+    981
   ],
   "regions": [
     {
@@ -27,9 +27,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        37,
-        109,
-        181
+        38,
+        110,
+        182
       ],
       "unknown_views": [
         1,
@@ -231,6 +231,14 @@
           ]
         },
         {
+          "name": "North Charleston",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Oakland",
           "views": [
             0,
@@ -279,6 +287,23 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Singapore",
+      "lon": 103.82,
+      "lat": 1.35,
+      "views": [
+        40,
+        93,
+        143
+      ],
+      "unknown_views": [
+        16,
+        28,
+        38
+      ],
+      "city_state": true,
+      "cities": []
     },
     {
       "name": "China Mainland",
@@ -361,23 +386,6 @@
           ]
         }
       ]
-    },
-    {
-      "name": "Singapore",
-      "lon": 103.82,
-      "lat": 1.35,
-      "views": [
-        32,
-        85,
-        135
-      ],
-      "unknown_views": [
-        14,
-        26,
-        36
-      ],
-      "city_state": true,
-      "cities": []
     },
     {
       "name": "Japan",
@@ -1728,14 +1736,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        32,
-        85,
-        135
+        40,
+        93,
+        143
       ],
       "unknown_views": [
-        14,
-        26,
-        36
+        16,
+        28,
+        38
       ]
     },
     {
@@ -2979,6 +2987,18 @@
       "country": "Spain",
       "lon": -1.13,
       "lat": 37.98,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "North Charleston",
+      "country": "United States",
+      "lon": -79.97,
+      "lat": 32.86,
       "kind": "city",
       "views": [
         1,
