@@ -25,7 +25,7 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 - Research selections and descriptions are in `_data/research_directions.json`, rendered by shared `_includes/research-*.html` templates. When changing the first line of a selected publication, update its JSON `match` and run the reference validator. Removing a paper from a research selection must not remove its full publication record.
 - The six research directions organize homepage/Research showcases, not the full publication database. Preserve the full page's keyword, year, and venue filters and its peer-reviewed-only count.
 - `_includes/home-statistics.html` holds homepage statistics. EDA venue subtotals derive from peer-reviewed publication records; other headline figures require intentional updates.
-- Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news.
+- Media coverage belongs at the end of News via `_includes/media-coverage.md`. Homepage news summaries and the full News page are maintained separately; consider both when updating news. On `/news/`, separate calendar years with `----`; in homepage `Latest News`, keep the trailing 12-month window from the newest item (`YYYY/MM` through `(YYYY-1)/MM`).
 - Prefer existing shared sources over duplicate content. Check the actual files for current names, order, counts, and implementation details rather than keeping snapshots of those values here.
 
 ## Funding acknowledgement index

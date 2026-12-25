@@ -7,13 +7,18 @@ permalink: /news/
 
 <div class="news-items" markdown="1">
 
+* <span style="color:DimGray; font-size:85%">[2027/01]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ASP-DAC'27 Best Paper Award in Tokyo, Japan (PP2Tree).</span>
+* <span style="color:DimGray; font-size:85%">[2027/01]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 6 ASP-DAC'27 papers presented in Tokyo, Japan, including 4 regular papers (UnifyPower, RAP, PP2Tree, and DeepResub) and 2 invited papers. All 6 are first-authored by my students *Qijun*, *Shang*, *Dimitrios*, and *Wenji*.</span>
+
+----
+
 * <span style="color:DimGray; font-size:85%">[2026/12]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 NeurIPS'26 papers (GEM and DiversePlace) presented in Sydney, Australia. My student *Dimitrios* is the first author of GEM.</span>
 * <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> My student *Shang* received the 2027 IEEE LLM-Aided Design (LAD) Fellowship. He is the only recipient outside the US.</span>
 * <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 DATE'27 papers (BUTTRESS and ReCAP) to be presented in Dresden, Germany.</span>
 * <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 HPCA'27 paper (GPS) to be presented in Salt Lake City, US, first-authored by my student *Buqing*.</span>
 * <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 4 ICCAD'26 papers (Dr. RTL, E-Layout, CorrectRTL, AssertLLM2) presented in San Jose, US, all first-authored by my students: *Wenji*\*2, *Jing*, and *Yuchao*.</span>
+* <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as Chair of Job Fair, TPC Member, and 4 Session Chairs of ICCAD'26 in San Jose, US.</span>
 * <span style="color:DimGray; font-size:85%">[2026/11]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 MICRO'26 paper (HALO) presented in Athens, Greece, first-authored by my student: *Qijun*.</span>
-* <span style="color:DimGray; font-size:85%">[2026/09]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 6 ASP-DAC'27 papers to be presented in Tokyo, Japan, including 4 regular papers (UnifyPower, RAP, PP2Tree, and DeepResub) and 2 invited papers. All 6 are first-authored by my students *Qijun*, *Shang*, *Dimitrios*, and *Wenji*.</span>
 * <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ACM SIGDA Outstanding New Faculty Award in Long Beach, USA.</span>  
 * <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ACM TODAES'26 paper (OSCAR) accepted, first-authored by my student: *Jay*.</span>     
 * <span style="color:DimGray; font-size:85%">[2026/07]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 9 DAC'26 papers (COOL, ComPart, IMPart, LEAP, RTL-Sequencer, G-Power, RTL-BenchMT, FSGen, ShortCircuit) presented in Long Beach, US, all 9 first-authored by my students: *Qijun*, *Yao*, *Jing*, *Wenkai*, *Yugao*, *Jay*, *Ziyan*, and *Dimitrios*. Acceptance rate=22%.</span>
@@ -22,7 +27,7 @@ permalink: /news/
 * <span style="color:DimGray; font-size:85%">[2026/06]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 2 ISCA'26 papers (ICP, DySHARP) presented in Raleigh, US, both first-authored by my students: *Mengming* and *Qijun*.</span>
 * <span style="color:DimGray; font-size:85%">[2026/04]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 DATE'26 paper (DAPO) presented in Verona, Italy.</span>
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the TPC Member of ICCAD'26.</span>  
-* <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ASPLOS'26 Best Paper Award in Pittsburgh.</span>  
+* <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the ASPLOS'26 Best Paper Award in Pittsburgh (PF-LLM).</span>  
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:Green">(Paper)</span> 1 ASPLOS'26 paper (PF-LLM) presented in Pittsburgh. Acceptance rate=14.5%.</span>   
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:OrangeRed">(Award)</span> Received the CityU HK EE Young Alumni Award.</span>  
 * <span style="color:DimGray; font-size:85%">[2026/03]</span> <span style="font-size:95%"> <span style="color:RoyalBlue">(Service)</span> Served as the TPC Track Co-Chair of ISEDA'26.</span>  

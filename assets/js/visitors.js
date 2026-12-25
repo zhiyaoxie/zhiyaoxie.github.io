@@ -26,8 +26,11 @@
 
   const map = root.querySelector('.visit-map');
   const tip = root.querySelector('.visit-tip');
-  const select = root.querySelector('select');
-  const detailText = root.querySelector('.visit-detail span');
+  const picker = root.querySelector('.visit-picker');
+  const pickerBtn = root.querySelector('.visit-picker-btn');
+  const pickerText = root.querySelector('.visit-picker-text');
+  const menu = root.querySelector('.visit-menu');
+  const detailText = root.querySelector('.visit-detail > span');
   const legend = root.querySelector('.visit-legend');
   const periods = [...root.querySelectorAll('.visit-period button')];
   const modes = [...root.querySelectorAll('.visit-mode button')];
@@ -77,11 +80,48 @@
     return `${base} · ${item.country} (${format(cTotal)} total)`;
   }
 
+  function setMenuOpen(open) {
+    menu.hidden = !open;
+    pickerBtn.setAttribute('aria-expanded', String(open));
+    if (open) {
+      menu.querySelector('[aria-selected="true"]')?.scrollIntoView({block: 'nearest'});
+    }
+  }
+
+  function makeOption(label, count, value, cls) {
+    const opt = document.createElement('button');
+    opt.type = 'button';
+    opt.className = `visit-opt ${cls}`;
+    opt.setAttribute('role', 'option');
+    opt.setAttribute('aria-selected', 'false');
+    opt.dataset.value = value;
+    const nameEl = document.createElement('span');
+    nameEl.className = 'visit-opt-name';
+    nameEl.textContent = label;
+    const countEl = document.createElement('span');
+    countEl.className = 'visit-opt-count';
+    countEl.textContent = format(count);
+    opt.append(nameEl, countEl);
+    opt.addEventListener('click', () => {
+      choose(value, false);
+      setMenuOpen(false);
+      pickerBtn.focus();
+    });
+    return opt;
+  }
+
   function choose(name, showTip) {
     const active = activeItems();
     const item = active.find(x => x.name === name);
     if (!item) return;
-    selected = select.value = name;
+    selected = name;
+    const pvSelected = item.views[period];
+    pickerText.textContent = item.kind === 'unrecorded'
+      ? `${item.country}: City unrecorded (${format(pvSelected)})`
+      : `${item.name} (${format(pvSelected)})`;
+    for (const opt of menu.querySelectorAll('.visit-opt')) {
+      opt.setAttribute('aria-selected', String(opt.dataset.value === name));
+    }
     const marker = [...map.querySelectorAll('button')].find(b => b.value === name);
     for (const button of map.querySelectorAll('button')) {
       button.setAttribute('aria-pressed', String(button === marker));
@@ -118,22 +158,71 @@
     if (dt2) dt2.textContent = mode === 'places' ? 'Regions / cities' : 'Countries & regions';
 
     map.querySelectorAll('button').forEach(b => b.remove());
-    select.options.length = 0;
+    menu.replaceChildren();
+    setMenuOpen(false);
     tip.hidden = true;
-    select.disabled = !active.length;
+    pickerBtn.disabled = !active.length;
     if (!active.length) {
+      pickerText.textContent = 'No regional data';
       detailText.textContent = 'No regional data';
       return;
+    }
+
+    if (mode === 'places') {
+      const sortedRegions = [...activeRegions].sort(
+        (a, b) => (b.views[period] || 0) - (a.views[period] || 0) || a.name.localeCompare(b.name)
+      );
+      const placesByCountry = new Map();
+      for (const item of active) {
+        const key = item.country || item.name;
+        let bucket = placesByCountry.get(key);
+        if (!bucket) {
+          bucket = {cities: [], unrecorded: null};
+          placesByCountry.set(key, bucket);
+        }
+        if (item.kind === 'unrecorded') bucket.unrecorded = item;
+        else bucket.cities.push(item);
+      }
+
+      for (const reg of sortedRegions) {
+        const bucket = placesByCountry.get(reg.name);
+        if (!bucket) continue;
+        if (reg.city_state || (bucket.cities.length === 1 && !bucket.unrecorded && bucket.cities[0].name === reg.name)) {
+          const item = bucket.cities[0] || bucket.unrecorded;
+          if (item) menu.append(makeOption(reg.name, item.views[period], item.name, 'is-top'));
+          continue;
+        }
+        const group = document.createElement('div');
+        group.className = 'visit-group';
+        group.setAttribute('role', 'group');
+        group.setAttribute('aria-label', `${reg.name} (${format(reg.views[period])})`);
+        const header = document.createElement('div');
+        header.className = 'visit-group-label';
+        const gName = document.createElement('span');
+        gName.textContent = reg.name;
+        const gCount = document.createElement('span');
+        gCount.className = 'visit-group-count';
+        gCount.textContent = format(reg.views[period]);
+        header.append(gName, gCount);
+        group.append(header);
+        for (const city of bucket.cities) {
+          group.append(makeOption(city.name, city.views[period], city.name, 'is-child'));
+        }
+        if (bucket.unrecorded) {
+          group.append(makeOption('City unrecorded', bucket.unrecorded.views[period], bucket.unrecorded.name, 'is-child is-unrecorded'));
+        }
+        if (group.querySelector('.visit-opt')) menu.append(group);
+      }
+    } else {
+      for (const item of active) {
+        menu.append(makeOption(item.name, item.views[period], item.name, 'is-top'));
+      }
     }
 
     const peak = Math.max(...active.map(item => item.views[period]));
     const peakLog = Math.log(peak);
     for (const item of active) {
       const pv = item.views[period];
-      const label = item.country && item.country !== item.name && item.kind !== 'unrecorded'
-        ? `${item.name}, ${item.country} (${format(pv)})`
-        : `${item.name} (${format(pv)})`;
-      select.add(new Option(label, item.name));
 
       const dot = document.createElement('button');
       dot.type = 'button';
@@ -159,7 +248,16 @@
 
   periods.forEach((b, i) => b.addEventListener('click', () => { period = i; render(); }));
   modes.forEach(b => b.addEventListener('click', () => { mode = b.dataset.mode; render(); }));
-  select.addEventListener('change', () => choose(select.value, false));
+  pickerBtn.addEventListener('click', () => setMenuOpen(menu.hidden));
+  picker.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && !menu.hidden) {
+      setMenuOpen(false);
+      pickerBtn.focus();
+    }
+  });
+  document.addEventListener('pointerdown', e => {
+    if (!picker.contains(e.target)) setMenuOpen(false);
+  });
   map.addEventListener('pointerleave', () => tip.hidden = true);
 
   const details = root.querySelector('details');

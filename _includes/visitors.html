@@ -31,7 +31,13 @@
             <span class="legend-items"><span class="legend-dot"><i></i>City</span><span class="legend-ring"><i></i>City unrecorded</span></span>
           </div>
           <div class="visit-detail">
-            <select aria-label="Location"></select>
+            <div class="visit-picker">
+              <button type="button" class="visit-picker-btn" aria-label="Location" aria-haspopup="listbox" aria-expanded="false">
+                <span class="visit-picker-text"></span>
+                <span class="visit-picker-caret" aria-hidden="true"></span>
+              </button>
+              <div class="visit-menu" role="listbox" aria-label="Locations" hidden></div>
+            </div>
             <span aria-live="polite"></span>
           </div>
         </div>

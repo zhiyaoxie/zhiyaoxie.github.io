@@ -16,7 +16,7 @@ He completed his Ph.D. at <span class="bio-org">Duke University</span> in 2022 u
 
 ## Honors & publications
 
-Zhiyao has received multiple prestigious awards, including the <strong>ACM SIGDA Outstanding New Faculty Award</strong> 2026 (1 awardee worldwide per year), <strong>RGC HK Early Career Award</strong> 2023 (7 out of 525 HK faculty), ACM Outstanding Dissertation Award in EDA 2023 (1 awardee worldwide per year), EDAA Outstanding Dissertation Award 2023 (4 awardees worldwide per year), MICRO 2021 Best Paper Award (1st-author, 1 out of 430), ASP-DAC 2023 Best Paper Award (2 out of 328), ASPLOS 2026 Best Paper Award (5 out of 1029), WAIC Yufan Award (Bright Star) 2023, ACM SIGDA SRF 2022 Best Research Poster Award, and 5 more best paper nominations. He also received Faculty Teaching Excellence Appreciation Award 2023/24 for his computer architecture course.
+Zhiyao has received multiple prestigious awards, including the <strong>ACM SIGDA Outstanding New Faculty Award</strong> 2026 (1 awardee worldwide per year), <strong>RGC HK Early Career Award</strong> 2023 (7 out of 525 HK faculty), ACM Outstanding Dissertation Award in EDA 2023 (1 awardee worldwide per year), EDAA Outstanding Dissertation Award 2023 (4 awardees worldwide per year), MICRO 2021 Best Paper Award (1st-author, 1 out of 430), ASP-DAC 2023 Best Paper Award (2 out of 328), ASPLOS 2026 Best Paper Award (5 out of 1029), ASP-DAC 2027 Best Paper Award, WAIC Yufan Award (Bright Star) 2023, ACM SIGDA SRF 2022 Best Research Poster Award, and 4 more best paper nominations. He also received Faculty Teaching Excellence Appreciation Award 2023/24 for his computer architecture course.
 
 He has published <strong>90+ refereed papers</strong> (70+ first-authored by his students or himself), with 40+ in the top EDA venues (DAC, ICCAD, IEEE TCAD) and some others in top computer architecture venues (MICRO, ISCA, HPCA, ASPLOS).
 
@@ -33,6 +33,7 @@ My bio in Chinese can be accessed [here](https://zhiyaoxie.github.io/files-other
 
 ## Award & Honors
 
+* **ASP-DAC 2027 Best Paper Award, 2027**
 * **ACM SIGDA Outstanding New Faculty Award, 2026** <small class="honor-note">1 awardee worldwide per year</small>
 * HKUST SENG GRF Support Fund, 2026 <small class="honor-note">For 3 consecutive GRF grants</small>
 * Stanford University's list of the World's Top 2% Scientists, 2026     
