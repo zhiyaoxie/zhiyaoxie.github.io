@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    661,
-    1057,
-    1057
+    671,
+    1067,
+    1067
   ],
   "regions": [
     {
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        101,
-        189,
-        189
+        105,
+        193,
+        193
       ],
       "unknown_views": [
         7,
@@ -60,17 +60,17 @@
           ]
         },
         {
-          "name": "New York",
+          "name": "Santa Clara",
           "views": [
-            0,
-            11,
-            11
+            14,
+            14,
+            14
           ]
         },
         {
-          "name": "Santa Clara",
+          "name": "New York",
           "views": [
-            11,
+            0,
             11,
             11
           ]
@@ -220,6 +220,14 @@
           ]
         },
         {
+          "name": "Daly City",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Davidson",
           "views": [
             1,
@@ -322,9 +330,9 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        129,
-        157,
-        157
+        133,
+        161,
+        161
       ],
       "unknown_views": [
         99,
@@ -336,9 +344,9 @@
         {
           "name": "Beijing",
           "views": [
-            12,
-            14,
-            14
+            16,
+            18,
+            18
           ]
         },
         {
@@ -577,47 +585,13 @@
       ]
     },
     {
-      "name": "France",
-      "lon": 2.21,
-      "lat": 46.23,
-      "views": [
-        12,
-        17,
-        17
-      ],
-      "unknown_views": [
-        2,
-        2,
-        2
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Puteaux",
-          "views": [
-            9,
-            14,
-            14
-          ]
-        },
-        {
-          "name": "Aubervilliers",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Brazil",
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        13,
-        16,
-        16
+        14,
+        17,
+        17
       ],
       "unknown_views": [
         0,
@@ -626,6 +600,14 @@
       ],
       "city_state": false,
       "cities": [
+        {
+          "name": "Americana",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
         {
           "name": "Arapiraca",
           "views": [
@@ -748,6 +730,40 @@
         },
         {
           "name": "Viçosa",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "views": [
+        12,
+        17,
+        17
+      ],
+      "unknown_views": [
+        2,
+        2,
+        2
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Puteaux",
+          "views": [
+            9,
+            14,
+            14
+          ]
+        },
+        {
+          "name": "Aubervilliers",
           "views": [
             1,
             1,
@@ -1129,39 +1145,13 @@
       ]
     },
     {
-      "name": "United Kingdom",
-      "lon": -3.44,
-      "lat": 55.38,
-      "views": [
-        5,
-        6,
-        6
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "City of London",
-          "views": [
-            5,
-            6,
-            6
-          ]
-        }
-      ]
-    },
-    {
       "name": "Mexico",
       "lon": -102.55,
       "lat": 23.63,
       "views": [
-        1,
-        5,
-        5
+        2,
+        6,
+        6
       ],
       "unknown_views": [
         0,
@@ -1187,11 +1177,45 @@
           ]
         },
         {
+          "name": "Toluca",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Tuxtla Gutiérrez",
           "views": [
             0,
             1,
             1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
+      "views": [
+        5,
+        6,
+        6
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "City of London",
+          "views": [
+            5,
+            6,
+            6
           ]
         }
       ]
@@ -1874,6 +1898,18 @@
       ]
     },
     {
+      "name": "Beijing",
+      "country": "China Mainland",
+      "lon": 116.41,
+      "lat": 39.9,
+      "kind": "city",
+      "views": [
+        16,
+        18,
+        18
+      ]
+    },
+    {
       "name": "San Jose",
       "country": "United States",
       "lon": -121.89,
@@ -1898,18 +1934,6 @@
       ]
     },
     {
-      "name": "Beijing",
-      "country": "China Mainland",
-      "lon": 116.41,
-      "lat": 39.9,
-      "kind": "city",
-      "views": [
-        12,
-        14,
-        14
-      ]
-    },
-    {
       "name": "Puteaux",
       "country": "France",
       "lon": 2.24,
@@ -1917,6 +1941,18 @@
       "kind": "city",
       "views": [
         9,
+        14,
+        14
+      ]
+    },
+    {
+      "name": "Santa Clara",
+      "country": "United States",
+      "lon": -121.96,
+      "lat": 37.35,
+      "kind": "city",
+      "views": [
+        14,
         14,
         14
       ]
@@ -1953,18 +1989,6 @@
       "kind": "city",
       "views": [
         0,
-        11,
-        11
-      ]
-    },
-    {
-      "name": "Santa Clara",
-      "country": "United States",
-      "lon": -121.96,
-      "lat": 37.35,
-      "kind": "city",
-      "views": [
-        11,
         11,
         11
       ]
@@ -2474,6 +2498,18 @@
       ]
     },
     {
+      "name": "Americana",
+      "country": "Brazil",
+      "lon": -47.29,
+      "lat": -22.71,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Ankara",
       "country": "Türkiye",
       "lon": 32.86,
@@ -2778,6 +2814,18 @@
       "country": "Brazil",
       "lon": -49.29,
       "lat": -25.5,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Daly City",
+      "country": "United States",
+      "lon": -122.46,
+      "lat": 37.7,
       "kind": "city",
       "views": [
         1,
@@ -3487,6 +3535,18 @@
       "lon": 121.0,
       "lat": 23.7,
       "kind": "unrecorded",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Toluca",
+      "country": "Mexico",
+      "lon": -99.55,
+      "lat": 19.37,
+      "kind": "city",
       "views": [
         1,
         1,
