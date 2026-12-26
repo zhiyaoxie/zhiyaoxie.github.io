@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    671,
-    1067,
-    1067
+    707,
+    1103,
+    1103
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        163,
-        322,
-        322
+        175,
+        334,
+        334
       ],
       "unknown_views": [
-        69,
-        199,
-        199
+        81,
+        211,
+        211
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        105,
-        193,
-        193
+        110,
+        198,
+        198
       ],
       "unknown_views": [
         7,
@@ -113,6 +113,14 @@
             5,
             5,
             5
+          ]
+        },
+        {
+          "name": "Chicago",
+          "views": [
+            4,
+            4,
+            4
           ]
         },
         {
@@ -292,6 +300,14 @@
           ]
         },
         {
+          "name": "Reston",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Richmond",
           "views": [
             0,
@@ -330,14 +346,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        133,
-        161,
-        161
+        137,
+        165,
+        165
       ],
       "unknown_views": [
-        99,
-        117,
-        117
+        101,
+        119,
+        119
       ],
       "city_state": false,
       "cities": [
@@ -366,19 +382,19 @@
           ]
         },
         {
+          "name": "Guangzhou",
+          "views": [
+            3,
+            4,
+            4
+          ]
+        },
+        {
           "name": "Nanjing",
           "views": [
             0,
             3,
             3
-          ]
-        },
-        {
-          "name": "Guangzhou",
-          "views": [
-            1,
-            2,
-            2
           ]
         },
         {
@@ -412,14 +428,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        91,
-        155,
-        155
+        96,
+        160,
+        160
       ],
       "unknown_views": [
-        29,
-        39,
-        39
+        31,
+        41,
+        41
       ],
       "city_state": true,
       "cities": []
@@ -429,9 +445,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        27,
-        35,
-        35
+        28,
+        36,
+        36
       ],
       "unknown_views": [
         0,
@@ -446,6 +462,14 @@
             27,
             34,
             34
+          ]
+        },
+        {
+          "name": "Kochi",
+          "views": [
+            1,
+            1,
+            1
           ]
         }
       ]
@@ -505,9 +529,9 @@
       "lon": 10.45,
       "lat": 51.17,
       "views": [
-        15,
-        19,
-        19
+        16,
+        20,
+        20
       ],
       "unknown_views": [
         1,
@@ -519,9 +543,9 @@
         {
           "name": "Frankfurt am Main",
           "views": [
-            11,
             12,
-            12
+            13,
+            13
           ]
         },
         {
@@ -555,9 +579,9 @@
       "lon": 78.96,
       "lat": 20.59,
       "views": [
-        16,
         18,
-        18
+        20,
+        20
       ],
       "unknown_views": [
         0,
@@ -580,6 +604,56 @@
             0,
             2,
             2
+          ]
+        },
+        {
+          "name": "Mohali",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "New Delhi",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "views": [
+        13,
+        18,
+        18
+      ],
+      "unknown_views": [
+        2,
+        2,
+        2
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Puteaux",
+          "views": [
+            10,
+            15,
+            15
+          ]
+        },
+        {
+          "name": "Aubervilliers",
+          "views": [
+            1,
+            1,
+            1
           ]
         }
       ]
@@ -730,40 +804,6 @@
         },
         {
           "name": "Viçosa",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "France",
-      "lon": 2.21,
-      "lat": 46.23,
-      "views": [
-        12,
-        17,
-        17
-      ],
-      "unknown_views": [
-        2,
-        2,
-        2
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Puteaux",
-          "views": [
-            9,
-            14,
-            14
-          ]
-        },
-        {
-          "name": "Aubervilliers",
           "views": [
             1,
             1,
@@ -1253,6 +1293,23 @@
           ]
         }
       ]
+    },
+    {
+      "name": "Denmark",
+      "lon": 9.5,
+      "lat": 56.26,
+      "views": [
+        4,
+        4,
+        4
+      ],
+      "unknown_views": [
+        4,
+        4,
+        4
+      ],
+      "city_state": false,
+      "cities": []
     },
     {
       "name": "Azerbaijan",
@@ -1762,6 +1819,32 @@
       ]
     },
     {
+      "name": "Ukraine",
+      "lon": 31.17,
+      "lat": 48.38,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Sevastopol",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "United Arab Emirates",
       "lon": 53.85,
       "lat": 23.42,
@@ -1822,14 +1905,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        163,
-        322,
-        322
+        175,
+        334,
+        334
       ],
       "unknown_views": [
-        69,
-        199,
-        199
+        81,
+        211,
+        211
       ]
     },
     {
@@ -1839,14 +1922,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        91,
-        155,
-        155
+        96,
+        160,
+        160
       ],
       "unknown_views": [
-        29,
-        39,
-        39
+        31,
+        41,
+        41
       ]
     },
     {
@@ -1856,9 +1939,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        99,
-        117,
-        117
+        101,
+        119,
+        119
       ]
     },
     {
@@ -1940,9 +2023,9 @@
       "lat": 48.88,
       "kind": "city",
       "views": [
-        9,
-        14,
-        14
+        10,
+        15,
+        15
       ]
     },
     {
@@ -1964,9 +2047,9 @@
       "lat": 50.12,
       "kind": "city",
       "views": [
-        11,
         12,
-        12
+        13,
+        13
       ]
     },
     {
@@ -2133,6 +2216,42 @@
       "kind": "city",
       "views": [
         4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Chicago",
+      "country": "United States",
+      "lon": -87.63,
+      "lat": 41.88,
+      "kind": "city",
+      "views": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Denmark (city unrecorded)",
+      "country": "Denmark",
+      "lon": 9.5,
+      "lat": 56.26,
+      "kind": "unrecorded",
+      "views": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Guangzhou",
+      "country": "China Mainland",
+      "lon": 113.26,
+      "lat": 23.13,
+      "kind": "city",
+      "views": [
+        3,
         4,
         4
       ]
@@ -2373,18 +2492,6 @@
       "kind": "unrecorded",
       "views": [
         2,
-        2,
-        2
-      ]
-    },
-    {
-      "name": "Guangzhou",
-      "country": "China Mainland",
-      "lon": 113.26,
-      "lat": 23.13,
-      "kind": "city",
-      "views": [
-        1,
         2,
         2
       ]
@@ -3110,6 +3217,18 @@
       ]
     },
     {
+      "name": "Kochi",
+      "country": "Japan",
+      "lon": 133.54,
+      "lat": 33.56,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Kota Banjarmasin",
       "country": "Indonesia",
       "lon": 114.59,
@@ -3218,6 +3337,18 @@
       ]
     },
     {
+      "name": "Mohali",
+      "country": "India",
+      "lon": 76.72,
+      "lat": 30.67,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Montebello",
       "country": "United States",
       "lon": -118.11,
@@ -3246,6 +3377,18 @@
       "country": "Spain",
       "lon": -1.13,
       "lat": 37.98,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "New Delhi",
+      "country": "India",
+      "lon": 77.21,
+      "lat": 28.61,
       "kind": "city",
       "views": [
         1,
@@ -3374,6 +3517,18 @@
       ]
     },
     {
+      "name": "Reston",
+      "country": "United States",
+      "lon": -77.34,
+      "lat": 38.97,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Richmond",
       "country": "United States",
       "lon": -77.39,
@@ -3477,6 +3632,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Sevastopol",
+      "country": "Ukraine",
+      "lon": 33.53,
+      "lat": 44.61,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
