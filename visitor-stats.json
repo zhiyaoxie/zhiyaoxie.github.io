@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    653,
-    1136,
-    1136
+    660,
+    1143,
+    1143
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        166,
-        348,
-        348
+        167,
+        349,
+        349
       ],
       "unknown_views": [
-        60,
-        211,
-        211
+        61,
+        212,
+        212
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        110,
-        203,
-        203
+        114,
+        207,
+        207
       ],
       "unknown_views": [
         7,
@@ -46,9 +46,9 @@
         {
           "name": "Los Angeles",
           "views": [
-            32,
-            49,
-            49
+            33,
+            50,
+            50
           ]
         },
         {
@@ -70,9 +70,9 @@
         {
           "name": "The Dalles",
           "views": [
-            8,
-            12,
-            12
+            10,
+            14,
+            14
           ]
         },
         {
@@ -221,6 +221,14 @@
         },
         {
           "name": "Buffalo",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Council Bluffs",
           "views": [
             1,
             1,
@@ -637,9 +645,9 @@
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        13,
-        18,
-        18
+        14,
+        19,
+        19
       ],
       "unknown_views": [
         0,
@@ -716,6 +724,14 @@
           "name": "Gramado",
           "views": [
             0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Guaporé",
+          "views": [
+            1,
             1,
             1
           ]
@@ -1328,6 +1344,32 @@
       "cities": []
     },
     {
+      "name": "Peru",
+      "lon": -75.02,
+      "lat": -9.19,
+      "views": [
+        3,
+        4,
+        4
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Lima",
+          "views": [
+            3,
+            4,
+            4
+          ]
+        }
+      ]
+    },
+    {
       "name": "Azerbaijan",
       "lon": 47.58,
       "lat": 40.14,
@@ -1441,32 +1483,6 @@
           "name": "Tel Aviv",
           "views": [
             0,
-            3,
-            3
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Peru",
-      "lon": -75.02,
-      "lat": -9.19,
-      "views": [
-        2,
-        3,
-        3
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Lima",
-          "views": [
-            2,
             3,
             3
           ]
@@ -1929,14 +1945,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        166,
-        348,
-        348
+        167,
+        349,
+        349
       ],
       "unknown_views": [
-        60,
-        211,
-        211
+        61,
+        212,
+        212
       ]
     },
     {
@@ -1975,9 +1991,9 @@
       "lat": 34.05,
       "kind": "city",
       "views": [
-        32,
-        49,
-        49
+        33,
+        50,
+        50
       ]
     },
     {
@@ -2065,6 +2081,18 @@
       ]
     },
     {
+      "name": "The Dalles",
+      "country": "United States",
+      "lon": -121.18,
+      "lat": 45.59,
+      "kind": "city",
+      "views": [
+        10,
+        14,
+        14
+      ]
+    },
+    {
       "name": "Frankfurt am Main",
       "country": "Germany",
       "lon": 8.69,
@@ -2074,18 +2102,6 @@
         12,
         13,
         13
-      ]
-    },
-    {
-      "name": "The Dalles",
-      "country": "United States",
-      "lon": -121.18,
-      "lat": 45.59,
-      "kind": "city",
-      "views": [
-        8,
-        12,
-        12
       ]
     },
     {
@@ -2293,6 +2309,18 @@
       ]
     },
     {
+      "name": "Lima",
+      "country": "Peru",
+      "lon": -77.04,
+      "lat": -12.05,
+      "kind": "city",
+      "views": [
+        3,
+        4,
+        4
+      ]
+    },
+    {
       "name": "Moreno Valley",
       "country": "United States",
       "lon": -117.24,
@@ -2360,18 +2388,6 @@
       "kind": "city",
       "views": [
         0,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "Lima",
-      "country": "Peru",
-      "lon": -77.04,
-      "lat": -12.05,
-      "kind": "city",
-      "views": [
-        2,
         3,
         3
       ]
@@ -2929,6 +2945,18 @@
       ]
     },
     {
+      "name": "Council Bluffs",
+      "country": "United States",
+      "lon": -95.85,
+      "lat": 41.26,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Cuenca",
       "country": "Ecuador",
       "lon": -79.0,
@@ -3137,6 +3165,18 @@
       "country": "The Netherlands",
       "lon": 6.57,
       "lat": 53.22,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Guaporé",
+      "country": "Brazil",
+      "lon": -51.92,
+      "lat": -28.84,
       "kind": "city",
       "views": [
         1,
