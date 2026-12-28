@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    618,
-    1236,
-    1236
+    673,
+    1291,
+    1291
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        134,
-        363,
-        363
+        139,
+        368,
+        368
       ],
       "unknown_views": [
-        42,
-        218,
-        218
+        45,
+        221,
+        221
       ],
       "city_state": true,
       "cities": []
@@ -32,31 +32,31 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        116,
-        228,
-        228
+        122,
+        234,
+        234
       ],
       "unknown_views": [
-        7,
-        21,
-        21
+        9,
+        23,
+        23
       ],
       "city_state": false,
       "cities": [
         {
           "name": "Los Angeles",
           "views": [
-            37,
-            60,
-            60
+            39,
+            62,
+            62
           ]
         },
         {
           "name": "San Jose",
           "views": [
-            2,
-            18,
-            18
+            3,
+            19,
+            19
           ]
         },
         {
@@ -260,6 +260,14 @@
           ]
         },
         {
+          "name": "Danbury",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Davidson",
           "views": [
             1,
@@ -394,14 +402,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        127,
-        185,
-        185
+        139,
+        197,
+        197
       ],
       "unknown_views": [
-        93,
-        130,
-        130
+        96,
+        133,
+        133
       ],
       "city_state": false,
       "cities": [
@@ -417,6 +425,14 @@
           "name": "Shanghai",
           "views": [
             3,
+            11,
+            11
+          ]
+        },
+        {
+          "name": "Shenzhen",
+          "views": [
+            11,
             11,
             11
           ]
@@ -454,14 +470,6 @@
           ]
         },
         {
-          "name": "Shenzhen",
-          "views": [
-            2,
-            2,
-            2
-          ]
-        },
-        {
           "name": "Suzhou",
           "views": [
             0,
@@ -476,14 +484,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        82,
-        176,
-        176
+        94,
+        188,
+        188
       ],
       "unknown_views": [
-        34,
-        50,
-        50
+        42,
+        58,
+        58
       ],
       "city_state": true,
       "cities": []
@@ -493,9 +501,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        28,
-        48,
-        48
+        32,
+        52,
+        52
       ],
       "unknown_views": [
         4,
@@ -507,9 +515,9 @@
         {
           "name": "Tokyo",
           "views": [
-            23,
-            42,
-            42
+            27,
+            46,
+            46
           ]
         },
         {
@@ -523,63 +531,13 @@
       ]
     },
     {
-      "name": "Taiwan",
-      "lon": 121.0,
-      "lat": 23.7,
-      "views": [
-        13,
-        23,
-        23
-      ],
-      "unknown_views": [
-        0,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "New Taipei City",
-          "views": [
-            7,
-            11,
-            11
-          ]
-        },
-        {
-          "name": "Taipei",
-          "views": [
-            5,
-            9,
-            9
-          ]
-        },
-        {
-          "name": "Kaohsiung",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Taichung",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Brazil",
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        12,
-        21,
-        21
+        16,
+        25,
+        25
       ],
       "unknown_views": [
         0,
@@ -588,6 +546,14 @@
       ],
       "city_state": false,
       "cities": [
+        {
+          "name": "Rio de Janeiro",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
         {
           "name": "Americana",
           "views": [
@@ -709,7 +675,7 @@
           ]
         },
         {
-          "name": "Rio de Janeiro",
+          "name": "Salvador",
           "views": [
             1,
             1,
@@ -720,6 +686,14 @@
           "name": "Santa Cruz do Sul",
           "views": [
             0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "São Gabriel",
+          "views": [
+            1,
             1,
             1
           ]
@@ -736,6 +710,14 @@
           "name": "São Paulo",
           "views": [
             0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Venâncio Aires",
+          "views": [
+            1,
             1,
             1
           ]
@@ -759,47 +741,13 @@
       ]
     },
     {
-      "name": "France",
-      "lon": 2.21,
-      "lat": 46.23,
-      "views": [
-        14,
-        21,
-        21
-      ],
-      "unknown_views": [
-        3,
-        3,
-        3
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Puteaux",
-          "views": [
-            10,
-            17,
-            17
-          ]
-        },
-        {
-          "name": "Aubervilliers",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "India",
       "lon": 78.96,
       "lat": 20.59,
       "views": [
-        19,
-        21,
-        21
+        23,
+        25,
+        25
       ],
       "unknown_views": [
         0,
@@ -819,9 +767,9 @@
         {
           "name": "Hyderabad",
           "views": [
-            0,
-            2,
-            2
+            4,
+            6,
+            6
           ]
         },
         {
@@ -842,6 +790,90 @@
         },
         {
           "name": "New Delhi",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "views": [
+        17,
+        24,
+        24
+      ],
+      "unknown_views": [
+        3,
+        3,
+        3
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Puteaux",
+          "views": [
+            13,
+            20,
+            20
+          ]
+        },
+        {
+          "name": "Aubervilliers",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Taiwan",
+      "lon": 121.0,
+      "lat": 23.7,
+      "views": [
+        13,
+        23,
+        23
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "New Taipei City",
+          "views": [
+            7,
+            11,
+            11
+          ]
+        },
+        {
+          "name": "Taipei",
+          "views": [
+            5,
+            9,
+            9
+          ]
+        },
+        {
+          "name": "Kaohsiung",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Taichung",
           "views": [
             1,
             1,
@@ -896,6 +928,40 @@
             0,
             1,
             1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
+      "views": [
+        10,
+        14,
+        14
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "City of London",
+          "views": [
+            6,
+            10,
+            10
+          ]
+        },
+        {
+          "name": "Hull",
+          "views": [
+            4,
+            4,
+            4
           ]
         }
       ]
@@ -1147,32 +1213,6 @@
       ]
     },
     {
-      "name": "United Kingdom",
-      "lon": -3.44,
-      "lat": 55.38,
-      "views": [
-        6,
-        10,
-        10
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "City of London",
-          "views": [
-            6,
-            10,
-            10
-          ]
-        }
-      ]
-    },
-    {
       "name": "Colombia",
       "lon": -74.3,
       "lat": 4.57,
@@ -1307,6 +1347,48 @@
       ]
     },
     {
+      "name": "South Korea",
+      "lon": 127.77,
+      "lat": 35.91,
+      "views": [
+        2,
+        7,
+        7
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Gwanak-gu",
+          "views": [
+            0,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "Goyang-si",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Seoul",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Mexico",
       "lon": -102.55,
       "lat": 23.63,
@@ -1348,48 +1430,6 @@
         },
         {
           "name": "Tuxtla Gutiérrez",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "South Korea",
-      "lon": 127.77,
-      "lat": 35.91,
-      "views": [
-        1,
-        6,
-        6
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Gwanak-gu",
-          "views": [
-            0,
-            4,
-            4
-          ]
-        },
-        {
-          "name": "Goyang-si",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Seoul",
           "views": [
             0,
             1,
@@ -2069,14 +2109,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        134,
-        363,
-        363
+        139,
+        368,
+        368
       ],
       "unknown_views": [
-        42,
-        218,
-        218
+        45,
+        221,
+        221
       ]
     },
     {
@@ -2086,14 +2126,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        82,
-        176,
-        176
+        94,
+        188,
+        188
       ],
       "unknown_views": [
-        34,
-        50,
-        50
+        42,
+        58,
+        58
       ]
     },
     {
@@ -2103,9 +2143,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        93,
-        130,
-        130
+        96,
+        133,
+        133
       ]
     },
     {
@@ -2115,9 +2155,9 @@
       "lat": 34.05,
       "kind": "city",
       "views": [
-        37,
-        60,
-        60
+        39,
+        62,
+        62
       ]
     },
     {
@@ -2127,9 +2167,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        23,
-        42,
-        42
+        27,
+        46,
+        46
       ]
     },
     {
@@ -2139,9 +2179,21 @@
       "lat": 39.0,
       "kind": "unrecorded",
       "views": [
-        7,
-        21,
-        21
+        9,
+        23,
+        23
+      ]
+    },
+    {
+      "name": "Puteaux",
+      "country": "France",
+      "lon": 2.24,
+      "lat": 48.88,
+      "kind": "city",
+      "views": [
+        13,
+        20,
+        20
       ]
     },
     {
@@ -2163,21 +2215,9 @@
       "lat": 37.34,
       "kind": "city",
       "views": [
-        2,
-        18,
-        18
-      ]
-    },
-    {
-      "name": "Puteaux",
-      "country": "France",
-      "lon": 2.24,
-      "lat": 48.88,
-      "kind": "city",
-      "views": [
-        10,
-        17,
-        17
+        3,
+        19,
+        19
       ]
     },
     {
@@ -2260,6 +2300,18 @@
       "kind": "city",
       "views": [
         3,
+        11,
+        11
+      ]
+    },
+    {
+      "name": "Shenzhen",
+      "country": "China Mainland",
+      "lon": 114.06,
+      "lat": 22.54,
+      "kind": "city",
+      "views": [
+        11,
         11,
         11
       ]
@@ -2385,6 +2437,18 @@
       ]
     },
     {
+      "name": "Hyderabad",
+      "country": "India",
+      "lon": 78.49,
+      "lat": 17.39,
+      "kind": "city",
+      "views": [
+        4,
+        6,
+        6
+      ]
+    },
+    {
       "name": "Fremont",
       "country": "United States",
       "lon": -121.99,
@@ -2452,6 +2516,18 @@
       "kind": "city",
       "views": [
         0,
+        4,
+        4
+      ]
+    },
+    {
+      "name": "Hull",
+      "country": "United Kingdom",
+      "lon": -0.3,
+      "lat": 53.77,
+      "kind": "city",
+      "views": [
+        4,
         4,
         4
       ]
@@ -2721,13 +2797,13 @@
       ]
     },
     {
-      "name": "Hyderabad",
-      "country": "India",
-      "lon": 78.49,
-      "lat": 17.39,
+      "name": "Goyang-si",
+      "country": "South Korea",
+      "lon": 126.88,
+      "lat": 37.65,
       "kind": "city",
       "views": [
-        0,
+        2,
         2,
         2
       ]
@@ -2793,6 +2869,18 @@
       ]
     },
     {
+      "name": "Rio de Janeiro",
+      "country": "Brazil",
+      "lon": -43.19,
+      "lat": -22.91,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Sacramento",
       "country": "United States",
       "lon": -121.49,
@@ -2812,18 +2900,6 @@
       "kind": "city",
       "views": [
         0,
-        2,
-        2
-      ]
-    },
-    {
-      "name": "Shenzhen",
-      "country": "China Mainland",
-      "lon": 114.06,
-      "lat": 22.54,
-      "kind": "city",
-      "views": [
-        2,
         2,
         2
       ]
@@ -3213,6 +3289,18 @@
       ]
     },
     {
+      "name": "Danbury",
+      "country": "United States",
+      "lon": -73.45,
+      "lat": 41.39,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Davidson",
       "country": "United States",
       "lon": -80.8,
@@ -3362,18 +3450,6 @@
       "lon": 10.45,
       "lat": 51.17,
       "kind": "unrecorded",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Goyang-si",
-      "country": "South Korea",
-      "lon": 126.88,
-      "lat": 37.65,
-      "kind": "city",
       "views": [
         1,
         1,
@@ -3861,18 +3937,6 @@
       ]
     },
     {
-      "name": "Rio de Janeiro",
-      "country": "Brazil",
-      "lon": -43.19,
-      "lat": -22.91,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "name": "Rivadavia",
       "country": "Argentina",
       "lon": -68.47,
@@ -3892,6 +3956,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Salvador",
+      "country": "Brazil",
+      "lon": -38.49,
+      "lat": -12.96,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
@@ -4017,6 +4093,18 @@
       ]
     },
     {
+      "name": "São Gabriel",
+      "country": "Brazil",
+      "lon": -54.33,
+      "lat": -30.33,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "São Luís",
       "country": "Brazil",
       "lon": -44.3,
@@ -4094,6 +4182,18 @@
       "lon": -66.59,
       "lat": 6.42,
       "kind": "unrecorded",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Venâncio Aires",
+      "country": "Brazil",
+      "lon": -52.22,
+      "lat": -29.54,
+      "kind": "city",
       "views": [
         1,
         1,
