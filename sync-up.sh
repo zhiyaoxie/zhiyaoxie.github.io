@@ -42,6 +42,12 @@ if ! git merge-base --is-ancestor origin/master HEAD; then
     exit 1
   fi
 fi
+if [[ -f _tools/export-visitor-stats.py ]] && command -v python3 >/dev/null 2>&1; then
+  echo '正在刷新首页访客基准数据 _data/visitor_stats.json ...'
+  if ! python3 _tools/export-visitor-stats.py; then
+    echo '提示：未能刷新 _data/visitor_stats.json（缺少密钥或网络不可用），将继续使用现有数据提交。' >&2
+  fi
+fi
 echo '即将提交下面所有未忽略的修改，并推送 master，触发网站发布：'
 git status --short
 git add -A

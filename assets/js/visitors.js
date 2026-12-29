@@ -268,18 +268,73 @@
     if (userToggle && details.open) root.scrollIntoView({block: 'nearest'});
     userToggle = false;
   });
-  root.hidden = false;
-  render();
+  const CACHE_KEY = 'visitorStatsCacheV1';
+  const CACHE_TTL_MS = 5 * 60 * 1000;
+  const FETCH_TIMEOUT_MS = 1800;
 
-  if (root.dataset.remoteUrl) {
-    fetch(root.dataset.remoteUrl, {cache: 'no-cache'})
-      .then(res => (res.ok ? res.json() : null))
-      .then(remote => {
-        if (!remote?.regions?.length || remote.periods?.[0] !== 7 || remote.periods?.[1] !== 30) return;
-        stats = remote;
-        ({regions, places} = parseStats(remote));
-        render();
-      })
-      .catch(() => {});
+  function isCompatibleStats(payload) {
+    return Boolean(payload?.regions?.length && payload.periods?.[0] === 7 && payload.periods?.[1] === 30);
+  }
+
+  function applyStats(next) {
+    stats = next;
+    ({regions, places} = parseStats(next));
+    render();
+  }
+
+  function readFreshCache() {
+    try {
+      const cached = JSON.parse(localStorage.getItem(CACHE_KEY) || 'null');
+      if (cached && Date.now() - cached.ts < CACHE_TTL_MS && isCompatibleStats(cached.data)) {
+        return cached.data;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  function writeCache(payload) {
+    try {
+      localStorage.setItem(CACHE_KEY, JSON.stringify({ts: Date.now(), data: payload}));
+    } catch (_) {}
+  }
+
+  root.hidden = false;
+
+  if (!root.dataset.remoteUrl) {
+    render();
+  } else {
+    const cached = readFreshCache();
+    if (cached) {
+      applyStats(cached);
+    } else {
+      const summary = root.querySelector('.visit-summary');
+      if (summary) summary.textContent = 'Loading live stats…';
+      const dds = root.querySelectorAll('dd');
+      if (dds[0]) dds[0].textContent = '—';
+      if (dds[1]) dds[1].textContent = '—';
+      pickerText.textContent = 'Loading…';
+      detailText.textContent = 'Loading live visitor stats…';
+      pickerBtn.disabled = true;
+
+      const controller = typeof AbortController === 'function' ? new AbortController() : null;
+      const timer = controller ? setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS) : null;
+
+      fetch(root.dataset.remoteUrl, controller ? {signal: controller.signal} : undefined)
+        .then(res => (res.ok ? res.json() : null))
+        .then(remote => {
+          if (isCompatibleStats(remote)) {
+            writeCache(remote);
+            applyStats(remote);
+          } else {
+            render();
+          }
+        })
+        .catch(() => {
+          render();
+        })
+        .finally(() => {
+          if (timer) clearTimeout(timer);
+        });
+    }
   }
 })();

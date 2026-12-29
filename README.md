@@ -110,8 +110,8 @@ bash visitor-stats.sh --json      # 输出汇总 JSON，不写入网站
 
 首页底部 `Global visitors` 面板（`_includes/visitors.html`、`assets/css/visitors.css`、`assets/js/visitors.js`）通过 `_config.yml` 中的 `show_visitor_stats` 控制开关，展示 `Cities + regions` 与 `Countries` 两种视图以及 `7 days` / `30 days` / `All time` 的 Page views 统计（含 `China Mainland` 与多城市国家 `city unrecorded` 聚合）。
 
-- **每 6 小时自动更新**：[`.github/workflows/update-visitor-stats.yml`](.github/workflows/update-visitor-stats.yml) 通过 GitHub Actions Secret `POSTHOG_PERSONAL_API_KEY` 运行 `_tools/export-visitor-stats.py`，仅将最新汇总写入独立分支 `visitor-data` 的 `visitor-stats.json`，不改动 `master`。线上页面内嵌 `_data/visitor_stats.json` 作为首屏兜底，并在后台拉取 `visitor-data` 分支的最新数据。
-- **手动刷新本地基准数据**：可在项目根目录运行 `python3 _tools/export-visitor-stats.py`（读取环境变量 `POSTHOG_PERSONAL_API_KEY` 或 Mac 钥匙串）更新 `_data/visitor_stats.json`。
+- **每 6 小时自动更新**：[`.github/workflows/update-visitor-stats.yml`](.github/workflows/update-visitor-stats.yml) 通过 GitHub Actions Secret `POSTHOG_PERSONAL_API_KEY` 运行 `_tools/export-visitor-stats.py`，仅将最新汇总写入独立分支 `visitor-data` 的 `visitor-stats.json`，不改动 `master`。线上页面会先尝试在短超时内拉取 `visitor-data` 分支（配合 5 分钟本地缓存）再渲染数字与圆点，超时或离线时使用内嵌的 `_data/visitor_stats.json` 兜底。
+- **随 Push 自动刷新本地基准数据**：运行 `bash sync-up.sh` 推送 `master` 时会自动先尝试执行一次 `python3 _tools/export-visitor-stats.py`（读取环境变量 `POSTHOG_PERSONAL_API_KEY` 或 Mac 钥匙串），顺带更新 `_data/visitor_stats.json` 并一并提交（若当前电脑未配置密钥或离线则跳过并提示）。手动刷新也可直接运行 `python3 _tools/export-visitor-stats.py`。
 - **历史备份**：早期未启用版本的独立补丁保留在 `_tools/visitor-panel.patch`。修改 `.github/workflows/` 下文件并推送时，使用的 GitHub PAT 需包含 `workflow` 权限。
 
 ### PostHog 城市统计（可选）
