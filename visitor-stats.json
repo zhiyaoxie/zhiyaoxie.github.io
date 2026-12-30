@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    522,
-    1401,
-    1401
+    544,
+    1423,
+    1423
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        94,
-        375,
-        375
+        100,
+        381,
+        381
       ],
       "unknown_views": [
-        36,
-        226,
-        226
+        37,
+        227,
+        227
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        101,
-        265,
-        265
+        105,
+        269,
+        269
       ],
       "unknown_views": [
         9,
@@ -140,6 +140,14 @@
           ]
         },
         {
+          "name": "Cumming",
+          "views": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
           "name": "Edison",
           "views": [
             0,
@@ -197,6 +205,14 @@
         },
         {
           "name": "DeKalb",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "New Albany",
           "views": [
             2,
             2,
@@ -332,14 +348,6 @@
           ]
         },
         {
-          "name": "New Albany",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
           "name": "North Charleston",
           "views": [
             1,
@@ -418,23 +426,23 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        84,
-        210,
-        210
+        86,
+        212,
+        212
       ],
       "unknown_views": [
-        48,
-        141,
-        141
+        49,
+        142,
+        142
       ],
       "city_state": false,
       "cities": [
         {
           "name": "Beijing",
           "views": [
-            13,
-            23,
-            23
+            14,
+            24,
+            24
           ]
         },
         {
@@ -525,9 +533,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        40,
-        65,
-        65
+        42,
+        67,
+        67
       ],
       "unknown_views": [
         4,
@@ -539,17 +547,17 @@
         {
           "name": "Tokyo",
           "views": [
-            32,
-            56,
-            56
+            33,
+            57,
+            57
           ]
         },
         {
           "name": "Osaka",
           "views": [
-            3,
-            3,
-            3
+            4,
+            4,
+            4
           ]
         },
         {
@@ -629,47 +637,13 @@
       ]
     },
     {
-      "name": "France",
-      "lon": 2.21,
-      "lat": 46.23,
-      "views": [
-        16,
-        28,
-        28
-      ],
-      "unknown_views": [
-        3,
-        3,
-        3
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Puteaux",
-          "views": [
-            13,
-            24,
-            24
-          ]
-        },
-        {
-          "name": "Aubervilliers",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Taiwan",
       "lon": 121.0,
       "lat": 23.7,
       "views": [
-        11,
-        28,
-        28
+        13,
+        30,
+        30
       ],
       "unknown_views": [
         0,
@@ -681,9 +655,9 @@
         {
           "name": "New Taipei City",
           "views": [
-            3,
-            11,
-            11
+            5,
+            13,
+            13
           ]
         },
         {
@@ -721,13 +695,47 @@
       ]
     },
     {
+      "name": "France",
+      "lon": 2.21,
+      "lat": 46.23,
+      "views": [
+        17,
+        29,
+        29
+      ],
+      "unknown_views": [
+        3,
+        3,
+        3
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Puteaux",
+          "views": [
+            14,
+            25,
+            25
+          ]
+        },
+        {
+          "name": "Aubervilliers",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Brazil",
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        12,
-        27,
-        27
+        13,
+        28,
+        28
       ],
       "unknown_views": [
         0,
@@ -913,6 +921,14 @@
           ]
         },
         {
+          "name": "Três Lagoas",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Venâncio Aires",
           "views": [
             1,
@@ -993,9 +1009,9 @@
       "lon": -3.44,
       "lat": 55.38,
       "views": [
-        11,
-        16,
-        16
+        13,
+        18,
+        18
       ],
       "unknown_views": [
         0,
@@ -1007,9 +1023,9 @@
         {
           "name": "City of London",
           "views": [
-            7,
-            12,
-            12
+            9,
+            14,
+            14
           ]
         },
         {
@@ -1145,6 +1161,88 @@
       ]
     },
     {
+      "name": "Venezuela",
+      "lon": -66.59,
+      "lat": 6.42,
+      "views": [
+        7,
+        14,
+        14
+      ],
+      "unknown_views": [
+        1,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Caracas",
+          "views": [
+            2,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "Barquisimeto",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Maracaibo",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Barinas",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Ciudad Ojeda",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Guarenas",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "La Guaira",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Quíbor",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Spain",
       "lon": -3.75,
       "lat": 40.46,
@@ -1186,88 +1284,6 @@
         },
         {
           "name": "Roda de Berà",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Venezuela",
-      "lon": -66.59,
-      "lat": 6.42,
-      "views": [
-        5,
-        12,
-        12
-      ],
-      "unknown_views": [
-        1,
-        1,
-        1
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Caracas",
-          "views": [
-            1,
-            3,
-            3
-          ]
-        },
-        {
-          "name": "Maracaibo",
-          "views": [
-            1,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "Barinas",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Barquisimeto",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Ciudad Ojeda",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Guarenas",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "La Guaira",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Quíbor",
           "views": [
             0,
             1,
@@ -2301,14 +2317,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        94,
-        375,
-        375
+        100,
+        381,
+        381
       ],
       "unknown_views": [
-        36,
-        226,
-        226
+        37,
+        227,
+        227
       ]
     },
     {
@@ -2335,9 +2351,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        48,
-        141,
-        141
+        49,
+        142,
+        142
       ]
     },
     {
@@ -2359,9 +2375,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        32,
-        56,
-        56
+        33,
+        57,
+        57
       ]
     },
     {
@@ -2383,9 +2399,9 @@
       "lat": 48.88,
       "kind": "city",
       "views": [
-        13,
-        24,
-        24
+        14,
+        25,
+        25
       ]
     },
     {
@@ -2395,9 +2411,9 @@
       "lat": 39.9,
       "kind": "city",
       "views": [
-        13,
-        23,
-        23
+        14,
+        24,
+        24
       ]
     },
     {
@@ -2449,6 +2465,18 @@
       ]
     },
     {
+      "name": "City of London",
+      "country": "United Kingdom",
+      "lon": -0.09,
+      "lat": 51.52,
+      "kind": "city",
+      "views": [
+        9,
+        14,
+        14
+      ]
+    },
+    {
       "name": "New York",
       "country": "United States",
       "lon": -74.01,
@@ -2473,27 +2501,15 @@
       ]
     },
     {
-      "name": "City of London",
-      "country": "United Kingdom",
-      "lon": -0.09,
-      "lat": 51.52,
-      "kind": "city",
-      "views": [
-        7,
-        12,
-        12
-      ]
-    },
-    {
       "name": "New Taipei City",
       "country": "Taiwan",
       "lon": 121.46,
       "lat": 25.01,
       "kind": "city",
       "views": [
-        3,
-        11,
-        11
+        5,
+        13,
+        13
       ]
     },
     {
@@ -2713,6 +2729,18 @@
       ]
     },
     {
+      "name": "Caracas",
+      "country": "Venezuela",
+      "lon": -66.9,
+      "lat": 10.48,
+      "kind": "city",
+      "views": [
+        2,
+        4,
+        4
+      ]
+    },
+    {
       "name": "Denmark (city unrecorded)",
       "country": "Denmark",
       "lon": 9.5,
@@ -2785,6 +2813,18 @@
       ]
     },
     {
+      "name": "Osaka",
+      "country": "Japan",
+      "lon": 135.5,
+      "lat": 34.69,
+      "kind": "city",
+      "views": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
       "name": "Bogotá",
       "country": "Colombia",
       "lon": -74.07,
@@ -2797,13 +2837,13 @@
       ]
     },
     {
-      "name": "Caracas",
-      "country": "Venezuela",
-      "lon": -66.9,
-      "lat": 10.48,
+      "name": "Cumming",
+      "country": "United States",
+      "lon": -84.16,
+      "lat": 34.23,
       "kind": "city",
       "views": [
-        1,
+        3,
         3,
         3
       ]
@@ -2876,18 +2916,6 @@
       "kind": "city",
       "views": [
         0,
-        3,
-        3
-      ]
-    },
-    {
-      "name": "Osaka",
-      "country": "Japan",
-      "lon": 135.5,
-      "lat": 34.69,
-      "kind": "city",
-      "views": [
-        3,
         3,
         3
       ]
@@ -3001,6 +3029,18 @@
       ]
     },
     {
+      "name": "Barquisimeto",
+      "country": "Venezuela",
+      "lon": -69.36,
+      "lat": 10.07,
+      "kind": "city",
+      "views": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Barranquilla",
       "country": "Colombia",
       "lon": -74.8,
@@ -3065,6 +3105,18 @@
       "country": "Germany",
       "lon": 7.63,
       "lat": 51.96,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "New Albany",
+      "country": "United States",
+      "lon": -82.8,
+      "lat": 40.08,
       "kind": "city",
       "views": [
         2,
@@ -3284,18 +3336,6 @@
       "kind": "city",
       "views": [
         1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Barquisimeto",
-      "country": "Venezuela",
-      "lon": -69.36,
-      "lat": 10.07,
-      "kind": "city",
-      "views": [
-        0,
         1,
         1
       ]
@@ -4165,18 +4205,6 @@
       ]
     },
     {
-      "name": "New Albany",
-      "country": "United States",
-      "lon": -82.8,
-      "lat": 40.08,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "name": "New Delhi",
       "country": "India",
       "lon": 77.21,
@@ -4529,6 +4557,18 @@
       "country": "Mexico",
       "lon": -99.55,
       "lat": 19.37,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Três Lagoas",
+      "country": "Brazil",
+      "lon": -51.69,
+      "lat": -20.79,
       "kind": "city",
       "views": [
         1,
