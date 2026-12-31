@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    606,
-    1568,
-    1568
+    662,
+    1624,
+    1624
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        117,
-        412,
-        412
+        137,
+        432,
+        432
       ],
       "unknown_views": [
-        34,
-        231,
-        231
+        48,
+        245,
+        245
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        114,
-        290,
-        290
+        119,
+        295,
+        295
       ],
       "unknown_views": [
         12,
@@ -52,6 +52,14 @@
           ]
         },
         {
+          "name": "The Dalles",
+          "views": [
+            12,
+            21,
+            21
+          ]
+        },
+        {
           "name": "San Jose",
           "views": [
             1,
@@ -63,14 +71,6 @@
           "name": "Santa Clara",
           "views": [
             6,
-            17,
-            17
-          ]
-        },
-        {
-          "name": "The Dalles",
-          "views": [
-            8,
             17,
             17
           ]
@@ -252,6 +252,14 @@
           ]
         },
         {
+          "name": "North Charleston",
+          "views": [
+            2,
+            2,
+            2
+          ]
+        },
+        {
           "name": "Sacramento",
           "views": [
             2,
@@ -364,14 +372,6 @@
           ]
         },
         {
-          "name": "North Charleston",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
           "name": "Oakland",
           "views": [
             0,
@@ -458,23 +458,31 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        102,
-        238,
-        238
+        109,
+        245,
+        245
       ],
       "unknown_views": [
-        55,
-        155,
-        155
+        58,
+        158,
+        158
       ],
       "city_state": false,
       "cities": [
         {
           "name": "Beijing",
           "views": [
-            24,
-            35,
-            35
+            25,
+            36,
+            36
+          ]
+        },
+        {
+          "name": "Guangzhou",
+          "views": [
+            11,
+            13,
+            13
           ]
         },
         {
@@ -491,14 +499,6 @@
             9,
             11,
             11
-          ]
-        },
-        {
-          "name": "Guangzhou",
-          "views": [
-            8,
-            10,
-            10
           ]
         },
         {
@@ -548,14 +548,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        91,
-        225,
-        225
+        105,
+        239,
+        239
       ],
       "unknown_views": [
-        37,
-        72,
-        72
+        39,
+        74,
+        74
       ],
       "city_state": true,
       "cities": []
@@ -565,9 +565,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        38,
-        73,
-        73
+        43,
+        78,
+        78
       ],
       "unknown_views": [
         4,
@@ -579,9 +579,9 @@
         {
           "name": "Tokyo",
           "views": [
-            27,
-            61,
-            61
+            32,
+            66,
+            66
           ]
         },
         {
@@ -673,9 +673,9 @@
       "lon": 2.21,
       "lat": 46.23,
       "views": [
-        18,
-        33,
-        33
+        19,
+        34,
+        34
       ],
       "unknown_views": [
         3,
@@ -687,9 +687,9 @@
         {
           "name": "Puteaux",
           "views": [
-            15,
-            29,
-            29
+            16,
+            30,
+            30
           ]
         },
         {
@@ -1003,6 +1003,48 @@
       ]
     },
     {
+      "name": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
+      "views": [
+        21,
+        26,
+        26
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "City of London",
+          "views": [
+            16,
+            21,
+            21
+          ]
+        },
+        {
+          "name": "Hull",
+          "views": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "London",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Germany",
       "lon": 10.45,
       "lat": 51.17,
@@ -1054,48 +1096,6 @@
           "name": "Düsseldorf",
           "views": [
             0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
-      "name": "United Kingdom",
-      "lon": -3.44,
-      "lat": 55.38,
-      "views": [
-        19,
-        24,
-        24
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "City of London",
-          "views": [
-            14,
-            19,
-            19
-          ]
-        },
-        {
-          "name": "Hull",
-          "views": [
-            4,
-            4,
-            4
-          ]
-        },
-        {
-          "name": "London",
-          "views": [
-            1,
             1,
             1
           ]
@@ -2181,6 +2181,58 @@
       ]
     },
     {
+      "name": "Chile",
+      "lon": -71.54,
+      "lat": -35.68,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Santiago",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Jordan",
+      "lon": 36.24,
+      "lat": 30.59,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Amman",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Kenya",
       "lon": 37.91,
       "lat": -0.02,
@@ -2466,14 +2518,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        117,
-        412,
-        412
+        137,
+        432,
+        432
       ],
       "unknown_views": [
-        34,
-        231,
-        231
+        48,
+        245,
+        245
       ]
     },
     {
@@ -2483,14 +2535,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        91,
-        225,
-        225
+        105,
+        239,
+        239
       ],
       "unknown_views": [
-        37,
-        72,
-        72
+        39,
+        74,
+        74
       ]
     },
     {
@@ -2500,9 +2552,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        55,
-        155,
-        155
+        58,
+        158,
+        158
       ]
     },
     {
@@ -2524,9 +2576,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        27,
-        61,
-        61
+        32,
+        66,
+        66
       ]
     },
     {
@@ -2536,9 +2588,9 @@
       "lat": 39.9,
       "kind": "city",
       "views": [
-        24,
-        35,
-        35
+        25,
+        36,
+        36
       ]
     },
     {
@@ -2560,9 +2612,33 @@
       "lat": 48.88,
       "kind": "city",
       "views": [
-        15,
-        29,
-        29
+        16,
+        30,
+        30
+      ]
+    },
+    {
+      "name": "City of London",
+      "country": "United Kingdom",
+      "lon": -0.09,
+      "lat": 51.52,
+      "kind": "city",
+      "views": [
+        16,
+        21,
+        21
+      ]
+    },
+    {
+      "name": "The Dalles",
+      "country": "United States",
+      "lon": -121.18,
+      "lat": 45.59,
+      "kind": "city",
+      "views": [
+        12,
+        21,
+        21
       ]
     },
     {
@@ -2575,18 +2651,6 @@
         13,
         20,
         20
-      ]
-    },
-    {
-      "name": "City of London",
-      "country": "United Kingdom",
-      "lon": -0.09,
-      "lat": 51.52,
-      "kind": "city",
-      "views": [
-        14,
-        19,
-        19
       ]
     },
     {
@@ -2609,18 +2673,6 @@
       "kind": "city",
       "views": [
         6,
-        17,
-        17
-      ]
-    },
-    {
-      "name": "The Dalles",
-      "country": "United States",
-      "lon": -121.18,
-      "lat": 45.59,
-      "kind": "city",
-      "views": [
-        8,
         17,
         17
       ]
@@ -2662,6 +2714,18 @@
       ]
     },
     {
+      "name": "Guangzhou",
+      "country": "China Mainland",
+      "lon": 113.26,
+      "lat": 23.13,
+      "kind": "city",
+      "views": [
+        11,
+        13,
+        13
+      ]
+    },
+    {
       "name": "New Taipei City",
       "country": "Taiwan",
       "lon": 121.46,
@@ -2695,18 +2759,6 @@
         9,
         11,
         11
-      ]
-    },
-    {
-      "name": "Guangzhou",
-      "country": "China Mainland",
-      "lon": 113.26,
-      "lat": 23.13,
-      "kind": "city",
-      "views": [
-        8,
-        10,
-        10
       ]
     },
     {
@@ -3382,6 +3434,18 @@
       ]
     },
     {
+      "name": "North Charleston",
+      "country": "United States",
+      "lon": -79.97,
+      "lat": 32.86,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Palembang",
       "country": "Indonesia",
       "lon": 104.78,
@@ -3494,6 +3558,18 @@
       "country": "Brazil",
       "lon": -47.29,
       "lat": -22.71,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Amman",
+      "country": "Jordan",
+      "lon": 35.94,
+      "lat": 31.96,
       "kind": "city",
       "views": [
         1,
@@ -4498,18 +4574,6 @@
       ]
     },
     {
-      "name": "North Charleston",
-      "country": "United States",
-      "lon": -79.97,
-      "lat": 32.86,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
       "name": "Nova Hartz",
       "country": "Brazil",
       "lon": -50.91,
@@ -4733,6 +4797,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Santiago",
+      "country": "Chile",
+      "lon": -70.67,
+      "lat": -33.45,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
