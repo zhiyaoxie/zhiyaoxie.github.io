@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    675,
-    1724,
-    1724
+    624,
+    1748,
+    1748
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        133,
-        455,
-        455
+        130,
+        470,
+        470
       ],
       "unknown_views": [
-        67,
-        266,
-        266
+        56,
+        267,
+        267
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        131,
-        319,
-        319
+        119,
+        320,
+        320
       ],
       "unknown_views": [
         11,
@@ -62,7 +62,7 @@
         {
           "name": "The Dalles",
           "views": [
-            12,
+            11,
             22,
             22
           ]
@@ -70,7 +70,7 @@
         {
           "name": "Santa Clara",
           "views": [
-            6,
+            3,
             17,
             17
           ]
@@ -92,19 +92,19 @@
           ]
         },
         {
-          "name": "Newark",
+          "name": "Chicago",
           "views": [
-            0,
+            2,
             8,
             8
           ]
         },
         {
-          "name": "Chicago",
+          "name": "Newark",
           "views": [
-            7,
-            7,
-            7
+            0,
+            8,
+            8
           ]
         },
         {
@@ -318,7 +318,7 @@
         {
           "name": "Daly City",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -334,7 +334,7 @@
         {
           "name": "Davidson",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -422,7 +422,7 @@
         {
           "name": "Reston",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -482,12 +482,12 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        116,
+        103,
         271,
         271
       ],
       "unknown_views": [
-        59,
+        55,
         175,
         175
       ],
@@ -496,7 +496,7 @@
         {
           "name": "Beijing",
           "views": [
-            25,
+            21,
             39,
             39
           ]
@@ -512,7 +512,7 @@
         {
           "name": "Guangzhou",
           "views": [
-            12,
+            8,
             14,
             14
           ]
@@ -544,7 +544,7 @@
         {
           "name": "Wuhan",
           "views": [
-            2,
+            1,
             3,
             3
           ]
@@ -572,12 +572,12 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        86,
+        73,
         241,
         241
       ],
       "unknown_views": [
-        36,
+        27,
         75,
         75
       ],
@@ -590,8 +590,8 @@
       "lat": 36.2,
       "views": [
         46,
-        81,
-        81
+        82,
+        82
       ],
       "unknown_views": [
         4,
@@ -603,9 +603,9 @@
         {
           "name": "Tokyo",
           "views": [
-            35,
-            69,
-            69
+            36,
+            70,
+            70
           ]
         },
         {
@@ -619,7 +619,7 @@
         {
           "name": "Kochi",
           "views": [
-            2,
+            1,
             2,
             2
           ]
@@ -698,11 +698,11 @@
       "lat": 46.23,
       "views": [
         20,
-        35,
-        35
+        38,
+        38
       ],
       "unknown_views": [
-        3,
+        1,
         3,
         3
       ],
@@ -711,9 +711,9 @@
         {
           "name": "Puteaux",
           "views": [
-            17,
-            31,
-            31
+            19,
+            34,
+            34
           ]
         },
         {
@@ -731,9 +731,9 @@
       "lon": -51.93,
       "lat": -14.24,
       "views": [
-        15,
-        30,
-        30
+        13,
+        31,
+        31
       ],
       "unknown_views": [
         1,
@@ -745,7 +745,7 @@
         {
           "name": "Rio de Janeiro",
           "views": [
-            2,
+            1,
             2,
             2
           ]
@@ -761,13 +761,21 @@
         {
           "name": "Americana",
           "views": [
-            1,
+            0,
             1,
             1
           ]
         },
         {
           "name": "Arapiraca",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Arroio do Meio",
           "views": [
             1,
             1,
@@ -965,7 +973,7 @@
       "lon": 78.96,
       "lat": 20.59,
       "views": [
-        12,
+        10,
         30,
         30
       ],
@@ -1011,7 +1019,7 @@
         {
           "name": "Mohali",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -1019,7 +1027,7 @@
         {
           "name": "New Delhi",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -1073,12 +1081,12 @@
       "lon": 10.45,
       "lat": 51.17,
       "views": [
-        8,
+        6,
         26,
         26
       ],
       "unknown_views": [
-        1,
+        0,
         1,
         1
       ],
@@ -1087,7 +1095,7 @@
         {
           "name": "Frankfurt am Main",
           "views": [
-            4,
+            3,
             16,
             16
           ]
@@ -1459,7 +1467,7 @@
       "lon": -78.18,
       "lat": -1.83,
       "views": [
-        3,
+        2,
         10,
         10
       ],
@@ -1473,7 +1481,7 @@
         {
           "name": "Guayaquil",
           "views": [
-            2,
+            1,
             4,
             4
           ]
@@ -1575,7 +1583,7 @@
       "lon": -102.55,
       "lat": 23.63,
       "views": [
-        2,
+        1,
         7,
         7
       ],
@@ -1605,7 +1613,7 @@
         {
           "name": "Toluca",
           "views": [
-            1,
+            0,
             1,
             1
           ]
@@ -1753,12 +1761,12 @@
       "lon": 9.5,
       "lat": 56.26,
       "views": [
-        4,
+        0,
         4,
         4
       ],
       "unknown_views": [
-        4,
+        0,
         4,
         4
       ],
@@ -1821,6 +1829,56 @@
             4,
             4,
             4
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Türkiye",
+      "lon": 35.24,
+      "lat": 38.96,
+      "views": [
+        1,
+        4,
+        4
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Ankara",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Antalya",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Boyabat",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Istanbul",
+          "views": [
+            0,
+            1,
+            1
           ]
         }
       ]
@@ -1980,48 +2038,6 @@
       ]
     },
     {
-      "name": "Türkiye",
-      "lon": 35.24,
-      "lat": 38.96,
-      "views": [
-        0,
-        3,
-        3
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Ankara",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Antalya",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Istanbul",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Vietnam",
       "lon": 108.28,
       "lat": 14.06,
@@ -2162,7 +2178,7 @@
       "lon": 31.17,
       "lat": 48.38,
       "views": [
-        2,
+        1,
         2,
         2
       ],
@@ -2183,6 +2199,32 @@
         },
         {
           "name": "Sevastopol",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Australia",
+      "lon": 133.78,
+      "lat": -25.27,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Brisbane",
           "views": [
             1,
             1,
@@ -2469,6 +2511,32 @@
       ]
     },
     {
+      "name": "Romania",
+      "lon": 24.97,
+      "lat": 45.94,
+      "views": [
+        1,
+        1,
+        1
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Suceava",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Seychelles",
       "lon": 55.67,
       "lat": -4.58,
@@ -2624,14 +2692,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        133,
-        455,
-        455
+        130,
+        470,
+        470
       ],
       "unknown_views": [
-        67,
-        266,
-        266
+        56,
+        267,
+        267
       ]
     },
     {
@@ -2641,12 +2709,12 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        86,
+        73,
         241,
         241
       ],
       "unknown_views": [
-        36,
+        27,
         75,
         75
       ]
@@ -2658,7 +2726,7 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        59,
+        55,
         175,
         175
       ]
@@ -2682,9 +2750,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        35,
-        69,
-        69
+        36,
+        70,
+        70
       ]
     },
     {
@@ -2694,9 +2762,21 @@
       "lat": 39.9,
       "kind": "city",
       "views": [
-        25,
+        21,
         39,
         39
+      ]
+    },
+    {
+      "name": "Puteaux",
+      "country": "France",
+      "lon": 2.24,
+      "lat": 48.88,
+      "kind": "city",
+      "views": [
+        19,
+        34,
+        34
       ]
     },
     {
@@ -2709,18 +2789,6 @@
         11,
         32,
         32
-      ]
-    },
-    {
-      "name": "Puteaux",
-      "country": "France",
-      "lon": 2.24,
-      "lat": 48.88,
-      "kind": "city",
-      "views": [
-        17,
-        31,
-        31
       ]
     },
     {
@@ -2754,7 +2822,7 @@
       "lat": 45.59,
       "kind": "city",
       "views": [
-        12,
+        11,
         22,
         22
       ]
@@ -2778,7 +2846,7 @@
       "lat": 37.35,
       "kind": "city",
       "views": [
-        6,
+        3,
         17,
         17
       ]
@@ -2790,7 +2858,7 @@
       "lat": 50.12,
       "kind": "city",
       "views": [
-        4,
+        3,
         16,
         16
       ]
@@ -2826,7 +2894,7 @@
       "lat": 23.13,
       "kind": "city",
       "views": [
-        12,
+        8,
         14,
         14
       ]
@@ -2880,6 +2948,18 @@
       ]
     },
     {
+      "name": "Chicago",
+      "country": "United States",
+      "lon": -87.63,
+      "lat": 41.88,
+      "kind": "city",
+      "views": [
+        2,
+        8,
+        8
+      ]
+    },
+    {
       "name": "Newark",
       "country": "United States",
       "lon": -74.18,
@@ -2889,18 +2969,6 @@
         0,
         8,
         8
-      ]
-    },
-    {
-      "name": "Chicago",
-      "country": "United States",
-      "lon": -87.63,
-      "lat": 41.88,
-      "kind": "city",
-      "views": [
-        7,
-        7,
-        7
       ]
     },
     {
@@ -3114,7 +3182,7 @@
       "lat": 56.26,
       "kind": "unrecorded",
       "views": [
-        4,
+        0,
         4,
         4
       ]
@@ -3126,7 +3194,7 @@
       "lat": -2.2,
       "kind": "city",
       "views": [
-        2,
+        1,
         4,
         4
       ]
@@ -3246,7 +3314,7 @@
       "lat": 46.23,
       "kind": "unrecorded",
       "views": [
-        3,
+        1,
         3,
         3
       ]
@@ -3378,7 +3446,7 @@
       "lat": 30.59,
       "kind": "city",
       "views": [
-        2,
+        1,
         3,
         3
       ]
@@ -3534,7 +3602,7 @@
       "lat": 33.56,
       "kind": "city",
       "views": [
-        2,
+        1,
         2,
         2
       ]
@@ -3630,7 +3698,7 @@
       "lat": -22.91,
       "kind": "city",
       "views": [
-        2,
+        1,
         2,
         2
       ]
@@ -3714,7 +3782,7 @@
       "lat": -22.71,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -3762,7 +3830,7 @@
       "lat": -9.74,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -3775,6 +3843,18 @@
       "kind": "unrecorded",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Arroio do Meio",
+      "country": "Brazil",
+      "lon": -51.97,
+      "lat": -29.37,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
@@ -3900,6 +3980,18 @@
       ]
     },
     {
+      "name": "Boyabat",
+      "country": "Türkiye",
+      "lon": 34.77,
+      "lat": 41.47,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "Brasília",
       "country": "Brazil",
       "lon": -47.93,
@@ -3929,6 +4021,18 @@
       "lon": -51.93,
       "lat": -14.24,
       "kind": "unrecorded",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Brisbane",
+      "country": "Australia",
+      "lon": 153.02,
+      "lat": -27.47,
+      "kind": "city",
       "views": [
         1,
         1,
@@ -4170,7 +4274,7 @@
       "lat": 37.7,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -4194,7 +4298,7 @@
       "lat": 35.48,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -4350,7 +4454,7 @@
       "lat": 51.17,
       "kind": "unrecorded",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -4734,7 +4838,7 @@
       "lat": 30.67,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -4806,7 +4910,7 @@
       "lat": 28.61,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -4926,7 +5030,7 @@
       "lat": 38.97,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -5082,7 +5186,7 @@
       "lat": 44.61,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
@@ -5119,6 +5223,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Suceava",
+      "country": "Romania",
+      "lon": 26.25,
+      "lat": 47.63,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
@@ -5190,7 +5306,7 @@
       "lat": 19.37,
       "kind": "city",
       "views": [
-        1,
+        0,
         1,
         1
       ]
