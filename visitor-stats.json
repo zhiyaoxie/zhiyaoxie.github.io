@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    591,
-    1640,
-    1640
+    612,
+    1661,
+    1661
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        110,
-        432,
-        432
+        111,
+        433,
+        433
       ],
       "unknown_views": [
-        46,
-        245,
-        245
+        47,
+        246,
+        246
       ],
       "city_state": true,
       "cities": []
@@ -32,9 +32,9 @@
       "lon": -98.0,
       "lat": 39.0,
       "views": [
-        110,
-        298,
-        298
+        115,
+        303,
+        303
       ],
       "unknown_views": [
         11,
@@ -180,6 +180,14 @@
           ]
         },
         {
+          "name": "New Providence",
+          "views": [
+            3,
+            3,
+            3
+          ]
+        },
+        {
           "name": "Phoenix",
           "views": [
             1,
@@ -231,6 +239,14 @@
           "name": "DeKalb",
           "views": [
             0,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Mountain View",
+          "views": [
+            2,
             2,
             2
           ]
@@ -466,14 +482,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        96,
-        251,
-        251
+        104,
+        259,
+        259
       ],
       "unknown_views": [
-        45,
-        161,
-        161
+        52,
+        168,
+        168
       ],
       "city_state": false,
       "cities": [
@@ -536,9 +552,9 @@
         {
           "name": "Changsha",
           "views": [
-            1,
-            1,
-            1
+            2,
+            2,
+            2
           ]
         },
         {
@@ -573,9 +589,9 @@
       "lon": 138.25,
       "lat": 36.2,
       "views": [
-        43,
-        78,
-        78
+        44,
+        79,
+        79
       ],
       "unknown_views": [
         4,
@@ -587,9 +603,9 @@
         {
           "name": "Tokyo",
           "views": [
-            32,
-            66,
-            66
+            33,
+            67,
+            67
           ]
         },
         {
@@ -1015,9 +1031,9 @@
       "lon": -3.44,
       "lat": 55.38,
       "views": [
-        20,
-        26,
-        26
+        22,
+        28,
+        28
       ],
       "unknown_views": [
         0,
@@ -1029,9 +1045,9 @@
         {
           "name": "City of London",
           "views": [
-            15,
-            21,
-            21
+            17,
+            23,
+            23
           ]
         },
         {
@@ -1057,9 +1073,9 @@
       "lon": 10.45,
       "lat": 51.17,
       "views": [
-        6,
-        24,
-        24
+        7,
+        25,
+        25
       ],
       "unknown_views": [
         1,
@@ -1071,9 +1087,9 @@
         {
           "name": "Frankfurt am Main",
           "views": [
-            2,
-            14,
-            14
+            3,
+            15,
+            15
           ]
         },
         {
@@ -1431,6 +1447,64 @@
       ]
     },
     {
+      "name": "Colombia",
+      "lon": -74.3,
+      "lat": 4.57,
+      "views": [
+        1,
+        9,
+        9
+      ],
+      "unknown_views": [
+        0,
+        1,
+        1
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Bogotá",
+          "views": [
+            0,
+            3,
+            3
+          ]
+        },
+        {
+          "name": "Barranquilla",
+          "views": [
+            0,
+            2,
+            2
+          ]
+        },
+        {
+          "name": "Chía",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Jamundí",
+          "views": [
+            0,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Montería",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Ecuador",
       "lon": -78.18,
       "lat": -1.83,
@@ -1489,39 +1563,31 @@
       ]
     },
     {
-      "name": "Colombia",
-      "lon": -74.3,
-      "lat": 4.57,
+      "name": "Mexico",
+      "lon": -102.55,
+      "lat": 23.63,
       "views": [
-        0,
-        8,
-        8
+        2,
+        7,
+        7
       ],
       "unknown_views": [
         0,
-        1,
-        1
+        0,
+        0
       ],
       "city_state": false,
       "cities": [
         {
-          "name": "Bogotá",
+          "name": "Mexico City",
           "views": [
-            0,
-            3,
-            3
+            1,
+            4,
+            4
           ]
         },
         {
-          "name": "Barranquilla",
-          "views": [
-            0,
-            2,
-            2
-          ]
-        },
-        {
-          "name": "Chía",
+          "name": "Comalcalco",
           "views": [
             0,
             1,
@@ -1529,7 +1595,15 @@
           ]
         },
         {
-          "name": "Jamundí",
+          "name": "Toluca",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Tuxtla Gutiérrez",
           "views": [
             0,
             1,
@@ -1560,56 +1634,6 @@
             0,
             7,
             7
-          ]
-        }
-      ]
-    },
-    {
-      "name": "Mexico",
-      "lon": -102.55,
-      "lat": 23.63,
-      "views": [
-        1,
-        6,
-        6
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Mexico City",
-          "views": [
-            0,
-            3,
-            3
-          ]
-        },
-        {
-          "name": "Comalcalco",
-          "views": [
-            0,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Toluca",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "Tuxtla Gutiérrez",
-          "views": [
-            0,
-            1,
-            1
           ]
         }
       ]
@@ -2126,6 +2150,40 @@
       ]
     },
     {
+      "name": "Ukraine",
+      "lon": 31.17,
+      "lat": 48.38,
+      "views": [
+        2,
+        2,
+        2
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "Kyiv",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "name": "Sevastopol",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
       "name": "Belarus",
       "lon": 27.95,
       "lat": 53.71,
@@ -2472,32 +2530,6 @@
       ]
     },
     {
-      "name": "Ukraine",
-      "lon": 31.17,
-      "lat": 48.38,
-      "views": [
-        1,
-        1,
-        1
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "Sevastopol",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "United Arab Emirates",
       "lon": 53.85,
       "lat": 23.42,
@@ -2558,14 +2590,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        110,
-        432,
-        432
+        111,
+        433,
+        433
       ],
       "unknown_views": [
-        46,
-        245,
-        245
+        47,
+        246,
+        246
       ]
     },
     {
@@ -2592,9 +2624,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        45,
-        161,
-        161
+        52,
+        168,
+        168
       ]
     },
     {
@@ -2616,9 +2648,9 @@
       "lat": 35.69,
       "kind": "city",
       "views": [
-        32,
-        66,
-        66
+        33,
+        67,
+        67
       ]
     },
     {
@@ -2658,6 +2690,18 @@
       ]
     },
     {
+      "name": "City of London",
+      "country": "United Kingdom",
+      "lon": -0.09,
+      "lat": 51.52,
+      "kind": "city",
+      "views": [
+        17,
+        23,
+        23
+      ]
+    },
+    {
       "name": "The Dalles",
       "country": "United States",
       "lon": -121.18,
@@ -2667,18 +2711,6 @@
         12,
         22,
         22
-      ]
-    },
-    {
-      "name": "City of London",
-      "country": "United Kingdom",
-      "lon": -0.09,
-      "lat": 51.52,
-      "kind": "city",
-      "views": [
-        15,
-        21,
-        21
       ]
     },
     {
@@ -2736,9 +2768,9 @@
       "lat": 50.12,
       "kind": "city",
       "views": [
-        2,
-        14,
-        14
+        3,
+        15,
+        15
       ]
     },
     {
@@ -3078,6 +3110,18 @@
       ]
     },
     {
+      "name": "Mexico City",
+      "country": "Mexico",
+      "lon": -99.13,
+      "lat": 19.43,
+      "kind": "city",
+      "views": [
+        1,
+        4,
+        4
+      ]
+    },
+    {
       "name": "Moreno Valley",
       "country": "United States",
       "lon": -117.24,
@@ -3210,13 +3254,13 @@
       ]
     },
     {
-      "name": "Mexico City",
-      "country": "Mexico",
-      "lon": -99.13,
-      "lat": 19.43,
+      "name": "New Providence",
+      "country": "United States",
+      "lon": -74.4,
+      "lat": 40.7,
       "kind": "city",
       "views": [
-        0,
+        3,
         3,
         3
       ]
@@ -3402,6 +3446,18 @@
       ]
     },
     {
+      "name": "Changsha",
+      "country": "China Mainland",
+      "lon": 112.94,
+      "lat": 28.23,
+      "kind": "city",
+      "views": [
+        2,
+        2,
+        2
+      ]
+    },
+    {
       "name": "DeKalb",
       "country": "United States",
       "lon": -88.75,
@@ -3445,6 +3501,18 @@
       "kind": "city",
       "views": [
         1,
+        2,
+        2
+      ]
+    },
+    {
+      "name": "Mountain View",
+      "country": "United States",
+      "lon": -122.08,
+      "lat": 37.39,
+      "kind": "city",
+      "views": [
+        2,
         2,
         2
       ]
@@ -3862,18 +3930,6 @@
       "country": "India",
       "lon": 76.79,
       "lat": 30.73,
-      "kind": "city",
-      "views": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "Changsha",
-      "country": "China Mainland",
-      "lon": 112.94,
-      "lat": 28.23,
       "kind": "city",
       "views": [
         1,
@@ -4446,6 +4502,18 @@
       ]
     },
     {
+      "name": "Kyiv",
+      "country": "Ukraine",
+      "lon": 30.53,
+      "lat": 50.46,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
       "name": "La Guaira",
       "country": "Venezuela",
       "lon": -66.94,
@@ -4621,6 +4689,18 @@
       "kind": "city",
       "views": [
         0,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Montería",
+      "country": "Colombia",
+      "lon": -75.89,
+      "lat": 8.76,
+      "kind": "city",
+      "views": [
+        1,
         1,
         1
       ]
