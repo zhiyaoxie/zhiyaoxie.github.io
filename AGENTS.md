@@ -45,7 +45,7 @@ Keep this file as durable guidance for future agents, not a chat transcript or t
 ## Homepage photos
 
 - Whenever adding or replacing a homepage photo, automatically generate or refresh its matching `images/webp/<basename>.webp` in the same edit. Follow the conversion settings in `README.md`. Preserve the original in `images/` and keep existing public URLs working.
-- Reference the WebP copy from the homepage. Use lazy loading and asynchronous decoding for gallery slides, and load the above-the-fold portrait eagerly. Keep full-resolution photos on the Photos page. Verify the rendered paths and include the WebP assets with the site changes.
+- Reference the WebP copy from the homepage for large gallery photos (using lazy loading and asynchronous decoding); load the above-the-fold portrait eagerly, and `/images/zhiyaoProfile.jpg` may be referenced directly when the original JPEG is already compact and sharper than re-encoded WebP. Keep full-resolution photos on the Photos page. Verify the rendered paths and include the WebP assets with the site changes.
 
 ## Validation
 
