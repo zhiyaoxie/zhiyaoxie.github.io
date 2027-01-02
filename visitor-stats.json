@@ -5,9 +5,9 @@
     365
   ],
   "views": [
-    624,
-    1748,
-    1748
+    633,
+    1757,
+    1757
   ],
   "regions": [
     {
@@ -15,14 +15,14 @@
       "lon": 114.17,
       "lat": 22.32,
       "views": [
-        130,
-        470,
-        470
+        131,
+        471,
+        471
       ],
       "unknown_views": [
-        56,
-        267,
-        267
+        57,
+        268,
+        268
       ],
       "city_state": true,
       "cities": []
@@ -482,14 +482,14 @@
       "lon": 104.2,
       "lat": 35.86,
       "views": [
-        103,
-        271,
-        271
+        106,
+        274,
+        274
       ],
       "unknown_views": [
-        55,
-        175,
-        175
+        57,
+        177,
+        177
       ],
       "city_state": false,
       "cities": [
@@ -558,6 +558,14 @@
           ]
         },
         {
+          "name": "Chengdu",
+          "views": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
           "name": "Suzhou",
           "views": [
             0,
@@ -572,14 +580,14 @@
       "lon": 103.82,
       "lat": 1.35,
       "views": [
-        73,
-        241,
-        241
+        75,
+        243,
+        243
       ],
       "unknown_views": [
-        27,
-        75,
-        75
+        28,
+        76,
+        76
       ],
       "city_state": true,
       "cities": []
@@ -720,6 +728,48 @@
           "name": "Aubervilliers",
           "views": [
             0,
+            1,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "name": "United Kingdom",
+      "lon": -3.44,
+      "lat": 55.38,
+      "views": [
+        26,
+        32,
+        32
+      ],
+      "unknown_views": [
+        0,
+        0,
+        0
+      ],
+      "city_state": false,
+      "cities": [
+        {
+          "name": "City of London",
+          "views": [
+            21,
+            27,
+            27
+          ]
+        },
+        {
+          "name": "Hull",
+          "views": [
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "name": "London",
+          "views": [
+            1,
             1,
             1
           ]
@@ -1035,48 +1085,6 @@
       ]
     },
     {
-      "name": "United Kingdom",
-      "lon": -3.44,
-      "lat": 55.38,
-      "views": [
-        24,
-        30,
-        30
-      ],
-      "unknown_views": [
-        0,
-        0,
-        0
-      ],
-      "city_state": false,
-      "cities": [
-        {
-          "name": "City of London",
-          "views": [
-            19,
-            25,
-            25
-          ]
-        },
-        {
-          "name": "Hull",
-          "views": [
-            4,
-            4,
-            4
-          ]
-        },
-        {
-          "name": "London",
-          "views": [
-            1,
-            1,
-            1
-          ]
-        }
-      ]
-    },
-    {
       "name": "Germany",
       "lon": 10.45,
       "lat": 51.17,
@@ -1139,9 +1147,9 @@
       "lon": -63.62,
       "lat": -38.42,
       "views": [
-        4,
-        16,
-        16
+        5,
+        17,
+        17
       ],
       "unknown_views": [
         0,
@@ -1150,6 +1158,14 @@
       ],
       "city_state": false,
       "cities": [
+        {
+          "name": "San Juan",
+          "views": [
+            1,
+            2,
+            2
+          ]
+        },
         {
           "name": "Berisso",
           "views": [
@@ -1250,14 +1266,6 @@
           "name": "Salta",
           "views": [
             1,
-            1,
-            1
-          ]
-        },
-        {
-          "name": "San Juan",
-          "views": [
-            0,
             1,
             1
           ]
@@ -2692,14 +2700,14 @@
       "lat": 22.32,
       "kind": "city",
       "views": [
-        130,
-        470,
-        470
+        131,
+        471,
+        471
       ],
       "unknown_views": [
-        56,
-        267,
-        267
+        57,
+        268,
+        268
       ]
     },
     {
@@ -2709,14 +2717,14 @@
       "lat": 1.35,
       "kind": "city",
       "views": [
-        73,
-        241,
-        241
+        75,
+        243,
+        243
       ],
       "unknown_views": [
-        27,
-        75,
-        75
+        28,
+        76,
+        76
       ]
     },
     {
@@ -2726,9 +2734,9 @@
       "lat": 35.86,
       "kind": "unrecorded",
       "views": [
-        55,
-        175,
-        175
+        57,
+        177,
+        177
       ]
     },
     {
@@ -2810,9 +2818,9 @@
       "lat": 51.52,
       "kind": "city",
       "views": [
-        19,
-        25,
-        25
+        21,
+        27,
+        27
       ]
     },
     {
@@ -3716,6 +3724,18 @@
       ]
     },
     {
+      "name": "San Juan",
+      "country": "Argentina",
+      "lon": -68.53,
+      "lat": -31.54,
+      "kind": "city",
+      "views": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
       "name": "Santo Domingo",
       "country": "Dominican Republic",
       "lon": -69.9,
@@ -4080,6 +4100,18 @@
       "country": "India",
       "lon": 76.79,
       "lat": 30.73,
+      "kind": "city",
+      "views": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "name": "Chengdu",
+      "country": "China Mainland",
+      "lon": 104.07,
+      "lat": 30.57,
       "kind": "city",
       "views": [
         1,
@@ -5115,18 +5147,6 @@
       "kind": "city",
       "views": [
         1,
-        1,
-        1
-      ]
-    },
-    {
-      "name": "San Juan",
-      "country": "Argentina",
-      "lon": -68.53,
-      "lat": -31.54,
-      "kind": "city",
-      "views": [
-        0,
         1,
         1
       ]
